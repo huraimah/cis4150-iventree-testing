@@ -20,7 +20,7 @@ MODULES="${*:-stock.tests stock.test_api}"
 # shellcheck disable=SC1091
 source "$ROOT/env.sh"
 # shellcheck disable=SC1091
-source "$ROOT/venv/bin/activate"
+[ -n "$VIRTUAL_ENV" ] || source "$ROOT/venv/bin/activate"
 
 mkdir -p "$ROOT/evidence/logs"
 STAMP="$(date +%Y%m%d_%H%M%S)"

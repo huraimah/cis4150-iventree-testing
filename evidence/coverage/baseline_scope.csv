@@ -1,0 +1,12 @@
+file,function,statements,statements_covered,branches,branches_covered
+stock/api.py,(whole file),584,559,108,96
+stock/models.py,StockItem.add_stock,20,16,6,4
+stock/models.py,StockItem.can_merge,29,25,24,20
+stock/models.py,StockItem.is_in_stock,9,8,8,7
+stock/models.py,StockItem.merge_stock_items,62,48,34,25
+stock/models.py,StockItem.move,33,29,12,10
+stock/models.py,StockItem.splitStock,48,40,18,14
+stock/models.py,StockItem.stocktake,33,30,12,9
+stock/models.py,StockItem.take_stock,27,23,10,8
+stock/models.py,StockItem.updateQuantity,16,13,6,5
+stock/serializers.py,(whole file),693,653,188,146

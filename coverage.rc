@@ -1,0 +1,9 @@
+[run]
+branch = True
+source = part,stock,company
+dynamic_context = test_function
+data_file = ${COV_DATA}
+omit =
+    */migrations/*
+    */test*.py
+    */tests.py
