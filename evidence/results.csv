@@ -1,0 +1,4 @@
+timestamp,label,commit,modules,found,ran,passed,failed,errors,skipped,test_seconds,wall_seconds,status,by_layer,raw_log
+2026-11-28 18:23:56,baseline_run1,a8a867400,stock.tests stock.test_api,190,190,183,0,2,5,27.248,66,FAIL,unit: 64 ran/57 passed/0 failed/2 errors/5 skipped; integration: 126 ran/126 passed/0 failed/0 errors/0 skipped,evidence/logs/20261128_182250_baseline_run1.log
+2026-11-28 18:26:34,baseline_run2,a8a867400,stock.tests stock.test_api,190,190,183,0,2,5,27.530,65,FAIL,unit: 64 ran/57 passed/0 failed/2 errors/5 skipped; integration: 126 ran/126 passed/0 failed/0 errors/0 skipped,evidence/logs/20261128_182528_baseline_run2.log
+2026-11-28 18:28:55,baseline_run3,a8a867400,stock.tests stock.test_api,190,190,183,0,2,5,27.244,59,FAIL,unit: 64 ran/57 passed/0 failed/2 errors/5 skipped; integration: 126 ran/126 passed/0 failed/0 errors/0 skipped,evidence/logs/20261128_182756_baseline_run3.log

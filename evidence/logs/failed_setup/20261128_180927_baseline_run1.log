@@ -1,0 +1,426 @@
+INVE-W1: Current branch could not be detected.
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:09:28,484 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:09:28,486 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:09:28,487 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:09:28,488 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-11-28T23:09:28.487942Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.813600Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:09:29.813698Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.897376Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:09:29.897454Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.898385Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.901877Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:09:29.901929Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.902047Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:09:29.902078Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.902182Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.903716Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:09:29.903758Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.903872Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:09:29.903901Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Database is not ready - cannot load machines', 'timestamp': '2026-11-28T23:09:29.904020Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.904101Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Database is not ready - cannot load machines', 'timestamp': '2026-11-28T23:09:29.906002Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.906087Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.907940Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:09:29.909890Z', 'logger': 'inventree', 'level': 'warning'}
+Creating test database for alias 'default'...
+.E23:10:03 [Q] INFO Enqueued [InvenTree] 1
+..EEEEEEEEEEEEEEEEEEEsssss
+======================================================================
+ERROR: setUpClass (stock.tests.StockBarcodeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.tests.StockLocationTreeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.tests.StockTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.tests.TestResultTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.tests.TrackingEventBatchTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.tests.VariantTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.CustomStockItemStatusTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockAdjustmentCustomStatusTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockAssignTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockItemDeletionTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockItemDisassembleTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockItemListTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockItemTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockLocationTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockLocationTypeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockMergeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockMetadataAPITest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockTestResultTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StockTransferMergeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+======================================================================
+ERROR: setUpClass (stock.test_api.StocktakeTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/__init__.py", line 194, in call_command
+    return command.execute(*args, **defaults)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/base.py", line 464, in execute
+    output = self.handle(*args, **options)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 103, in handle
+    self.loaddata(fixture_labels)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 156, in loaddata
+    if self.find_fixtures(fixture_label):
+       ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis*4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/core/management/commands/loaddata.py", line 351, in find_fixtures
+    raise CommandError("No fixture named '%s' found." % fixture_name)
+django.core.management.base.CommandError: No fixture named 'category' found.
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.324s
+
+FAILED (errors=20, skipped=5)
+Destroying test database for alias 'default'...
+Found 190 test(s).
+System check identified no issues (0 silenced).
+
+8 slowest tests:
+0.2109s test_admin (stock.tests.AdminTest.test_admin)
+0.0648s test_exclude_from_stock (stock.tests.StockLocationTest.test_exclude_from_stock)
+0.0142s test_icon (stock.tests.StockLocationTest.test_icon)
+0.0000s test_concurrent_api_creation_does_not_duplicate_serial (stock.tests.StockItemSerialAPIConcurrencyTest.test_concurrent_api_creation_does_not_duplicate_serial)
+0.0000s test_concurrent_overlapping_batches_do_not_duplicate_serials (stock.tests.StockItemSerialBatchConcurrencyTest.test_concurrent_overlapping_batches_do_not_duplicate_serials)
+0.0000s test_concurrent_creation_does_not_duplicate_serial (stock.tests.StockItemSerialConcurrencyTest.test_concurrent_creation_does_not_duplicate_serial)
+0.0000s test_concurrent_creation_across_parts_does_not_duplicate_serial (stock.tests.StockItemSerialGloballyUniqueConcurrencyTest.test_concurrent_creation_across_parts_does_not_duplicate_serial)
+0.0000s test_concurrent_take_stock_does_not_phantom_remove (stock.tests.StockItemTakeStockConcurrencyTest.test_concurrent_take_stock_does_not_phantom_remove)

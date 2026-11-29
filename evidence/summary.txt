@@ -1,0 +1,36 @@
+=== 2026-11-28 18:23:56  baseline_run1  [FAIL] ===
+commit a8a867400 | modules: stock.tests stock.test_api
+TOTAL   found 190 | ran 190 | passed 183 | failed 0 | errors 2 | skipped 5
+time    27.248s test time, 66s wall
+By layer:
+  unit (models/helpers, no HTTP)                ran  64 | passed  57 | failed 0 | errors 2 | skipped 5
+  integration (API, in-process test client)     ran 126 | passed 126 | failed 0 | errors 0 | skipped 0
+Failing tests:
+  ERROR   stock.tests.StockBarcodeTest.test_location_barcode_basics
+  ERROR   stock.tests.StockBarcodeTest.test_stock_item_barcode_basics
+raw log: evidence/logs/20261128_182250_baseline_run1.log
+
+=== 2026-11-28 18:26:34  baseline_run2  [FAIL] ===
+commit a8a867400 | modules: stock.tests stock.test_api
+TOTAL   found 190 | ran 190 | passed 183 | failed 0 | errors 2 | skipped 5
+time    27.530s test time, 65s wall
+By layer:
+  unit (models/helpers, no HTTP)                ran  64 | passed  57 | failed 0 | errors 2 | skipped 5
+  integration (API, in-process test client)     ran 126 | passed 126 | failed 0 | errors 0 | skipped 0
+Failing tests:
+  ERROR   stock.tests.StockBarcodeTest.test_location_barcode_basics
+  ERROR   stock.tests.StockBarcodeTest.test_stock_item_barcode_basics
+raw log: evidence/logs/20261128_182528_baseline_run2.log
+
+=== 2026-11-28 18:28:55  baseline_run3  [FAIL] ===
+commit a8a867400 | modules: stock.tests stock.test_api
+TOTAL   found 190 | ran 190 | passed 183 | failed 0 | errors 2 | skipped 5
+time    27.244s test time, 59s wall
+By layer:
+  unit (models/helpers, no HTTP)                ran  64 | passed  57 | failed 0 | errors 2 | skipped 5
+  integration (API, in-process test client)     ran 126 | passed 126 | failed 0 | errors 0 | skipped 0
+Failing tests:
+  ERROR   stock.tests.StockBarcodeTest.test_location_barcode_basics
+  ERROR   stock.tests.StockBarcodeTest.test_stock_item_barcode_basics
+raw log: evidence/logs/20261128_182756_baseline_run3.log
+

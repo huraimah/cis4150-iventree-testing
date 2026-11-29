@@ -1,0 +1,12 @@
+export INVENTREE_DB_ENGINE=sqlite3
+export INVENTREE_DB_NAME=$HOME/it_run/db.sqlite3
+export INVENTREE_MEDIA_ROOT=$HOME/it_run/media
+export INVENTREE_STATIC_ROOT=$HOME/it_run/static
+export INVENTREE_BACKUP_DIR=$HOME/it_run/backup
+export INVENTREE_PLUGINS_ENABLED=true
+export INVENTREE_CONSOLE_LOG=false
+export INVENTREE_DEBUG=true
+export INVENTREE_SITE_URL=http://localhost:8000
+export INVENTREE_CONFIG_FILE=$HOME/it_run/config.yaml
+export INVENTREE_SECRET_KEY_FILE=$HOME/it_run/secret.txt
+export DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib:$DYLD_FALLBACK_LIBRARY_PATH

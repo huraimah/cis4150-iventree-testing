@@ -1,0 +1,486 @@
+INVE-W1: Current branch could not be detected.
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:22:53,056 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:22:53,057 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:22:53,058 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-11-28 17:22:53,059 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-11-28T23:22:53.059292Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.552600Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:22:58.552694Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.631771Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:22:58.631842Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.632565Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.635831Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:22:58.635879Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.635992Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:22:58.636022Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.636130Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.637550Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:22:58.637585Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.637683Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-11-28T23:22:58.637710Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Database is not ready - cannot load machines', 'timestamp': '2026-11-28T23:22:58.637823Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.637898Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Database is not ready - cannot load machines', 'timestamp': '2026-11-28T23:22:58.639791Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.639879Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.641727Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-11-28T23:22:58.643598Z', 'logger': 'inventree', 'level': 'warning'}
+Creating test database for alias 'default'...
+.23:23:29 [Q] INFO Enqueued [InvenTree] 1
+23:23:29 [Q] INFO Enqueued [InvenTree] 2
+23:23:29 [Q] INFO Enqueued [InvenTree] 3
+23:23:29 [Q] INFO Enqueued [InvenTree] 4
+23:23:29 [Q] INFO Enqueued [InvenTree] 5
+23:23:29 [Q] INFO Enqueued [InvenTree] 6
+23:23:29 [Q] INFO Enqueued [InvenTree] 7
+23:23:29 [Q] INFO Enqueued [InvenTree] 8
+{'event': "Plugin registry has no record of plugin 'inventreebarcode'", 'timestamp': '2026-11-28T23:23:29.291168Z', 'logger': 'inventree', 'level': 'warning'}
+E{'event': "Plugin registry has no record of plugin 'inventreebarcode'", 'timestamp': '2026-11-28T23:23:29.295433Z', 'logger': 'inventree', 'level': 'warning'}
+E23:23:29 [Q] INFO Enqueued [InvenTree] 1
+..23:23:29 [Q] INFO Enqueued [InvenTree] 1
+23:23:29 [Q] INFO Enqueued [InvenTree] 2
+23:23:29 [Q] INFO Enqueued [InvenTree] 3
+23:23:29 [Q] INFO Enqueued [InvenTree] 4
+23:23:29 [Q] INFO Enqueued [InvenTree] 5
+23:23:29 [Q] INFO Enqueued [InvenTree] 6
+23:23:29 [Q] INFO Enqueued [InvenTree] 7
+23:23:29 [Q] INFO Enqueued [InvenTree] 8
+..23:23:29 [Q] INFO Enqueued [InvenTree] 1
+23:23:29 [Q] INFO Enqueued [InvenTree] 2
+23:23:29 [Q] INFO Enqueued [InvenTree] 3
+23:23:29 [Q] INFO Enqueued [InvenTree] 4
+23:23:29 [Q] INFO Enqueued [InvenTree] 5
+23:23:29 [Q] INFO Enqueued [InvenTree] 6
+23:23:29 [Q] INFO Enqueued [InvenTree] 7
+23:23:29 [Q] INFO Enqueued [InvenTree] 8
+...23:23:29 [Q] INFO Enqueued [InvenTree] 9
+.23:23:29 [Q] INFO Enqueued [InvenTree] 9
+............23:23:30 [Q] INFO Enqueued [InvenTree] 9
+.23:23:30 [Q] INFO Enqueued [InvenTree] 9
+23:23:30 [Q] INFO Enqueued [InvenTree] 10
+{'event': 'Stock item <1236> could not be merged into <1235>', 'timestamp': '2026-11-28T23:23:30.265962Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Stock item <1237> could not be merged into <1235>', 'timestamp': '2026-11-28T23:23:30.271279Z', 'logger': 'inventree', 'level': 'warning'}
+....23:23:30 [Q] INFO Enqueued [InvenTree] 9
+23:23:30 [Q] INFO Enqueued [InvenTree] 10
+.23:23:30 [Q] INFO Enqueued [InvenTree] 9
+23:23:30 [Q] INFO Enqueued [InvenTree] 10
+...23:23:30 [Q] INFO Enqueued [InvenTree] 9
+...23:23:30 [Q] INFO Enqueued [InvenTree] 9
+23:23:30 [Q] INFO Enqueued [InvenTree] 10
+...23:23:30 [Q] INFO Enqueued [InvenTree] 9
+...../Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/backends/utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+23:23:30 [Q] INFO Enqueued [InvenTree] 9
+23:23:30 [Q] INFO Enqueued [InvenTree] 10
+.23:23:31 [Q] INFO Enqueued [InvenTree] 9
+23:23:31 [Q] INFO Enqueued [InvenTree] 10
+23:23:31 [Q] INFO Enqueued [InvenTree] 11
+.....23:23:31 [Q] INFO Enqueued [InvenTree] 1
+23:23:31 [Q] INFO Enqueued [InvenTree] 2
+23:23:31 [Q] INFO Enqueued [InvenTree] 3
+23:23:31 [Q] INFO Enqueued [InvenTree] 4
+23:23:31 [Q] INFO Enqueued [InvenTree] 5
+23:23:31 [Q] INFO Enqueued [InvenTree] 6
+23:23:31 [Q] INFO Enqueued [InvenTree] 7
+23:23:31 [Q] INFO Enqueued [InvenTree] 8
+/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/plugin/registry.py:342: UserWarning: A plugin registry reload was triggered for plugin validator
+  cfg.save()
+....23:23:31 [Q] INFO Enqueued [InvenTree] 1
+23:23:31 [Q] INFO Enqueued [InvenTree] 2
+23:23:31 [Q] INFO Enqueued [InvenTree] 3
+23:23:31 [Q] INFO Enqueued [InvenTree] 4
+23:23:31 [Q] INFO Enqueued [InvenTree] 5
+23:23:31 [Q] INFO Enqueued [InvenTree] 6
+23:23:31 [Q] INFO Enqueued [InvenTree] 7
+23:23:31 [Q] INFO Enqueued [InvenTree] 8
+...23:23:31 [Q] INFO Enqueued [InvenTree] 9
+.23:23:32 [Q] INFO Enqueued [InvenTree] 1
+23:23:32 [Q] INFO Enqueued [InvenTree] 2
+23:23:32 [Q] INFO Enqueued [InvenTree] 3
+23:23:32 [Q] INFO Enqueued [InvenTree] 4
+23:23:32 [Q] INFO Enqueued [InvenTree] 5
+23:23:32 [Q] INFO Enqueued [InvenTree] 6
+23:23:32 [Q] INFO Enqueued [InvenTree] 7
+23:23:32 [Q] INFO Enqueued [InvenTree] 8
+23:23:32 [Q] INFO Enqueued [InvenTree] 9
+..23:23:32 [Q] INFO Enqueued [InvenTree] 1
+23:23:32 [Q] INFO Enqueued [InvenTree] 2
+23:23:32 [Q] INFO Enqueued [InvenTree] 3
+23:23:32 [Q] INFO Enqueued [InvenTree] 4
+23:23:32 [Q] INFO Enqueued [InvenTree] 5
+23:23:32 [Q] INFO Enqueued [InvenTree] 6
+23:23:32 [Q] INFO Enqueued [InvenTree] 7
+23:23:32 [Q] INFO Enqueued [InvenTree] 8
+Invalid status value xyz for class <class 'stock.models.StockItem'>
+23:23:32 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'PATCH /api/stock/1238/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '87731988-722e-4f7e-9714-5dd9a2b090f2', 'user_id': 1, 'timestamp': '2026-11-28T23:23:32.615057Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+...23:23:33 [Q] INFO Enqueued [InvenTree] 1
+23:23:33 [Q] INFO Enqueued [InvenTree] 2
+23:23:33 [Q] INFO Enqueued [InvenTree] 3
+23:23:33 [Q] INFO Enqueued [InvenTree] 4
+23:23:33 [Q] INFO Enqueued [InvenTree] 5
+23:23:33 [Q] INFO Enqueued [InvenTree] 6
+23:23:33 [Q] INFO Enqueued [InvenTree] 7
+23:23:33 [Q] INFO Enqueued [InvenTree] 8
+.{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '0cb27f03-2991-4bff-9a8d-e1010c68d92b', 'user_id': 1, 'timestamp': '2026-11-28T23:23:33.351129Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+....23:23:33 [Q] INFO Enqueued [InvenTree] 1
+23:23:33 [Q] INFO Enqueued [InvenTree] 2
+23:23:33 [Q] INFO Enqueued [InvenTree] 3
+23:23:33 [Q] INFO Enqueued [InvenTree] 4
+23:23:33 [Q] INFO Enqueued [InvenTree] 5
+23:23:33 [Q] INFO Enqueued [InvenTree] 6
+23:23:33 [Q] INFO Enqueued [InvenTree] 7
+23:23:33 [Q] INFO Enqueued [InvenTree] 8
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'bab8122e-7b7b-45a1-895a-c43c73a48ad0', 'user_id': 1, 'timestamp': '2026-11-28T23:23:33.556426Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '59a5bc93-2e6f-4df3-8e0f-d7f022ea0773', 'user_id': 1, 'timestamp': '2026-11-28T23:23:33.559577Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '46da9f08-db0f-4c1c-8c41-ce4c348d76c3', 'user_id': 1, 'timestamp': '2026-11-28T23:23:33.562547Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '6b5599f0-f0e7-48b0-9b45-8f0968cf472c', 'user_id': 1, 'timestamp': '2026-11-28T23:23:33.565454Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'c3e7a324-6835-4ad3-b590-00f37be681fd', 'user_id': 1, 'timestamp': '2026-11-28T23:23:33.572396Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+..23:23:33 [Q] INFO Enqueued [InvenTree] 1
+23:23:33 [Q] INFO Enqueued [InvenTree] 2
+23:23:33 [Q] INFO Enqueued [InvenTree] 3
+23:23:33 [Q] INFO Enqueued [InvenTree] 4
+23:23:33 [Q] INFO Enqueued [InvenTree] 5
+23:23:33 [Q] INFO Enqueued [InvenTree] 6
+23:23:33 [Q] INFO Enqueued [InvenTree] 7
+23:23:33 [Q] INFO Enqueued [InvenTree] 8
+.23:23:34 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'DELETE /api/stock/1235/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '1856378a-3b47-41ef-8734-1f7389211d7d', 'user_id': 1, 'timestamp': '2026-11-28T23:23:34.326931Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 404, 'request': 'GET /api/stock/1235/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '20aa3805-a264-4026-81b3-bcdd082f1851', 'user_id': 1, 'timestamp': '2026-11-28T23:23:34.367454Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:34 [Q] INFO Enqueued [InvenTree] 1
+23:23:34 [Q] INFO Enqueued [InvenTree] 2
+23:23:34 [Q] INFO Enqueued [InvenTree] 3
+23:23:34 [Q] INFO Enqueued [InvenTree] 4
+23:23:34 [Q] INFO Enqueued [InvenTree] 5
+23:23:34 [Q] INFO Enqueued [InvenTree] 6
+23:23:34 [Q] INFO Enqueued [InvenTree] 7
+23:23:34 [Q] INFO Enqueued [InvenTree] 8
+23:23:34 [Q] INFO Enqueued [InvenTree] 9
+23:23:34 [Q] INFO Enqueued [InvenTree] 10
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'a554fc41-493c-4cf5-880c-024d2716a1b4', 'user_id': 1, 'timestamp': '2026-11-28T23:23:34.544297Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '37ce4874-b67e-4a2f-ac1e-4454b0451251', 'user_id': 1, 'timestamp': '2026-11-28T23:23:34.549769Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'da3f0d5f-8088-4f47-a8f2-a857f0ee461d', 'user_id': 1, 'timestamp': '2026-11-28T23:23:34.554817Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:34 [Q] INFO Enqueued [InvenTree] 9
+.23:23:34 [Q] INFO Enqueued [InvenTree] 9
+..23:23:34 [Q] INFO Enqueued [InvenTree] 9
+.23:23:34 [Q] INFO Enqueued [InvenTree] 9
+..{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '400adda2-3f59-48aa-a753-f6eeb564574b', 'user_id': 1, 'timestamp': '2026-11-28T23:23:34.819253Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:34 [Q] INFO Enqueued [InvenTree] 9
+.23:23:34 [Q] INFO Enqueued [InvenTree] 9
+23:23:34 [Q] INFO Enqueued [InvenTree] 10
+23:23:34 [Q] INFO Enqueued [InvenTree] 11
+...{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'a3adb553-1da1-4b5c-bc93-13bd37940754', 'user_id': 1, 'timestamp': '2026-11-28T23:23:35.036016Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '39dc0a15-f0b9-421a-8802-a85ec9ca3673', 'user_id': 1, 'timestamp': '2026-11-28T23:23:35.039627Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '38544e0d-43f9-4cdc-8590-d0acfc9e5a23', 'user_id': 1, 'timestamp': '2026-11-28T23:23:35.043748Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '79e9e829-4697-4ca0-b23b-0cc6a3b0f2f2', 'user_id': 1, 'timestamp': '2026-11-28T23:23:35.049216Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'cc4909d1-5ed0-4726-b296-dea2db2f0d70', 'user_id': 1, 'timestamp': '2026-11-28T23:23:35.054805Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:35 [Q] INFO Enqueued [InvenTree] 1
+23:23:35 [Q] INFO Enqueued [InvenTree] 2
+23:23:35 [Q] INFO Enqueued [InvenTree] 3
+23:23:35 [Q] INFO Enqueued [InvenTree] 4
+23:23:35 [Q] INFO Enqueued [InvenTree] 5
+23:23:35 [Q] INFO Enqueued [InvenTree] 6
+23:23:35 [Q] INFO Enqueued [InvenTree] 7
+23:23:35 [Q] INFO Enqueued [InvenTree] 8
+{'code': 403, 'request': 'POST /api/generate/batch-code/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '7c772ebe-6f71-4ade-90fa-f4a523796fb8', 'user_id': 1, 'timestamp': '2026-11-28T23:23:35.274747Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:35 [Q] INFO Enqueued [InvenTree] 9
+.23:23:35 [Q] INFO Enqueued [InvenTree] 9
+...23:23:36 [Q] INFO Enqueued [InvenTree] 9
+..........23:23:37 [Q] INFO Enqueued [InvenTree] 9
+23:23:37 [Q] INFO Enqueued [InvenTree] 10
+...................{'code': 400, 'request': 'POST /api/generate/serial-number/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '71f07d05-c72a-4a73-92d2-f31d64008281', 'user_id': 1, 'timestamp': '2026-11-28T23:23:43.865756Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/generate/serial-number/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '4ee2928b-57a2-4f12-a0de-2c0f4a476f99', 'user_id': 1, 'timestamp': '2026-11-28T23:23:43.868614Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 403, 'request': 'POST /api/generate/serial-number/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'a403e4d7-12b4-4ddd-bb90-3eb398a5d3ce', 'user_id': 1, 'timestamp': '2026-11-28T23:23:43.921805Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+..23:23:44 [Q] INFO Enqueued [InvenTree] 1
+23:23:44 [Q] INFO Enqueued [InvenTree] 2
+23:23:44 [Q] INFO Enqueued [InvenTree] 3
+23:23:44 [Q] INFO Enqueued [InvenTree] 4
+23:23:44 [Q] INFO Enqueued [InvenTree] 5
+23:23:44 [Q] INFO Enqueued [InvenTree] 6
+23:23:44 [Q] INFO Enqueued [InvenTree] 7
+23:23:44 [Q] INFO Enqueued [InvenTree] 8
+.23:23:44 [Q] INFO Enqueued [InvenTree] 9
+.23:23:44 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'POST /api/stock/1235/convert/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '4a27d7b3-d061-4d62-875d-d5691bf0c25a', 'user_id': 1, 'timestamp': '2026-11-28T23:23:44.961294Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/convert/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'c8a6842a-bacf-403f-a1df-ebf00db1f9e0', 'user_id': 1, 'timestamp': '2026-11-28T23:23:44.967106Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+23:23:44 [Q] INFO Enqueued [InvenTree] 10
+23:23:44 [Q] INFO Enqueued [InvenTree] 11
+23:23:44 [Q] INFO Enqueued [InvenTree] 12
+23:23:45 [Q] INFO Enqueued [InvenTree] 13
+23:23:45 [Q] INFO Enqueued [InvenTree] 14
+23:23:45 [Q] INFO Enqueued [InvenTree] 15
+.23:23:45 [Q] INFO Enqueued [InvenTree] 9
+...{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '866f9a2d-6f0b-40a6-8500-375f12f9a3ad', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.245463Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'a2c7f450-19ef-4d22-af4c-4758a113e297', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.311630Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:45 [Q] INFO Enqueued [InvenTree] 9
+.23:23:45 [Q] INFO Enqueued [InvenTree] 9
+.{'code': 400, 'request': 'PATCH /api/stock/1235/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'ed15c971-3ff7-4d94-b1b9-0bcd2b40a0ef', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.708033Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:45 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'POST /api/stock/1235/install/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '3ce52cc5-a6e7-46f3-9ec9-4293e5d82b3d', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.803438Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/install/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'c40f9910-dc21-4e74-beb6-1331b63b8d52', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.820149Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1236/uninstall/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '8369151a-3e52-488e-8093-eebde32ab48d', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.825469Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'POST /api/stock/1/install/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '506f133c-47e5-4b3c-8130-1a6c335fb1b7', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.855376Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1/uninstall/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '2b55e2d9-3f51-42b7-a55d-3e7348e7c8f6', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.858902Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/change_status/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'f14f8dd9-da39-43df-93ff-8c5f23a89b21', 'user_id': 1, 'timestamp': '2026-11-28T23:23:45.862316Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+..{'code': 403, 'request': 'GET /api/stock/1/?part_detail=True', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '188bd0bb-83f9-410e-aae1-db56d03ab365', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.208780Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'PATCH /api/stock/1/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '1ebbabfa-3150-43ca-ac99-6ea1b2119ef7', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.379312Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'POST /api/stock/return/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '3ad1cfc3-b51b-4760-9e43-6507bc84fde0', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.424499Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/return/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'f2dc4953-2a93-4c40-965d-747d60b1ac9e', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.428699Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:46 [Q] INFO Enqueued [InvenTree] 9
+.23:23:46 [Q] INFO Enqueued [InvenTree] 9
+..{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '315fb594-3cb7-4de1-8b07-c8f6771f3065', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.711835Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'a6f92bf9-c10a-4b6e-beea-82e359cf4dcd', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.721257Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'c75d5ae6-3d00-4edd-934a-bcc49f68cac5', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.729031Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '5a1a3731-33f0-4f4e-88bb-ae5c240b15c7', 'user_id': 1, 'timestamp': '2026-11-28T23:23:46.777545Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+23:23:46 [Q] INFO Enqueued [InvenTree] 9
+.23:23:46 [Q] INFO Enqueued [InvenTree] 1
+23:23:46 [Q] INFO Enqueued [InvenTree] 2
+23:23:46 [Q] INFO Enqueued [InvenTree] 3
+23:23:46 [Q] INFO Enqueued [InvenTree] 4
+23:23:46 [Q] INFO Enqueued [InvenTree] 5
+23:23:46 [Q] INFO Enqueued [InvenTree] 6
+23:23:46 [Q] INFO Enqueued [InvenTree] 7
+23:23:46 [Q] INFO Enqueued [InvenTree] 8
+.....23:23:48 [Q] INFO Enqueued [InvenTree] 9
+...23:23:48 [Q] INFO Enqueued [InvenTree] 9
+..23:23:49 [Q] INFO Enqueued [InvenTree] 1
+23:23:49 [Q] INFO Enqueued [InvenTree] 2
+23:23:49 [Q] INFO Enqueued [InvenTree] 3
+23:23:49 [Q] INFO Enqueued [InvenTree] 4
+23:23:49 [Q] INFO Enqueued [InvenTree] 5
+23:23:49 [Q] INFO Enqueued [InvenTree] 6
+23:23:49 [Q] INFO Enqueued [InvenTree] 7
+23:23:49 [Q] INFO Enqueued [InvenTree] 8
+{'code': 400, 'request': 'POST /api/stock/location-type/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '668b2c40-1bd7-4803-a762-2b6092d8bf77', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.141832Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+...{'code': 400, 'request': 'PATCH /api/stock/location-type/1/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '14933658-a736-4708-a283-583578f8ea0b', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.173291Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:49 [Q] INFO Enqueued [InvenTree] 1
+23:23:49 [Q] INFO Enqueued [InvenTree] 2
+23:23:49 [Q] INFO Enqueued [InvenTree] 3
+23:23:49 [Q] INFO Enqueued [InvenTree] 4
+23:23:49 [Q] INFO Enqueued [InvenTree] 5
+23:23:49 [Q] INFO Enqueued [InvenTree] 6
+23:23:49 [Q] INFO Enqueued [InvenTree] 7
+23:23:49 [Q] INFO Enqueued [InvenTree] 8
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'e1352f94-53fc-4b58-9cdd-1d322373b5a7', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.346202Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '1dfb0888-54d3-42ce-b8ea-f531d5e22574', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.350731Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '5c2ddb11-e018-4b77-a0c3-a733a72bde0a', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.356230Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '6a2eb6d7-09de-49e1-83a0-08dc9ea872f6', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.361985Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '2c511644-3eee-4aad-9eaa-6d24a3b0f792', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.368382Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'e1cf3677-7ec4-4c6d-8a6e-1a80f8410c16', 'user_id': 1, 'timestamp': '2026-11-28T23:23:49.371626Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+..23:23:49 [Q] INFO Enqueued [InvenTree] 1
+23:23:49 [Q] INFO Enqueued [InvenTree] 2
+23:23:49 [Q] INFO Enqueued [InvenTree] 3
+23:23:49 [Q] INFO Enqueued [InvenTree] 4
+23:23:49 [Q] INFO Enqueued [InvenTree] 5
+23:23:49 [Q] INFO Enqueued [InvenTree] 6
+23:23:49 [Q] INFO Enqueued [InvenTree] 7
+23:23:49 [Q] INFO Enqueued [InvenTree] 8
+.23:23:49 [Q] INFO Enqueued [InvenTree] 1
+23:23:49 [Q] INFO Enqueued [InvenTree] 2
+23:23:49 [Q] INFO Enqueued [InvenTree] 3
+23:23:49 [Q] INFO Enqueued [InvenTree] 4
+23:23:49 [Q] INFO Enqueued [InvenTree] 5
+23:23:49 [Q] INFO Enqueued [InvenTree] 6
+23:23:49 [Q] INFO Enqueued [InvenTree] 7
+23:23:49 [Q] INFO Enqueued [InvenTree] 8
+.23:23:49 [Q] INFO Enqueued [InvenTree] 9
+23:23:50 [Q] INFO Enqueued [InvenTree] 10
+23:23:50 [Q] INFO Enqueued [InvenTree] 11
+23:23:50 [Q] INFO Enqueued [InvenTree] 12
+23:23:50 [Q] INFO Enqueued [InvenTree] 13
+23:23:50 [Q] INFO Enqueued [InvenTree] 14
+23:23:50 [Q] INFO Enqueued [InvenTree] 15
+23:23:50 [Q] INFO Enqueued [InvenTree] 16
+23:23:50 [Q] INFO Enqueued [InvenTree] 17
+23:23:50 [Q] INFO Enqueued [InvenTree] 18
+23:23:50 [Q] INFO Enqueued [InvenTree] 19
+23:23:50 [Q] INFO Enqueued [InvenTree] 20
+23:23:50 [Q] INFO Enqueued [InvenTree] 21
+23:23:50 [Q] INFO Enqueued [InvenTree] 22
+23:23:50 [Q] INFO Enqueued [InvenTree] 23
+23:23:50 [Q] INFO Enqueued [InvenTree] 24
+23:23:50 [Q] INFO Enqueued [InvenTree] 25
+23:23:50 [Q] INFO Enqueued [InvenTree] 26
+23:23:50 [Q] INFO Enqueued [InvenTree] 27
+23:23:50 [Q] INFO Enqueued [InvenTree] 28
+23:23:50 [Q] INFO Enqueued [InvenTree] 29
+23:23:50 [Q] INFO Enqueued [InvenTree] 30
+23:23:50 [Q] INFO Enqueued [InvenTree] 31
+23:23:50 [Q] INFO Enqueued [InvenTree] 32
+23:23:50 [Q] INFO Enqueued [InvenTree] 33
+23:23:50 [Q] INFO Enqueued [InvenTree] 34
+23:23:50 [Q] INFO Enqueued [InvenTree] 35
+23:23:50 [Q] INFO Enqueued [InvenTree] 36
+23:23:50 [Q] INFO Enqueued [InvenTree] 37
+23:23:50 [Q] INFO Enqueued [InvenTree] 38
+23:23:50 [Q] INFO Enqueued [InvenTree] 39
+23:23:50 [Q] INFO Enqueued [InvenTree] 40
+23:23:50 [Q] INFO Enqueued [InvenTree] 41
+23:23:50 [Q] INFO Enqueued [InvenTree] 42
+23:23:50 [Q] INFO Enqueued [InvenTree] 43
+23:23:50 [Q] INFO Enqueued [InvenTree] 44
+23:23:50 [Q] INFO Enqueued [InvenTree] 45
+23:23:50 [Q] INFO Enqueued [InvenTree] 46
+23:23:50 [Q] INFO Enqueued [InvenTree] 47
+23:23:50 [Q] INFO Enqueued [InvenTree] 48
+23:23:50 [Q] INFO Enqueued [InvenTree] 49
+23:23:50 [Q] INFO Enqueued [InvenTree] 50
+23:23:50 [Q] INFO Enqueued [InvenTree] 51
+23:23:50 [Q] INFO Enqueued [InvenTree] 52
+23:23:50 [Q] INFO Enqueued [InvenTree] 53
+23:23:50 [Q] INFO Enqueued [InvenTree] 54
+23:23:50 [Q] INFO Enqueued [InvenTree] 55
+23:23:50 [Q] INFO Enqueued [InvenTree] 56
+23:23:50 [Q] INFO Enqueued [InvenTree] 57
+23:23:50 [Q] INFO Enqueued [InvenTree] 58
+23:23:50 [Q] INFO Enqueued [InvenTree] 59
+23:23:50 [Q] INFO Enqueued [InvenTree] 60
+23:23:50 [Q] INFO Enqueued [InvenTree] 61
+23:23:50 [Q] INFO Enqueued [InvenTree] 62
+23:23:50 [Q] INFO Enqueued [InvenTree] 63
+23:23:50 [Q] INFO Enqueued [InvenTree] 64
+23:23:50 [Q] INFO Enqueued [InvenTree] 65
+{'code': 400, 'request': 'DELETE /api/stock/test/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '10211988-2dfe-4180-961a-55af36ae349e', 'user_id': 1, 'timestamp': '2026-11-28T23:23:50.684519Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+23:23:50 [Q] INFO Enqueued [InvenTree] 116
+.....{'code': 400, 'request': 'POST /api/stock/test/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '12c86465-14ef-4d10-9165-4884919b1ab2', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.059768Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/test/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '375562e1-1e2a-4bf6-89a2-b01fe00ef76b', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.068850Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'GET /api/stock/test/?stock_item=999999', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'ae5859c8-20e1-41f0-b506-942b2d08ca97', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.090273Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'GET /api/stock/test/?stock_item=invalid', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '35cc8d65-a153-44aa-a7e4-e186ec4d09ac', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.093820Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:51 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'POST /api/stock/test/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'fa07ddeb-b289-4e9e-871f-e175460df4c7', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.119623Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:51 [Q] INFO Enqueued [InvenTree] 1
+23:23:51 [Q] INFO Enqueued [InvenTree] 2
+23:23:51 [Q] INFO Enqueued [InvenTree] 3
+23:23:51 [Q] INFO Enqueued [InvenTree] 4
+23:23:51 [Q] INFO Enqueued [InvenTree] 5
+23:23:51 [Q] INFO Enqueued [InvenTree] 6
+23:23:51 [Q] INFO Enqueued [InvenTree] 7
+23:23:51 [Q] INFO Enqueued [InvenTree] 8
+..23:23:51 [Q] INFO Enqueued [InvenTree] 9
+.....23:23:51 [Q] INFO Enqueued [InvenTree] 1
+23:23:51 [Q] INFO Enqueued [InvenTree] 2
+23:23:51 [Q] INFO Enqueued [InvenTree] 3
+23:23:51 [Q] INFO Enqueued [InvenTree] 4
+23:23:51 [Q] INFO Enqueued [InvenTree] 5
+23:23:51 [Q] INFO Enqueued [InvenTree] 6
+23:23:51 [Q] INFO Enqueued [InvenTree] 7
+23:23:51 [Q] INFO Enqueued [InvenTree] 8
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '24b8b86d-e9bd-4d9e-8932-aa36bfa8d267', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.680574Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '20788edb-94dc-41f8-b9bc-04bd14422a91', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.684162Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'c71fc3ce-3d76-49f8-8613-8ea34e64841b', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.688817Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '054847f4-9ff3-4588-a14c-3687330aaee2', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.693559Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '05136e9b-f322-4d04-8994-750825fa87a0', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.698471Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'bf67d81f-bf8f-4aae-a279-60f27006b1e3', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.702864Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '5a3e2ce6-02ca-4a66-aee3-732ad2e6ec8f', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.715795Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'cf81634d-4c46-484d-aedd-4b7bd0a8bc79', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.719411Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '94e8bb10-9aac-4901-be2b-4e463e36af8f', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.723598Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '45528664-0f7c-4db9-a8f8-cc64f65aae04', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.727530Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '6b60f903-9bd6-402a-baa9-221fcc29e298', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.731416Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'b1d85fbd-ebd8-4b6a-8ef5-403b5658f883', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.735218Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '0999d0dc-c10d-4839-892d-8954760469ab', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.745737Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'e30a5364-f81d-4c51-971a-d3e376ac03f8', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.748745Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '059086b8-2225-4f0c-9480-55150465aa70', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.752469Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '3c6a267d-a97e-4468-95db-1506965a7d1e', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.756605Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'c6a1c49e-5a85-43d3-9dd4-439e7958849e', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.760340Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '0f4b4c10-17ac-4e43-ad75-73ba5fc581b7', 'user_id': 1, 'timestamp': '2026-11-28T23:23:51.764196Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.23:23:52 [Q] INFO Enqueued [InvenTree] 9
+.23:23:53 [Q] INFO Enqueued [InvenTree] 9
+.23:23:54 [Q] INFO Enqueued [InvenTree] 9
+.23:23:55 [Q] INFO Enqueued [InvenTree] 9
+...{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '07661469-9739-46fb-83c8-0913eb04145d', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.139116Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '3d7457fa-c08e-4dad-a6e8-2c3789839595', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.147070Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '434da43c-d68a-4adb-b4b4-6677745ef43c', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.159338Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '48382d79-81a6-41a0-af9b-e0d47f003aa3', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.170969Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '0455a4f2-6ceb-4ab0-b555-ba492d7a6c9d', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.182851Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': 'e6d09150-da3c-406d-952f-033e29591369', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.202605Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'ip': '127.0.0.1', 'request_id': '5c978bad-1903-4dc8-bbaf-be8ff1891b83', 'user_id': 1, 'timestamp': '2026-11-28T23:23:56.222536Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+.sssss
+======================================================================
+ERROR: test_location_barcode_basics (stock.tests.StockBarcodeTest.test_location_barcode_basics)
+Simple tests for the StockLocation barcode integration.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/stock/tests.py", line 1378, in test_location_barcode_basics
+    plugin.set_setting('INTERNAL_BARCODE_FORMAT', 'json')
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'set_setting'
+
+======================================================================
+ERROR: test_stock_item_barcode_basics (stock.tests.StockBarcodeTest.test_stock_item_barcode_basics)
+Simple tests for the StockItem barcode integration.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/stock/tests.py", line 1368, in test_stock_item_barcode_basics
+    barcode = item.barcode
+              ^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/InvenTree/models.py", line 1692, in barcode
+    return self.format_barcode()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/InvenTree/models.py", line 1655, in format_barcode
+    return generate_barcode(self)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/plugin/base/barcodes/helper.py", line 43, in generate_barcode
+    return plugin.generate(model_instance)
+           ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'generate'
+
+----------------------------------------------------------------------
+Ran 190 tests in 27.248s
+
+FAILED (errors=2, skipped=5)
+Destroying test database for alias 'default'...
+Found 190 test(s).
+System check identified no issues (0 silenced).
+Validating model instance: <class 'stock.models.StockItem'> <None>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'stock.models.StockItem'> <None>
+Validating model instance: <class 'stock.models.StockItem'> <1235>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'stock.models.StockItem'> <1236>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Warning: 201 queries executed at /api/stock/
+Warning: 107 queries executed at /api/stock/1235/serialize/
+Benchmark @ '/api/stock/1235/serialize/': 107 queries (of 150) in 0.2234s (of 7.5s max)
+Warning: 1020 queries executed at /api/stock/location/
+Warning: 115 queries executed at /api/stock/location/25/
+Benchmark @ '/api/stock/test/': 72 queries (of 100) in 0.0154s (of 0.5s max)
+Warning: 827 queries executed at /api/stock/add/
+Benchmark @ '/api/stock/add/': 827 queries (of 950) in 0.2629s (of 7.5s max)
+Warning: 829 queries executed at /api/stock/count/
+Benchmark @ '/api/stock/count/': 829 queries (of 950) in 0.2845s (of 7.5s max)
+Warning: 728 queries executed at /api/stock/transfer/
+Benchmark @ '/api/stock/transfer/': 728 queries (of 850) in 0.3685s (of 7.5s max)
+Warning: 827 queries executed at /api/stock/remove/
+Benchmark @ '/api/stock/remove/': 827 queries (of 950) in 0.2730s (of 7.5s max)
+
+25 slowest tests:
+2.6957s test_large_export (stock.test_api.StockItemListTest.test_large_export)
+1.1801s test_pagination (stock.test_api.StockItemListTest.test_pagination)
+1.1570s test_bulk_delete (stock.test_api.StockTestResultTest.test_bulk_delete)
+1.1193s test_bulk_add_query_benchmark (stock.test_api.StocktakeTest.test_bulk_add_query_benchmark)
+1.1168s test_bulk_move_query_benchmark (stock.test_api.StocktakeTest.test_bulk_move_query_benchmark)
+1.1062s test_export (stock.test_api.StockItemListTest.test_export)
+1.0293s test_bulk_remove_query_benchmark (stock.test_api.StocktakeTest.test_bulk_remove_query_benchmark)
+1.0284s test_bulk_count_query_benchmark (stock.test_api.StocktakeTest.test_bulk_count_query_benchmark)
+0.8115s test_bulk_set_parent (stock.test_api.StockLocationTest.test_bulk_set_parent)
+0.6822s test_delete (stock.test_api.StockItemDeletionTest.test_delete)
+0.6585s test_ordering (stock.test_api.StockItemListTest.test_ordering)
+0.5368s test_bulk_serialize_benchmark (stock.test_api.StockItemTest.test_bulk_serialize_benchmark)
+0.5104s test_stock_location_tree (stock.test_api.StockLocationTest.test_stock_location_tree)
+0.4981s test_custom_status (stock.test_api.CustomStockItemStatusTest.test_custom_status)
+0.4543s test_custom_status_query_count (stock.test_api.CustomStockItemStatusTest.test_custom_status_query_count)
+0.4438s test_duplicate_item_tests (stock.tests.TestResultTest.test_duplicate_item_tests)
+0.4080s test_query_count (stock.test_api.StockItemListTest.test_query_count)
+0.3507s test_filter_by_company (stock.test_api.StockItemListTest.test_filter_by_company)
+0.3376s test_stocktake_batch_events (stock.tests.StockTest.test_stocktake_batch_events)
+0.3187s test_bulk_batch_change (stock.test_api.StockItemTest.test_bulk_batch_change)
+0.2885s test_stock_location_delete (stock.test_api.StockLocationTest.test_stock_location_delete)
+0.2732s test_stocktake_events_outside_batch (stock.tests.StockTest.test_stocktake_events_outside_batch)
+0.2493s test_action (stock.test_api.StocktakeTest.test_action)
+0.2480s test_output_options (stock.test_api.StockItemTest.test_output_options)
+0.2444s test_default_expiry (stock.test_api.StockItemTest.test_default_expiry)
