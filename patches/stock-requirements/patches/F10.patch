@@ -1,0 +1,17 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -1062,13 +1062,6 @@
+         - The location is not structural
+         - Quantity must be 1 if the StockItem has a serial number
+         """
+-        if self.location is not None and self.location.structural:
+-            raise ValidationError({
+-                'location': _(
+-                    'Stock items cannot be located into structural stock locations!'
+-                )
+-            })
+-
+         super().clean()
+ 
+         # Strip serial number field

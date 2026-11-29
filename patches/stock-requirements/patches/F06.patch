@@ -1,0 +1,13 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -2959,9 +2959,6 @@
+         split_transfer_deltas = kwargs.pop('split_transfer_deltas', None)
+ 
+         # Cannot split a stock item which is in production
+-        if self.is_building and not allow_production:
+-            raise ValidationError(_('Stock item is currently in production'))
+-
+         try:
+             # Exit early if the provided quantity is invalid
+             quantity = Decimal(quantity)

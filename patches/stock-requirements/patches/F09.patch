@@ -1,0 +1,21 @@
+diff --git a/inventree/src/backend/InvenTree/stock/serializers.py b/inventree/src/backend/InvenTree/stock/serializers.py
+--- a/inventree/src/backend/InvenTree/stock/serializers.py
++++ b/inventree/src/backend/InvenTree/stock/serializers.py
+@@ -1823,16 +1823,13 @@
+         return stock_item
+ 
+     quantity = serializers.DecimalField(
+-        max_digits=15, decimal_places=5, min_value=Decimal(0), required=True
++        max_digits=15, decimal_places=5, required=True
+     )
+ 
+     def validate_quantity(self, quantity):
+         """Validate the quantity value."""
+         if self.require_non_zero and quantity <= 0:
+             raise ValidationError(_('Quantity must be greater than zero'))
+-
+-        if quantity < 0:
+-            raise ValidationError(_('Quantity must not be negative'))
+ 
+         return quantity
+ 

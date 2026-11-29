@@ -1,0 +1,12 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -2981,7 +2981,7 @@
+             return None
+ 
+         # Also doesn't make sense to split the full amount
+-        if quantity >= self.quantity:
++        if quantity > self.quantity:
+             return None
+ 
+         # Create a new StockItem object, duplicating relevant fields

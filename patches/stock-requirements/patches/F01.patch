@@ -1,0 +1,12 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -3407,7 +3407,7 @@
+             return False
+ 
+         # Ignore amounts that do not make sense
+-        if quantity <= 0:
++        if quantity < 0:
+             return False
+ 
+         # Lock the database row, so concurrent adjustments are serialized

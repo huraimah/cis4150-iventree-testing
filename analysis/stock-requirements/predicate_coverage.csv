@@ -1,0 +1,6 @@
+predicate_id,requirement,predicate,case_a,case_b,case_c,case_d,cacc_oracle
+P01,REQ-S05,"not allow_out_of_stock_transfer AND not is_in_stock","off,not-in-stock => reject","on,not-in-stock => allow","off,in-stock => allow","on,in-stock => allow","Each clause change independently flips predicate while other is held"
+P02,REQ-S09,"is_building AND not allow_production","building,allow false => reject","building,allow true => split allowed","not-building,allow false => split allowed","not-building,allow true => split allowed","Both clauses independently determine guard outcome"
+P03,REQ-S01/S02,"quantity <= 0","negative => rejected","zero => no-op for add/remove","positive => adjustment accepted","n/a","Single-clause boundary partitions"
+P04,REQ-S11,"location exists AND location.structural","structural => reject","non-structural => accept","n/a","n/a","Structural property changes result for valid location"
+P05,REQ-S15,"POST action requires stock add permission","role absent => 403","role present => accepted","n/a","n/a","Role presence changes authorization outcome"

@@ -1,0 +1,14 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -3454,10 +3454,6 @@
+         """
+         record_tracking = kwargs.pop('record_tracking', True)
+ 
+-        # Cannot remove items from a serialized part
+-        if self.serialized:
+-            return False
+-
+         try:
+             quantity = Decimal(quantity)
+         except InvalidOperation:

@@ -1,0 +1,11 @@
+diff --git a/inventree/src/backend/InvenTree/stock/api.py b/inventree/src/backend/InvenTree/stock/api.py
+--- a/inventree/src/backend/InvenTree/stock/api.py
++++ b/inventree/src/backend/InvenTree/stock/api.py
+@@ -226,6 +226,7 @@
+     """
+ 
+     queryset = StockItem.objects.none()
++    permission_classes = []
+ 
+     def get_serializer_context(self):
+         """Extend serializer context."""

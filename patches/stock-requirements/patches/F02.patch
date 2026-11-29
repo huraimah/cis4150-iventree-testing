@@ -1,0 +1,21 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -3463,7 +3463,7 @@
+         except InvalidOperation:
+             return False
+ 
+-        if quantity <= 0:
++        if quantity < 0:
+             return False
+ 
+         # Lock the database row, so concurrent adjustments are serialized
+@@ -3476,7 +3476,7 @@
+         # the current database value rather than a potentially stale copy
+         quantity = min(quantity, self.quantity)
+ 
+-        if quantity <= 0:
++        if quantity < 0:
+             return False
+ 
+         deltas = {}

@@ -1,0 +1,12 @@
+diff --git a/inventree/src/frontend/src/forms/StockForms.tsx b/inventree/src/frontend/src/forms/StockForms.tsx
+--- a/inventree/src/frontend/src/forms/StockForms.tsx
++++ b/inventree/src/frontend/src/forms/StockForms.tsx
+@@ -1653,7 +1653,7 @@
+   const initialValue = mapAdjustmentItems(validItems).map((elem) => {
+     return {
+       ...elem,
+-      quantity: 0
++      quantity: 1
+     };
+   });
+ 

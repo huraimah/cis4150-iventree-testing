@@ -34,3 +34,15 @@ Failing tests:
   ERROR   stock.tests.StockBarcodeTest.test_stock_item_barcode_basics
 raw log: evidence/logs/20261128_182756_baseline_run3.log
 
+=== 2026-11-28 22:23:34  req15_preexisting_baseline  [FAIL] ===
+commit a8a867400 | modules: stock.tests stock.test_api
+TOTAL   found 190 | ran 190 | passed 183 | failed 0 | errors 2 | skipped 5
+time    27.761s test time, 61s wall
+By layer:
+  unit (models/helpers, no HTTP)                ran  64 | passed  57 | failed 0 | errors 2 | skipped 5
+  integration (API, in-process test client)     ran 126 | passed 126 | failed 0 | errors 0 | skipped 0
+Failing tests:
+  ERROR   stock.tests.StockBarcodeTest.test_location_barcode_basics
+  ERROR   stock.tests.StockBarcodeTest.test_stock_item_barcode_basics
+raw log: evidence/logs/20261128_222232_req15_preexisting_baseline.log
+

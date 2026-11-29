@@ -1,0 +1,14 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -3397,10 +3397,6 @@
+             notes: Optional notes for the stock addition
+             status: Optionally adjust the stock status
+         """
+-        # Cannot add items to a serialized part
+-        if self.serialized:
+-            return False
+-
+         try:
+             quantity = Decimal(quantity)
+         except InvalidOperation:

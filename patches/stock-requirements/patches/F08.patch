@@ -1,0 +1,12 @@
+diff --git a/inventree/src/backend/InvenTree/stock/models.py b/inventree/src/backend/InvenTree/stock/models.py
+--- a/inventree/src/backend/InvenTree/stock/models.py
++++ b/inventree/src/backend/InvenTree/stock/models.py
+@@ -3271,7 +3271,7 @@
+         except (InvalidOperation, ValueError):
+             return
+ 
+-        quantity = max(quantity, 0)
++        quantity = max(quantity, 1)
+ 
+         # No change if the quantity is the same as the current quantity
+         if self.quantity == quantity:
