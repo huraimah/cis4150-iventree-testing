@@ -1,0 +1,38 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________ test_req_s10_update_quantity_never_persists_negative_stock __________
+
+stock_context = namespace(part=<Part: Requirement part a759ec60b3 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x111daf7e0>, make_api_client=<function stock_context.<locals>.make_api_client at 0x111daf380>)
+
+    @pytest.mark.req_s10
+    def test_req_s10_update_quantity_never_persists_negative_stock(stock_context):
+        """The internal quantity updater clamps negative values to zero."""
+        item = stock_context.make_item(quantity=4)
+    
+        assert item.updateQuantity(-1) is True
+    
+        item.refresh_from_db()
+>       assert item.quantity == 0
+E       AssertionError: assert Decimal('1.00000') == 0
+E        +  where Decimal('1.00000') = <StockItem: 1 x Requirement part a759ec60b3 @ Requirement source a759ec60b3>.quantity
+
+tests/test_stock_unit_requirements.py:103: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:28:14 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+tests/test_stock_unit_requirements.py::test_req_s10_update_quantity_never_persists_negative_stock
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/backends/utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+    warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_unit_requirements.py::test_req_s10_update_quantity_never_persists_negative_stock
+1 failed, 2 warnings in 42.89s

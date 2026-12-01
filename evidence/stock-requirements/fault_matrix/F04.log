@@ -1,0 +1,37 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________ test_req_s06_serialized_item_cannot_be_added_removed_or_split _________
+
+stock_context = namespace(part=<Part: Requirement part 71c671a29a - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x13d9a7a60>, make_api_client=<function stock_context.<locals>.make_api_client at 0x13d9a7600>)
+
+    @pytest.mark.req_s06
+    def test_req_s06_serialized_item_cannot_be_added_removed_or_split(stock_context):
+        """Serialized stock remains at quantity one under non-transfer adjustments."""
+        part = stock_context.make_part("Serialized unit part", trackable=True)
+        item = stock_context.make_item(
+            part=part, quantity=1, serial="REQ-S06-UNIT-001"
+        )
+    
+        assert item.add_stock(1, stock_context.user) is False
+>       assert item.take_stock(1, stock_context.user) is False
+E       assert True is False
+E        +  where True = take_stock(1, <User: reqtest-0a0ebc4607ce438eaa8fd31fd8068495>)
+E        +    where take_stock = <StockItem: Serialized unit part 3d1079ca #REQ-S06-UNIT-001 @ Requirement source 71c671a29a>.take_stock
+E        +    and   <User: reqtest-0a0ebc4607ce438eaa8fd31fd8068495> = namespace(part=<Part: Requirement part 71c671a29a - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x13d9a7a60>, make_api_client=<function stock_context.<locals>.make_api_client at 0x13d9a7600>).user
+
+tests/test_stock_unit_requirements.py:147: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:25:18 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_unit_requirements.py::test_req_s06_serialized_item_cannot_be_added_removed_or_split
+1 failed, 1 warning in 35.56s

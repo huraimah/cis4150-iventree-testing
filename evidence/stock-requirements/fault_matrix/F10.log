@@ -1,0 +1,38 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______________ test_req_s11_model_rejects_structural_destination _______________
+
+stock_context = namespace(part=<Part: Requirement part ab02a21f8c - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x153ee6520>, make_api_client=<function stock_context.<locals>.make_api_client at 0x153ee60c0>)
+
+    @pytest.mark.req_s11
+    def test_req_s11_model_rejects_structural_destination(stock_context):
+        """Saving a move into a structural location is rejected by model validation."""
+        structural = StockLocation.objects.create(
+            name="REQ-S11 model structural location", structural=True
+        )
+        item = stock_context.make_item()
+    
+>       with pytest.raises(ValidationError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValidationError
+
+tests/test_stock_unit_requirements.py:114: Failed
+----------------------------- Captured stderr call -----------------------------
+00:29:50 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+tests/test_stock_unit_requirements.py::test_req_s11_model_rejects_structural_destination
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/backends/utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+    warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_unit_requirements.py::test_req_s11_model_rejects_structural_destination
+1 failed, 2 warnings in 39.02s

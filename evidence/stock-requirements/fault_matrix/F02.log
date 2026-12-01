@@ -1,0 +1,39 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+__________________ test_req_s02_zero_add_and_remove_are_noops __________________
+
+stock_context = namespace(part=<Part: Requirement part e456571a61 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x13b519c60>, make_api_client=<function stock_context.<locals>.make_api_client at 0x13b519800>)
+
+    @pytest.mark.req_s02
+    def test_req_s02_zero_add_and_remove_are_noops(stock_context):
+        """Zero-quantity model adjustments do not change quantity or create events."""
+        item = stock_context.make_item()
+        content_type = ContentType.objects.get_for_model(StockItem)
+        events = AuditLogEntry.objects.filter(
+            content_type=content_type, object_pk=str(item.pk)
+        )
+        events_before = events.count()
+    
+        assert item.add_stock(0, stock_context.user) is False
+>       assert item.take_stock(0, stock_context.user) is False
+E       assert True is False
+E        +  where True = take_stock(0, <User: reqtest-d97ec131476f4b91ae9abcd55acff5da>)
+E        +    where take_stock = <StockItem: 10 x Requirement part e456571a61 @ Requirement source e456571a61>.take_stock
+E        +    and   <User: reqtest-d97ec131476f4b91ae9abcd55acff5da> = namespace(part=<Part: Requirement part e456571a61 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x13b519c60>, make_api_client=<function stock_context.<locals>.make_api_client at 0x13b519800>).user
+
+tests/test_stock_unit_requirements.py:46: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:23:45 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_unit_requirements.py::test_req_s02_zero_add_and_remove_are_noops
+1 failed, 1 warning in 35.94s

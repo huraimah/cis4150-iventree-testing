@@ -1,0 +1,300 @@
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+___ test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count] ___
+
+stock_context = namespace(part=<Part: Requirement part 5aff079dd3 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x1641d5b20>, make_api_client=<function stock_context.<locals>.make_api_client at 0x1641d5940>)
+endpoint = 'api-stock-count'
+
+    @pytest.mark.req_s15
+    @pytest.mark.parametrize(
+        "endpoint",
+        (
+            "api-stock-count",
+            "api-stock-add",
+            "api-stock-remove",
+            "api-stock-transfer",
+        ),
+    )
+    def test_req_s15_user_without_stock_add_cannot_adjust_stock(stock_context, endpoint):
+        """Adjustment endpoints reject a user without the required stock role."""
+        item = stock_context.make_item(quantity=5)
+        client, _ = stock_context.make_api_client(
+            roles=("stock.view", "stock_location.view", "part.view")
+        )
+    
+>       post_adjustment(
+            client,
+            stock_context,
+            endpoint,
+            item,
+            1,
+            expected_status=403,
+        )
+
+tests/test_stock_api_requirements.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = <rest_framework.test.APIClient object at 0x1644860d0>
+context = namespace(part=<Part: Requirement part 5aff079dd3 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x1641d5b20>, make_api_client=<function stock_context.<locals>.make_api_client at 0x1641d5940>)
+endpoint = 'api-stock-count'
+item = <StockItem: 5 x Requirement part 5aff079dd3 @ Requirement source 5aff079dd3>
+quantity = 1, expected_status = 403, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+>       assert response.status_code == expected_status, response.data
+E       AssertionError: {'items': [{'pk': 1, 'quantity': '1.00000', 'status': None, 'merge': False}], 'location': None}
+E       assert 201 == 403
+E        +  where 201 = <Response status_code=201, "application/json">.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:30:30 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+____ test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add] ____
+
+stock_context = namespace(part=<Part: Requirement part 6442b173c1 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x1440e53a0>, make_api_client=<function stock_context.<locals>.make_api_client at 0x1440e6160>)
+endpoint = 'api-stock-add'
+
+    @pytest.mark.req_s15
+    @pytest.mark.parametrize(
+        "endpoint",
+        (
+            "api-stock-count",
+            "api-stock-add",
+            "api-stock-remove",
+            "api-stock-transfer",
+        ),
+    )
+    def test_req_s15_user_without_stock_add_cannot_adjust_stock(stock_context, endpoint):
+        """Adjustment endpoints reject a user without the required stock role."""
+        item = stock_context.make_item(quantity=5)
+        client, _ = stock_context.make_api_client(
+            roles=("stock.view", "stock_location.view", "part.view")
+        )
+    
+>       post_adjustment(
+            client,
+            stock_context,
+            endpoint,
+            item,
+            1,
+            expected_status=403,
+        )
+
+tests/test_stock_api_requirements.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = <rest_framework.test.APIClient object at 0x1252655b0>
+context = namespace(part=<Part: Requirement part 6442b173c1 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x1440e53a0>, make_api_client=<function stock_context.<locals>.make_api_client at 0x1440e6160>)
+endpoint = 'api-stock-add'
+item = <StockItem: 5 x Requirement part 6442b173c1 @ Requirement source 6442b173c1>
+quantity = 1, expected_status = 403, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+>       assert response.status_code == expected_status, response.data
+E       AssertionError: {'items': [{'pk': 1, 'quantity': '1.00000', 'status': None, 'merge': False}]}
+E       assert 201 == 403
+E        +  where 201 = <Response status_code=201, "application/json">.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:30:31 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+__ test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove] ___
+
+stock_context = namespace(part=<Part: Requirement part 77cb79a23b - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x11656bb00>, make_api_client=<function stock_context.<locals>.make_api_client at 0x116568f40>)
+endpoint = 'api-stock-remove'
+
+    @pytest.mark.req_s15
+    @pytest.mark.parametrize(
+        "endpoint",
+        (
+            "api-stock-count",
+            "api-stock-add",
+            "api-stock-remove",
+            "api-stock-transfer",
+        ),
+    )
+    def test_req_s15_user_without_stock_add_cannot_adjust_stock(stock_context, endpoint):
+        """Adjustment endpoints reject a user without the required stock role."""
+        item = stock_context.make_item(quantity=5)
+        client, _ = stock_context.make_api_client(
+            roles=("stock.view", "stock_location.view", "part.view")
+        )
+    
+>       post_adjustment(
+            client,
+            stock_context,
+            endpoint,
+            item,
+            1,
+            expected_status=403,
+        )
+
+tests/test_stock_api_requirements.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = <rest_framework.test.APIClient object at 0x125027770>
+context = namespace(part=<Part: Requirement part 77cb79a23b - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x11656bb00>, make_api_client=<function stock_context.<locals>.make_api_client at 0x116568f40>)
+endpoint = 'api-stock-remove'
+item = <StockItem: 5 x Requirement part 77cb79a23b @ Requirement source 77cb79a23b>
+quantity = 1, expected_status = 403, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+>       assert response.status_code == expected_status, response.data
+E       AssertionError: {'items': [{'pk': 1, 'quantity': '1.00000', 'status': None, 'merge': False}]}
+E       assert 201 == 403
+E        +  where 201 = <Response status_code=201, "application/json">.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:30:31 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+_ test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer] __
+
+stock_context = namespace(part=<Part: Requirement part a8fc25d208 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x164eb6340>, make_api_client=<function stock_context.<locals>.make_api_client at 0x164eb63e0>)
+endpoint = 'api-stock-transfer'
+
+    @pytest.mark.req_s15
+    @pytest.mark.parametrize(
+        "endpoint",
+        (
+            "api-stock-count",
+            "api-stock-add",
+            "api-stock-remove",
+            "api-stock-transfer",
+        ),
+    )
+    def test_req_s15_user_without_stock_add_cannot_adjust_stock(stock_context, endpoint):
+        """Adjustment endpoints reject a user without the required stock role."""
+        item = stock_context.make_item(quantity=5)
+        client, _ = stock_context.make_api_client(
+            roles=("stock.view", "stock_location.view", "part.view")
+        )
+    
+>       post_adjustment(
+            client,
+            stock_context,
+            endpoint,
+            item,
+            1,
+            expected_status=403,
+        )
+
+tests/test_stock_api_requirements.py:390: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = <rest_framework.test.APIClient object at 0x164f12250>
+context = namespace(part=<Part: Requirement part a8fc25d208 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x164eb6340>, make_api_client=<function stock_context.<locals>.make_api_client at 0x164eb63e0>)
+endpoint = 'api-stock-transfer'
+item = <StockItem: 5 x Requirement part a8fc25d208 @ Requirement source a8fc25d208>
+quantity = 1, expected_status = 403, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+>       assert response.status_code == expected_status, response.data
+E       AssertionError: {'items': [{'pk': 1, 'quantity': '1.00000', 'status': None, 'merge': False}], 'location': 2}
+E       assert 201 == 403
+E        +  where 201 = <Response status_code=201, "application/json">.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:30:32 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count]
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/backends/utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+    warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count]
+FAILED tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add]
+FAILED tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove]
+FAILED tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer]
+4 failed, 2 warnings in 37.35s
