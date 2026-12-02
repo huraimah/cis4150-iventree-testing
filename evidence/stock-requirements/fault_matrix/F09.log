@@ -1,0 +1,75 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_______ test_req_s01_negative_quantity_is_rejected_without_state_change ________
+
+stock_context = namespace(part=<Part: Requirement part 0e94373a64 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x164c24ea0>, make_api_client=<function stock_context.<locals>.make_api_client at 0x164c24cc0>)
+
+    @pytest.mark.req_s01
+    def test_req_s01_negative_quantity_is_rejected_without_state_change(stock_context):
+        """Negative quantities are rejected at every adjustment endpoint."""
+        for endpoint in (
+            "api-stock-count",
+            "api-stock-add",
+            "api-stock-remove",
+            "api-stock-transfer",
+        ):
+            item = stock_context.make_item()
+>           post_adjustment(
+                stock_context.api_client,
+                stock_context,
+                endpoint,
+                item,
+                -1,
+                expected_status=400,
+            )
+
+tests/test_stock_api_requirements.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = <rest_framework.test.APIClient object at 0x114e7f770>
+context = namespace(part=<Part: Requirement part 0e94373a64 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x164c24ea0>, make_api_client=<function stock_context.<locals>.make_api_client at 0x164c24cc0>)
+endpoint = 'api-stock-count'
+item = <StockItem: 10 x Requirement part 0e94373a64 @ Requirement source 0e94373a64>
+quantity = -1, expected_status = 400, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+>       assert response.status_code == expected_status, response.data
+E       AssertionError: {'items': [{'pk': 1, 'quantity': '-1.00000', 'status': None, 'merge': False}], 'location': None}
+E       assert 201 == 400
+E        +  where 201 = <Response status_code=201, "application/json">.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:29:06 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/hamza/Desktop/cis4150/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_api_requirements.py::test_req_s01_negative_quantity_is_rejected_without_state_change
+1 failed, 1 warning in 49.76s
