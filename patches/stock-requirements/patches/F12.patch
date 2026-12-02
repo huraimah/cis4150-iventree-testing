@@ -1,12 +1,9 @@
 diff --git a/inventree/src/frontend/src/forms/StockForms.tsx b/inventree/src/frontend/src/forms/StockForms.tsx
 --- a/inventree/src/frontend/src/forms/StockForms.tsx
 +++ b/inventree/src/frontend/src/forms/StockForms.tsx
-@@ -1653,7 +1653,7 @@
-   const initialValue = mapAdjustmentItems(validItems).map((elem) => {
-     return {
-       ...elem,
--      quantity: 0
-+      quantity: 1
-     };
-   });
+@@ -1237,3 +1237,3 @@
+   const [quantity, setQuantity] = useState<StockItemQuantity>(
+-    add ? 0 : (props.item?.quantity ?? 0)
++    add ? 1 : (props.item?.quantity ?? 0)
+   );
  

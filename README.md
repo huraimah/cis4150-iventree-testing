@@ -26,7 +26,7 @@ The test references in these tables are provisional, not tests that already exis
 
 The files in `patches/stock-requirements/patches/` are deliberately faulty changes for testing. They are not production fixes. We should commit the patch files as test inputs, not apply them permanently or commit a modified InvenTree source tree.
 
-F12 is a UI fault and needs a UI test. It also needs a separately configured InvenTree test instance. The system-test settings are supplied through `INVENTREE_SYSTEM_*` environment variables; credentials should never be committed. The F12 test reference in the catalog is provisional and should be updated after the test location and name are agreed.
+F12 is a UI fault with its oracle in `ui_tests/`. It needs a separately configured InvenTree test instance and browser. The system-test settings are supplied through `INVENTREE_SYSTEM_*` environment variables; credentials should never be committed.
 
 ## Remaining work
 
