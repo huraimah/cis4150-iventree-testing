@@ -1,0 +1,1 @@
+"""System tests for Duaa's InvenTree handoff bundle."""

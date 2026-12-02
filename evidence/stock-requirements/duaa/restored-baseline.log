@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /Users/duaaimran/Desktop/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from ini)
+rootdir: /Users/duaaimran/Desktop/cis4150-iventree-testing
+configfile: pytest.ini
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 4 items
+
+system_tests/test_stock_http.py::test_system_req_s02_zero_add_does_not_change_stock PASSED [ 25%]
+system_tests/test_stock_http.py::test_system_req_s02_zero_transfer_is_rejected_without_state_change PASSED [ 50%]
+system_tests/test_stock_http.py::test_system_req_s11_structural_destination_is_rejected PASSED [ 75%]
+ui_tests/test_stock_adjustments.py::test_ui_req_s02_zero_quantity_add_is_a_noop PASSED [100%]
+
+=============================== warnings summary ===============================
+venv/lib/python3.12/site-packages/stdimage/models.py:22
+  /Users/duaaimran/Desktop/cis4150-iventree-testing/venv/lib/python3.12/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /Users/duaaimran/Desktop/cis4150-iventree-testing/evidence/stock-requirements/duaa/restored-baseline.xml -
+========================= 4 passed, 1 warning in 7.01s =========================

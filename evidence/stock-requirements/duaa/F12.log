@@ -1,0 +1,89 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /Users/duaaimran/Desktop/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from ini)
+rootdir: /Users/duaaimran/Desktop/cis4150-iventree-testing
+configfile: pytest.ini
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 1 item
+
+ui_tests/test_stock_adjustments.py::test_ui_req_s02_zero_quantity_add_is_a_noop FAILED [100%]
+
+=================================== FAILURES ===================================
+_________________ test_ui_req_s02_zero_quantity_add_is_a_noop __________________
+
+browser_stock = (SystemConfig(base_url='http://127.0.0.1:8000', username='duaaimran', part_id=1, source_location_id=1, destination_loc....0, 'serial': None, ...}, <selenium.webdriver.chrome.webdriver.WebDriver (session="4ff559627fb159510cc463b4e2feb55e")>)
+
+    @pytest.mark.req_s02
+    def test_ui_req_s02_zero_quantity_add_is_a_noop(browser_stock):
+        """The Add Stock UI defaults to zero and submitting it leaves stock unchanged."""
+        config, session, item, driver = browser_stock
+        before = get_stock_item(session, config, item["pk"])
+        wait = WebDriverWait(driver, 25)
+    
+        driver.get(f"{config.base_url}/stock/item/{item['pk']}/")
+    
+        username_input = WebDriverWait(driver, 25).until(
+            EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
+            )
+        )
+        username_input.send_keys(config.username)
+        driver.find_element(
+            By.CSS_SELECTOR, 'input[aria-label="login-password"]'
+        ).send_keys(config.password)
+        driver.find_element(By.CSS_SELECTOR, 'button[type="submit"]').click()
+    
+        wait.until(
+            EC.invisibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
+            )
+        )
+        driver.get(f"{config.base_url}/stock/item/{item['pk']}/")
+    
+        wait.until(
+            EC.element_to_be_clickable(
+                (By.CSS_SELECTOR, 'button[aria-label="action-menu-stock-operations"]')
+            )
+        ).click()
+        wait.until(
+            EC.element_to_be_clickable(
+                (By.XPATH, "//*[@role='menuitem' and normalize-space()='Add Stock']")
+            )
+        ).click()
+    
+        quantity_input = wait.until(
+            EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="number-field-quantity"]')
+            )
+        )
+        assert quantity_input.get_attribute("value") == "0"
+        modal = wait.until(
+            EC.visibility_of_element_located((By.CSS_SELECTOR, '[role="dialog"]'))
+        )
+    
+        driver.find_element(
+            By.XPATH, "//button[normalize-space()='Submit']"
+        ).click()
+        wait.until(EC.invisibility_of_element(modal))
+    
+        after = get_stock_item(session, config, item["pk"])
+>       assert stock_quantity(after) == stock_quantity(before)
+E       AssertionError: assert Decimal('11.0') == Decimal('10.0')
+E        +  where Decimal('11.0') = stock_quantity({'pk': 1, 'part': 1, 'quantity': 11.0, 'serial': None, ...})
+E        +  and   Decimal('10.0') = stock_quantity({'pk': 1, 'part': 1, 'quantity': 10.0, 'serial': None, ...})
+
+ui_tests/test_stock_adjustments.py:111: AssertionError
+=============================== warnings summary ===============================
+venv/lib/python3.12/site-packages/stdimage/models.py:22
+  /Users/duaaimran/Desktop/cis4150-iventree-testing/venv/lib/python3.12/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /Users/duaaimran/Desktop/cis4150-iventree-testing/evidence/stock-requirements/duaa/F12.xml -
+=========================== short test summary info ============================
+FAILED ui_tests/test_stock_adjustments.py::test_ui_req_s02_zero_quantity_add_is_a_noop
+========================= 1 failed, 1 warning in 5.68s =========================
