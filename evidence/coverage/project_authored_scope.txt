@@ -1,0 +1,14 @@
+file                   function                         stmts  stmt cov  branches    br cov
+stock/api.py           (whole file)                  292/584   50.0%    0/108    0.0%
+stock/models.py        StockItem.add_stock            17/20    85.0%    5/6     83.3%
+stock/models.py        StockItem.can_merge            23/29    79.3%   17/24    70.8%
+stock/models.py        StockItem.is_in_stock           5/9     55.6%    4/8     50.0%
+stock/models.py        StockItem.merge_stock_items     0/62     0.0%    0/34     0.0%
+stock/models.py        StockItem.move                 27/33    81.8%    8/12    66.7%
+stock/models.py        StockItem.splitStock           35/48    72.9%   11/18    61.1%
+stock/models.py        StockItem.stocktake            24/33    72.7%    6/12    50.0%
+stock/models.py        StockItem.take_stock           22/27    81.5%    7/10    70.0%
+stock/models.py        StockItem.updateQuantity       10/16    62.5%    3/6     50.0%
+stock/serializers.py   (whole file)                  391/693   56.4%   47/188   25.0%
+----------------------------------------------------------------------------------------------------
+IN-SCOPE MODEL FUNCTIONS: statements 163/277 (58.8%), branches 61/130 (46.9%)

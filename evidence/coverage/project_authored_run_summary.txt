@@ -1,0 +1,20 @@
+Project-authored test coverage run
+
+Test selection: tests/test_stock_unit_requirements.py (11 tests) and
+tests/test_stock_api_requirements.py (15 tests).
+Result: 26 passed, 1 deprecation warning, in 73.39 seconds.
+Coverage configuration: coverage.rc (branch coverage enabled; source packages
+part, stock, and company; test and migration files omitted).
+
+In-scope StockItem model functions: 163/277 statements (58.8%) and
+61/130 branches (46.9%).
+stock/api.py: 292/584 statements (50.0%) and 0/108 branches (0.0%).
+stock/serializers.py: 391/693 statements (56.4%) and 47/188 branches (25.0%).
+
+This is separate from evidence/coverage/baseline_scope.txt, which was produced
+by run_coverage.sh using InvenTree's prewritten stock.tests and stock.test_api
+suite (190 tests found).
+
+Machine-readable evidence: project_authored.data, project_authored.json, and
+project_authored_scope.csv. Reproduction command:
+./run_project_coverage.sh project-authored-rerun
