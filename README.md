@@ -159,6 +159,21 @@ It samples 50 mutants from selected `StockItem` methods in `stock/models.py` and
 - Survivor review is recorded in `evidence/stock-requirements/mutation/survivor_classification.csv`: 27 behavioral test-gap candidates, 16 error-message/field-key changes that the tests do not assert, and 1 unverified equivalence candidate. No survivor is confirmed equivalent.
 - The upstream API performance tests were not run: collection failed because `inventree.api.InvenTreeAPI` is missing from this environment. The benchmark file was statically inspected (42 parametrized cases), but there are no valid benchmark timings.
 
+## Mapping the report to the evidence
+
+| Report item | Evidence file(s) |
+|---|---|
+| Table 1: test counts per layer | Our suites: `tests/`, `system_tests/`, `ui_tests/`. InvenTree Django 64 + 126: `evidence/results.csv`, `evidence/logs/`. Playwright 20: `evidence/stock-requirements/baselines/playwright-chromium.log`. Benchmark 42 cases (read, not run): `evidence/stock-requirements/baselines/api-benchmark-summary.txt` |
+| Table 2: requirements and the faults aimed at them | `analysis/stock-requirements/requirements_matrix.csv`, `input_partitions.csv`, `predicate_coverage.csv`; `patches/stock-requirements/fault_catalog.csv` |
+| Table 3: measures and tools | `runners/`, `analysis/scope_coverage.py`, `coverage.rc` |
+| Table 4: clean-code results | Django baseline: `evidence/results.csv`, `evidence/logs/`. Our unit and API tests: `evidence/stock-requirements/repeatability/backend-summary.txt`. System and UI: `evidence/stock-requirements/repeatability/system_ui_summary.csv`. Coverage: `evidence/coverage/baseline_scope.txt` and `project_authored_scope.txt`. Playwright: `baselines/playwright-chromium.log` |
+| Table 5: faults caught by each suite | Our four layers: `evidence/stock-requirements/cross_layer_matrix/cross_layer_detection_matrix.csv`. InvenTree Django suite: `evidence/stock-requirements/upstream_fault_matrix/upstream_django_detection_matrix.csv`. Playwright on F12: `upstream_fault_matrix/playwright_F12_summary.txt` and `playwright_F12_mutation_bounded.log`. First unit and API matrix: `evidence/stock-requirements/fault_matrix/detection_matrix.csv` |
+| Section 4.1: benchmark file | `evidence/stock-requirements/baselines/api-benchmark-1.log` (collection error) |
+| Section 4.4: mutation testing | `evidence/stock-requirements/mutation/summary.txt`, `sampled_mutants.csv`, `mutant_outcomes.csv`, `survivor_classification.csv` |
+| Section 4.5: run times and cost | `cross_layer_detection_matrix.csv` (`*_seconds` columns), `upstream_django_detection_matrix.csv` (`elapsed_seconds`); test-code lines are `wc -l` of the files in `tests/`, `system_tests/`, `ui_tests/` |
+| Appendix B, Table B1: coverage per method | `evidence/coverage/baseline_scope.csv`, `evidence/coverage/project_authored_scope.csv` |
+| Appendix A: work history | `evidence/WORKLOG.md` and the git log |
+
 ## REQ-S10 decision
 
 The team approved this interpretation of REQ-S10: removing more than the available quantity removes only what is in stock, and transferring more than the available quantity moves the existing item without creating extra stock. The unit and API tests verify this behavior.
