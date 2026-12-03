@@ -1,0 +1,10 @@
+.                                                                        [100%]
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 1 warning in 7.34s

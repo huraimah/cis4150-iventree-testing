@@ -1,0 +1,41 @@
+.......F.......                                                          [100%]
+=================================== FAILURES ===================================
+____ test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item _____
+
+stock_context = namespace(part=<Part: Requirement part de01df3ccd - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x122e368e0>, make_api_client=<function stock_context.<locals>.make_api_client at 0x122e34d60>)
+
+    @pytest.mark.req_s10
+    def test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item(
+        stock_context,
+    ):
+        """Over-removal is clamped; over-transfer relocates only the existing item."""
+        item = stock_context.make_item(quantity=4)
+        post_adjustment(
+            stock_context.api_client,
+            stock_context,
+            "api-stock-remove",
+            item,
+            9,
+        )
+    
+        item.refresh_from_db()
+>       assert item.quantity == 0
+E       AssertionError: assert Decimal('1.00000') == 0
+E        +  where Decimal('1.00000') = <StockItem: 1 x Requirement part de01df3ccd @ Requirement source de01df3ccd>.quantity
+
+tests/test_stock_api_requirements.py:250: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:55:00 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_api_requirements.py::test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item
+1 failed, 14 passed, 1 warning in 34.92s

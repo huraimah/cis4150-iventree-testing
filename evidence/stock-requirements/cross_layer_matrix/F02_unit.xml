@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="11" time="42.149" timestamp="2026-12-03T00:43:54.858732+00:00" hostname="ba:9e:7f:8d:3d:6c"><testcase classname="tests.test_stock_unit_requirements" name="test_req_s01_negative_stock_adjustments_leave_quantity_unchanged" time="38.071" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s02_zero_add_and_remove_are_noops" time="0.084"><failure message="assert True is False&#10; +  where True = take_stock(0, &lt;User: reqtest-7499093761784473aa2078b5d47b16a9&gt;)&#10; +    where take_stock = &lt;StockItem: 10 x Requirement part 8bc0885d0a @ Requirement source 8bc0885d0a&gt;.take_stock&#10;[+1 more line; full report in element text]">stock_context = namespace(part=&lt;Part: Requirement part 8bc0885d0a - Part created for pytest stock requirement tests&gt;, source=&lt;StockLoc...t.&lt;locals&gt;.make_item at 0x11a3b5da0&gt;, make_api_client=&lt;function stock_context.&lt;locals&gt;.make_api_client at 0x129156160&gt;)
+
+    @pytest.mark.req_s02
+    def test_req_s02_zero_add_and_remove_are_noops(stock_context):
+        """Zero-quantity model adjustments do not change quantity or create events."""
+        item = stock_context.make_item()
+        content_type = ContentType.objects.get_for_model(StockItem)
+        events = AuditLogEntry.objects.filter(
+            content_type=content_type, object_pk=str(item.pk)
+        )
+        events_before = events.count()
+    
+        assert item.add_stock(0, stock_context.user) is False
+&gt;       assert item.take_stock(0, stock_context.user) is False
+E       assert True is False
+E        +  where True = take_stock(0, &lt;User: reqtest-7499093761784473aa2078b5d47b16a9&gt;)
+E        +    where take_stock = &lt;StockItem: 10 x Requirement part 8bc0885d0a @ Requirement source 8bc0885d0a&gt;.take_stock
+E        +    and   &lt;User: reqtest-7499093761784473aa2078b5d47b16a9&gt; = namespace(part=&lt;Part: Requirement part 8bc0885d0a - Part created for pytest stock requirement tests&gt;, source=&lt;StockLoc...t.&lt;locals&gt;.make_item at 0x11a3b5da0&gt;, make_api_client=&lt;function stock_context.&lt;locals&gt;.make_api_client at 0x129156160&gt;).user
+
+tests/test_stock_unit_requirements.py:46: AssertionError</failure></testcase><testcase classname="tests.test_stock_unit_requirements" name="test_req_s03_partial_split_preserves_source_and_child_quantities" time="0.381" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s07_full_move_preserves_item_identity" time="1.961" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s10_over_removal_clamps_to_available_quantity" time="0.367" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s10_update_quantity_never_persists_negative_stock" time="0.368" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s11_model_rejects_structural_destination" time="0.087" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s04_full_quantity_split_is_refused" time="0.085" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s06_serialized_item_cannot_be_added_removed_or_split" time="0.090" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s09_in_production_split_requires_explicit_opt_in" time="0.404" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s12_incompatible_items_cannot_merge" time="0.122" /></testsuite></testsuites>

@@ -1,0 +1,196 @@
+INVE-W1: Current branch could not be detected.
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 18:52:06,908 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 18:52:06,910 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 18:52:06,911 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 18:52:06,912 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T00:52:06.912228Z', 'logger': 'inventree', 'level': 'warning'}
+Performing system checks...
+
+System check identified no issues (0 silenced).
+December 03, 2026 - 00:52:08
+Django version 5.2.19, using settings 'InvenTree.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[03/Dec/2026 00:52:08] "GET /api/ HTTP/1.1" 200 1862
+[03/Dec/2026 00:53:35] "GET /api/stock/?part=28&include_variants=false HTTP/1.1" 200 32289
+[03/Dec/2026 00:53:35] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+[03/Dec/2026 00:53:35] "POST /api/stock/add/ HTTP/1.1" 201 73
+[03/Dec/2026 00:53:35] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+[03/Dec/2026 00:53:36] "GET /api/stock/?part=28&include_variants=false HTTP/1.1" 200 32289
+[03/Dec/2026 00:53:36] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'user_id': 1, 'request_id': 'e5ab375c-bc13-4143-ac45-30d5841f3a6e', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:36.697071Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Bad Request: /api/stock/transfer/
+[03/Dec/2026 00:53:36] "POST /api/stock/transfer/ HTTP/1.1" 400 67
+[03/Dec/2026 00:53:36] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+[03/Dec/2026 00:53:37] "GET /api/stock/?part=28&include_variants=false HTTP/1.1" 200 32289
+[03/Dec/2026 00:53:37] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'user_id': 1, 'request_id': '527b8527-a237-4770-a089-bf32b4f86f72', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:37.656131Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Bad Request: /api/stock/transfer/
+[03/Dec/2026 00:53:37] "POST /api/stock/transfer/ HTTP/1.1" 400 68
+[03/Dec/2026 00:53:37] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+[03/Dec/2026 00:53:40] "GET /api/stock/?part=28&include_variants=false HTTP/1.1" 200 32289
+[03/Dec/2026 00:53:41] "GET /api/stock/27695/ HTTP/1.1" 200 1387
+[03/Dec/2026 00:53:41] "GET /web/ HTTP/1.1" 200 3202
+[03/Dec/2026 00:53:41] "GET /static/web/assets/MobileAppView-DOuJW1Wx.js HTTP/1.1" 200 739
+[03/Dec/2026 00:53:41] "GET /static/img/favicon/manifest.json HTTP/1.1" 200 720
+[03/Dec/2026 00:53:41] "GET /static/web/assets/ThemeContext-Cf4W_d-J.js HTTP/1.1" 200 39523
+[03/Dec/2026 00:53:41] "GET /static/web/assets/DesktopAppView-F9g-DQ_C.js HTTP/1.1" 200 411753
+[03/Dec/2026 00:53:41] "GET /static/web/assets/index-a2-m8AEq.js HTTP/1.1" 200 1122884
+[03/Dec/2026 00:53:41] "GET /static/web/assets/Expand-Dgn65ln3.js HTTP/1.1" 200 23299
+[03/Dec/2026 00:53:41] "GET /static/web/assets/DesktopAppView-DfJkRRGL.css HTTP/1.1" 200 187
+[03/Dec/2026 00:53:41] "GET /static/img/favicon/favicon-32x32.png HTTP/1.1" 200 2769
+[03/Dec/2026 00:53:41] "GET /static/web/assets/messages-BqW95xut.js HTTP/1.1" 200 123040
+[03/Dec/2026 00:53:41] "GET /static/web/assets/IconUsers-Drsd7YVK.js HTTP/1.1" 200 385
+[03/Dec/2026 00:53:41] "GET /static/web/assets/IconTags-RnN3VOgF.js HTTP/1.1" 200 1508
+[03/Dec/2026 00:53:41] "GET /static/web/assets/IconDevicesPc-CftHsX5w.js HTTP/1.1" 200 398
+[03/Dec/2026 00:53:41] "GET /static/web/assets/Layout-DeOEdPC1.css HTTP/1.1" 200 3268
+[03/Dec/2026 00:53:41] "GET /static/web/assets/PluginUIFeature-DySrPI0w.js HTTP/1.1" 200 1689
+[03/Dec/2026 00:53:41,800] - Broken pipe from ('127.0.0.1', 50675)
+[03/Dec/2026 00:53:41,803] - Broken pipe from ('127.0.0.1', 50674)
+[03/Dec/2026 00:53:41,803] - Broken pipe from ('127.0.0.1', 50659)
+[03/Dec/2026 00:53:41,804] - Broken pipe from ('127.0.0.1', 50661)
+[03/Dec/2026 00:53:41,804] - Broken pipe from ('127.0.0.1', 50673)
+[03/Dec/2026 00:53:41,804] - Broken pipe from ('127.0.0.1', 50680)
+[03/Dec/2026 00:53:41] "GET /static/web/assets/ItemDetails-D3pcRIob.js HTTP/1.1" 200 6944
+[03/Dec/2026 00:53:41,805] - Broken pipe from ('127.0.0.1', 50663)
+[03/Dec/2026 00:53:41] "GET /static/web/assets/YesNoButton-TjM8PvSa.js HTTP/1.1" 200 624
+[03/Dec/2026 00:53:41,806] - Broken pipe from ('127.0.0.1', 50681)
+[03/Dec/2026 00:53:41] "GET /static/web/assets/formatters-CPe7nULv.js HTTP/1.1" 200 782
+[03/Dec/2026 00:53:41,808] - Broken pipe from ('127.0.0.1', 50683)
+[03/Dec/2026 00:53:41,809] - Broken pipe from ('127.0.0.1', 50692)
+[03/Dec/2026 00:53:41,809] - Broken pipe from ('127.0.0.1', 50685)
+[03/Dec/2026 00:53:41,809] - Broken pipe from ('127.0.0.1', 50687)
+[03/Dec/2026 00:53:41,810] - Broken pipe from ('127.0.0.1', 50689)
+[03/Dec/2026 00:53:41,810] - Broken pipe from ('127.0.0.1', 50693)
+[03/Dec/2026 00:53:42] "OPTIONS /api/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:42] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[03/Dec/2026 00:53:42] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[03/Dec/2026 00:53:42] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+{'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'request_id': '8e7df8d1-766a-438f-b98a-f344a348b175', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:42.158142Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Unauthorized: /api/auth/v1/auth/session
+[03/Dec/2026 00:53:42] "GET /api/auth/v1/auth/session HTTP/1.1" 401 120
+[03/Dec/2026 00:53:42] "GET /api/auth/v1/config HTTP/1.1" 200 430
+{'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'request_id': 'd6fd77b8-baef-41f6-80e6-acc24a15a574', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:42.170330Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Unauthorized: /api/auth/v1/auth/session
+[03/Dec/2026 00:53:42] "GET /api/auth/v1/auth/session HTTP/1.1" 401 120
+[03/Dec/2026 00:53:42] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[03/Dec/2026 00:53:42] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[03/Dec/2026 00:53:42] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[03/Dec/2026 00:53:42] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+{'event': 'Plugin registry hash mismatch after reload (attempt 1): expected 86b1442a33dfe402be672e54ff704203, found 95bf270b0e10ed29928c0e87029d0929', 'user_id': None, 'request_id': 'bf2bd70d-f863-4e3d-987a-5c67e83dc215', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:42.449053Z', 'logger': 'inventree', 'level': 'warning'}
+[03/Dec/2026 00:53:42] "GET /api/ HTTP/1.1" 200 1862
+[03/Dec/2026 00:53:42] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+{'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'request_id': '0cad9185-2f7c-4909-bb65-a6615aea5138', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:42.764033Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Unauthorized: /api/auth/v1/auth/session
+[03/Dec/2026 00:53:42] "GET /api/auth/v1/auth/session HTTP/1.1" 401 120
+[03/Dec/2026 00:53:42] "OPTIONS /api/auth/v1/auth/login HTTP/1.1" 200 0
+00:53:43 [Q] INFO Enqueued [InvenTree] 351
+[03/Dec/2026 00:53:43] "POST /api/auth/v1/auth/login HTTP/1.1" 200 270
+[03/Dec/2026 00:53:43] "OPTIONS /auth/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /auth/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/user/me/?roles=true HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /api/user/me/?roles=true HTTP/1.1" 200 6680
+[03/Dec/2026 00:53:43] "OPTIONS /api/settings/user/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/settings/global/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/generic/status/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/icons/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[03/Dec/2026 00:53:43] "GET /api/settings/user/ HTTP/1.1" 200 22339
+[03/Dec/2026 00:53:43] "GET /api/settings/global/ HTTP/1.1" 200 63183
+{'event': 'Plugin registry hash mismatch after reload (attempt 2): expected 86b1442a33dfe402be672e54ff704203, found 95bf270b0e10ed29928c0e87029d0929', 'user_id': 1, 'request_id': '57357697-353b-4008-9fee-6b531fa5b736', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:43.207371Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'INVE-E20: The plugin registry in this server process (pid 81489) does not match the plugin registry of other InvenTree processes. Plugins may be out of sync between processes - restart all InvenTree server and background worker processes.', 'user_id': 1, 'request_id': '57357697-353b-4008-9fee-6b531fa5b736', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:43.207505Z', 'logger': 'inventree', 'level': 'error'}
+/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/models/fields/__init__.py:1612: RuntimeWarning: DateTimeField NotificationEntry.updated received a naive datetime (2026-12-02 00:00:00) while time zone support is active.
+  warnings.warn(
+[03/Dec/2026 00:53:43] "GET /api/icons/ HTTP/1.1" 200 642654
+[03/Dec/2026 00:53:43] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 200 840176
+[03/Dec/2026 00:53:43] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[03/Dec/2026 00:53:43] "OPTIONS /api/plugins/ui/features/navigation/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/notifications/?read=false&limit=1 HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[03/Dec/2026 00:53:43] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[03/Dec/2026 00:53:43] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 562
+[03/Dec/2026 00:53:43] "GET /static/img/inventree.png HTTP/1.1" 200 202656
+[03/Dec/2026 00:53:43] "OPTIONS /api/stock/27695/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /api/stock/27695/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1593
+[03/Dec/2026 00:53:43] "OPTIONS /api/part/28/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/instance-info/?model_type=stockitem&model_id=27695 HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F27695%2F&target_model=stockitem&target_id=27695 HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/plugins/?active=true HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /api/instance-info/?model_type=stockitem&model_id=27695 HTTP/1.1" 200 57
+[03/Dec/2026 00:53:43] "OPTIONS /api/order/po/748/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/stock/location/8/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/company/part/32/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F27695%2Fdetails&target_model=stockitem&target_id=27695 HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/plugins/ui/features/panel/?target_model=stockitem&target_id=27695 HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "OPTIONS /api/stock/27695/serial-numbers/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:43] "GET /api/plugins/?active=true HTTP/1.1" 200 8010
+[03/Dec/2026 00:53:43] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F27695%2F&target_model=stockitem&target_id=27695 HTTP/1.1" 200 2
+[03/Dec/2026 00:53:43] "GET /api/part/28/ HTTP/1.1" 200 1183
+[03/Dec/2026 00:53:43] "GET /api/company/part/32/ HTTP/1.1" 200 505
+[03/Dec/2026 00:53:43] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F27695%2Fdetails&target_model=stockitem&target_id=27695 HTTP/1.1" 200 2
+[03/Dec/2026 00:53:43] "GET /api/stock/location/8/ HTTP/1.1" 200 442
+[03/Dec/2026 00:53:43] "GET /api/stock/27695/serial-numbers/ HTTP/1.1" 200 29
+{'code': 404, 'request': 'GET /media/part_images/0402.thumbnail.jpg', 'event': 'request_finished', 'user_id': 1, 'request_id': 'f823399b-5674-46a4-b1bb-5c5405df26e7', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:43.890814Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Not Found: /media/part_images/0402.thumbnail.jpg
+[03/Dec/2026 00:53:43] "GET /api/order/po/748/ HTTP/1.1" 200 1275
+{'code': 404, 'request': 'GET /media/part_images/0402.jpg', 'event': 'request_finished', 'user_id': 1, 'request_id': 'b5da6c35-5b65-4df7-b21b-ef6c9260c3d0', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:43.892235Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Not Found: /media/part_images/0402.jpg
+[03/Dec/2026 00:53:43] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=27695 HTTP/1.1" 200 2
+[03/Dec/2026 00:53:43] "GET /media/part_images/0402.jpg HTTP/1.1" 404 5176
+[03/Dec/2026 00:53:43] "GET /media/part_images/0402.thumbnail.jpg HTTP/1.1" 404 5216
+[03/Dec/2026 00:53:43,896] - Broken pipe from ('127.0.0.1', 50709)
+[03/Dec/2026 00:53:43,896] - Broken pipe from ('127.0.0.1', 50725)
+[03/Dec/2026 00:53:43] "GET /api/part/28/ HTTP/1.1" 200 1183
+[03/Dec/2026 00:53:44] "GET /api/auth/v1/auth/session HTTP/1.1" 200 270
+[03/Dec/2026 00:53:44] "GET /api/auth/v1/auth/session HTTP/1.1" 200 270
+[03/Dec/2026 00:53:44] "GET /api/user/me/?roles=true HTTP/1.1" 200 6680
+[03/Dec/2026 00:53:44] "GET /static/img/inventree_splash.jpg HTTP/1.1" 304 0
+[03/Dec/2026 00:53:44] "GET /auth/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:44] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 304 0
+[03/Dec/2026 00:53:44] "GET /api/user/me/?roles=true HTTP/1.1" 200 6680
+[03/Dec/2026 00:53:44] "GET /auth/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:44] "GET /api/auth/v1/config HTTP/1.1" 200 430
+[03/Dec/2026 00:53:44] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[03/Dec/2026 00:53:44] "GET /api/settings/user/ HTTP/1.1" 200 22339
+[03/Dec/2026 00:53:44] "GET /auth/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:44] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[03/Dec/2026 00:53:44] "GET /auth/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:44] "GET /api/ HTTP/1.1" 200 1924
+[03/Dec/2026 00:53:44] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[03/Dec/2026 00:53:44] "GET /static/img/inventree.png HTTP/1.1" 304 0
+[03/Dec/2026 00:53:44] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[03/Dec/2026 00:53:44] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[03/Dec/2026 00:53:44] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 562
+[03/Dec/2026 00:53:44] "GET /api/stock/27695/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1593
+{'code': 404, 'request': 'GET /media/part_images/0402.thumbnail.jpg', 'event': 'request_finished', 'user_id': 1, 'request_id': '3a6a8ac9-b84a-4008-9a87-d3ee741028aa', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:44.654202Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Not Found: /media/part_images/0402.thumbnail.jpg
+[03/Dec/2026 00:53:44] "GET /media/part_images/0402.thumbnail.jpg HTTP/1.1" 404 5216
+[03/Dec/2026 00:53:44,663] - Broken pipe from ('127.0.0.1', 50731)
+[03/Dec/2026 00:53:44] "GET /api/instance-info/?model_type=stockitem&model_id=27695 HTTP/1.1" 200 57
+{'code': 404, 'request': 'GET /media/part_images/0402.jpg', 'event': 'request_finished', 'user_id': 1, 'request_id': 'ab839a4c-e826-484d-aa74-daffe3f95249', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:44.670380Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Not Found: /media/part_images/0402.jpg
+[03/Dec/2026 00:53:44] "GET /api/plugins/?active=true HTTP/1.1" 200 8010
+[03/Dec/2026 00:53:44] "GET /api/part/28/ HTTP/1.1" 200 1183
+[03/Dec/2026 00:53:44] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F27695%2F&target_model=stockitem&target_id=27695 HTTP/1.1" 200 2
+[03/Dec/2026 00:53:44] "GET /media/part_images/0402.jpg HTTP/1.1" 404 5176
+[03/Dec/2026 00:53:44,685] - Broken pipe from ('127.0.0.1', 50697)
+[03/Dec/2026 00:53:44] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F27695%2Fdetails&target_model=stockitem&target_id=27695 HTTP/1.1" 200 2
+[03/Dec/2026 00:53:44] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=27695 HTTP/1.1" 200 2
+[03/Dec/2026 00:53:44] "GET /api/company/part/32/ HTTP/1.1" 200 505
+[03/Dec/2026 00:53:44] "GET /api/stock/27695/serial-numbers/ HTTP/1.1" 200 29
+[03/Dec/2026 00:53:44] "GET /api/stock/location/8/ HTTP/1.1" 200 442
+[03/Dec/2026 00:53:44] "GET /api/order/po/748/ HTTP/1.1" 200 1275
+[03/Dec/2026 00:53:44] "GET /api/part/28/ HTTP/1.1" 200 1183
+[03/Dec/2026 00:53:45] "OPTIONS /api/stock/add/ HTTP/1.1" 200 0
+[03/Dec/2026 00:53:45] "OPTIONS /api/stock/add/ HTTP/1.1" 200 2157
+{'code': 404, 'request': 'GET /media/part_images/0402.thumbnail.jpg', 'event': 'request_finished', 'user_id': 1, 'request_id': '94f25e69-90ed-47c5-8a4e-8191d2f8ac28', 'ip': '127.0.0.1', 'timestamp': '2026-12-03T00:53:45.802762Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Not Found: /media/part_images/0402.thumbnail.jpg
+[03/Dec/2026 00:53:45] "GET /media/part_images/0402.thumbnail.jpg HTTP/1.1" 404 5216
+[03/Dec/2026 00:53:45,803] - Broken pipe from ('127.0.0.1', 50723)
+[03/Dec/2026 00:53:45] "POST /api/stock/add/ HTTP/1.1" 201 90
+[03/Dec/2026 00:53:45] "GET /api/stock/27695/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1593
+[03/Dec/2026 00:53:46] "GET /api/stock/27695/ HTTP/1.1" 200 1387

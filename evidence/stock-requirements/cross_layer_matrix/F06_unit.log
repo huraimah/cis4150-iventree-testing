@@ -1,0 +1,38 @@
+.........F.                                                              [100%]
+=================================== FAILURES ===================================
+__________ test_req_s09_in_production_split_requires_explicit_opt_in ___________
+
+stock_context = namespace(part=<Part: Requirement part da06afd98e - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x123932160>, make_api_client=<function stock_context.<locals>.make_api_client at 0x1239319e0>)
+
+    @pytest.mark.req_s09
+    def test_req_s09_in_production_split_requires_explicit_opt_in(stock_context):
+        """Direct split is rejected by default and succeeds with production opt-in."""
+        part = stock_context.make_part("Production unit part")
+        build = Build.objects.create(
+            reference="BO-9009",
+            part=part,
+            title="Requirement S09 build",
+            quantity=1,
+        )
+        item = stock_context.make_item(part=part, build=build, is_building=True)
+    
+>       with pytest.raises(ValidationError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValidationError
+
+tests/test_stock_unit_requirements.py:168: Failed
+----------------------------- Captured stderr call -----------------------------
+00:51:06 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_unit_requirements.py::test_req_s09_in_production_split_requires_explicit_opt_in
+1 failed, 10 passed, 1 warning in 36.03s

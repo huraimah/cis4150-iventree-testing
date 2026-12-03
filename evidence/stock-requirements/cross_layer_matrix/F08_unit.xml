@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="11" time="32.514" timestamp="2026-12-03T00:53:51.881393+00:00" hostname="ba:9e:7f:8d:3d:6c"><testcase classname="tests.test_stock_unit_requirements" name="test_req_s01_negative_stock_adjustments_leave_quantity_unchanged" time="29.608" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s02_zero_add_and_remove_are_noops" time="0.083" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s03_partial_split_preserves_source_and_child_quantities" time="0.372" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s07_full_move_preserves_item_identity" time="0.362" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s10_over_removal_clamps_to_available_quantity" time="0.816"><failure message="AssertionError: assert Decimal('1.00000') == 0&#10; +  where Decimal('1.00000') = &lt;StockItem: 1 x Requirement part bca1057e6b @ Requirement source bca1057e6b&gt;.quantity">stock_context = namespace(part=&lt;Part: Requirement part bca1057e6b - Part created for pytest stock requirement tests&gt;, source=&lt;StockLoc...t.&lt;locals&gt;.make_item at 0x11ed5bce0&gt;, make_api_client=&lt;function stock_context.&lt;locals&gt;.make_api_client at 0x11ed5bf60&gt;)
+
+    @pytest.mark.req_s10
+    def test_req_s10_over_removal_clamps_to_available_quantity(stock_context):
+        """Removing more than available stock depletes it without underflow."""
+        item = stock_context.make_item(quantity=4)
+    
+        assert item.take_stock(9, stock_context.user) is True
+    
+        item.refresh_from_db()
+&gt;       assert item.quantity == 0
+E       AssertionError: assert Decimal('1.00000') == 0
+E        +  where Decimal('1.00000') = &lt;StockItem: 1 x Requirement part bca1057e6b @ Requirement source bca1057e6b&gt;.quantity
+
+tests/test_stock_unit_requirements.py:92: AssertionError</failure></testcase><testcase classname="tests.test_stock_unit_requirements" name="test_req_s10_update_quantity_never_persists_negative_stock" time="0.364"><failure message="AssertionError: assert Decimal('1.00000') == 0&#10; +  where Decimal('1.00000') = &lt;StockItem: 1 x Requirement part 110695f57e @ Requirement source 110695f57e&gt;.quantity">stock_context = namespace(part=&lt;Part: Requirement part 110695f57e - Part created for pytest stock requirement tests&gt;, source=&lt;StockLoc...t.&lt;locals&gt;.make_item at 0x11e291300&gt;, make_api_client=&lt;function stock_context.&lt;locals&gt;.make_api_client at 0x11e292a20&gt;)
+
+    @pytest.mark.req_s10
+    def test_req_s10_update_quantity_never_persists_negative_stock(stock_context):
+        """The internal quantity updater clamps negative values to zero."""
+        item = stock_context.make_item(quantity=4)
+    
+        assert item.updateQuantity(-1) is True
+    
+        item.refresh_from_db()
+&gt;       assert item.quantity == 0
+E       AssertionError: assert Decimal('1.00000') == 0
+E        +  where Decimal('1.00000') = &lt;StockItem: 1 x Requirement part 110695f57e @ Requirement source 110695f57e&gt;.quantity
+
+tests/test_stock_unit_requirements.py:103: AssertionError</failure></testcase><testcase classname="tests.test_stock_unit_requirements" name="test_req_s11_model_rejects_structural_destination" time="0.085" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s04_full_quantity_split_is_refused" time="0.084" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s06_serialized_item_cannot_be_added_removed_or_split" time="0.089" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s09_in_production_split_requires_explicit_opt_in" time="0.399" /><testcase classname="tests.test_stock_unit_requirements" name="test_req_s12_incompatible_items_cannot_merge" time="0.121" /></testsuite></testsuites>

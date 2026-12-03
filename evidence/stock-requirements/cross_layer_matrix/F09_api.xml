@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="15" time="37.421" timestamp="2026-12-03T00:56:09.265271+00:00" hostname="ba:9e:7f:8d:3d:6c"><testcase classname="tests.test_stock_api_requirements" name="test_req_s01_negative_quantity_is_rejected_without_state_change" time="33.995"><failure message="AssertionError: {'items': [{'pk': 1, 'quantity': '-1.00000', 'status': None, 'merge': False}], 'location': None}&#10;assert 201 == 400&#10; +  where 201 = &lt;Response status_code=201, &quot;application/json&quot;&gt;.status_code">stock_context = namespace(part=&lt;Part: Requirement part a0a9a53ca5 - Part created for pytest stock requirement tests&gt;, source=&lt;StockLoc...t.&lt;locals&gt;.make_item at 0x1247e51c0&gt;, make_api_client=&lt;function stock_context.&lt;locals&gt;.make_api_client at 0x1247e53a0&gt;)
+
+    @pytest.mark.req_s01
+    def test_req_s01_negative_quantity_is_rejected_without_state_change(stock_context):
+        """Negative quantities are rejected at every adjustment endpoint."""
+        for endpoint in (
+            "api-stock-count",
+            "api-stock-add",
+            "api-stock-remove",
+            "api-stock-transfer",
+        ):
+            item = stock_context.make_item()
+&gt;           post_adjustment(
+                stock_context.api_client,
+                stock_context,
+                endpoint,
+                item,
+                -1,
+                expected_status=400,
+            )
+
+tests/test_stock_api_requirements.py:58: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = &lt;rest_framework.test.APIClient object at 0x11a369fd0&gt;
+context = namespace(part=&lt;Part: Requirement part a0a9a53ca5 - Part created for pytest stock requirement tests&gt;, source=&lt;StockLoc...t.&lt;locals&gt;.make_item at 0x1247e51c0&gt;, make_api_client=&lt;function stock_context.&lt;locals&gt;.make_api_client at 0x1247e53a0&gt;)
+endpoint = 'api-stock-count'
+item = &lt;StockItem: 10 x Requirement part a0a9a53ca5 @ Requirement source a0a9a53ca5&gt;
+quantity = -1, expected_status = 400, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+&gt;       assert response.status_code == expected_status, response.data
+E       AssertionError: {'items': [{'pk': 1, 'quantity': '-1.00000', 'status': None, 'merge': False}], 'location': None}
+E       assert 201 == 400
+E        +  where 201 = &lt;Response status_code=201, "application/json"&gt;.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError</failure></testcase><testcase classname="tests.test_stock_api_requirements" name="test_req_s02_zero_add_remove_are_noops_and_transfer_is_rejected" time="0.099" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s03_partial_transfer_splits_source_and_destination_quantities" time="0.243" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s05_out_of_stock_transfer_requires_setting" time="0.364" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s06_serialized_item_transfer_keeps_identity_and_quantity" time="0.238" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s07_full_transfer_moves_same_item_without_creating_another" time="0.421" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s08_nonnumeric_quantity_is_rejected_without_state_change" time="0.164" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item" time="0.315" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s11_structural_destination_is_rejected" time="0.093" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s13_each_successful_adjustment_records_one_event" time="0.334" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s14_overlong_batch_and_packaging_are_rejected" time="0.445" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count]" time="0.143" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add]" time="0.145" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove]" time="0.143" /><testcase classname="tests.test_stock_api_requirements" name="test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer]" time="0.142" /></testsuite></testsuites>

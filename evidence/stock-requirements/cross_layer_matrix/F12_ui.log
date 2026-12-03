@@ -1,0 +1,68 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_________________ test_ui_req_s02_zero_quantity_add_is_a_noop __________________
+
+browser_stock = (SystemConfig(base_url='http://localhost:5173', api_base_url='http://localhost:8000', username='admin', part_id=28, so....0, 'serial': None, ...}, <selenium.webdriver.chrome.webdriver.WebDriver (session="afea038d2c92244f0ed30a09322f818b")>)
+
+    @pytest.mark.req_s02
+    def test_ui_req_s02_zero_quantity_add_is_a_noop(browser_stock):
+        """The Add Stock UI defaults to zero and submitting it leaves stock unchanged."""
+        config, session, item, driver = browser_stock
+        before = get_stock_item(session, config, item["pk"])
+        wait = WebDriverWait(driver, 25)
+    
+        driver.get(f"{config.api_base_url}/web/")
+        driver.get(f"{config.base_url}/web/stock/item/{item['pk']}/")
+    
+        username_input = WebDriverWait(driver, 25).until(
+            EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
+            )
+        )
+        username_input.send_keys(config.username)
+        driver.find_element(
+            By.CSS_SELECTOR, 'input[aria-label="login-password"]'
+        ).send_keys(config.password)
+        driver.find_element(By.CSS_SELECTOR, 'button[type="submit"]').click()
+    
+        wait.until(
+            EC.invisibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
+            )
+        )
+        driver.get(f"{config.base_url}/web/stock/item/{item['pk']}/")
+    
+        wait.until(
+            EC.element_to_be_clickable(
+                (By.CSS_SELECTOR, 'button[aria-label="action-menu-stock-operations"]')
+            )
+        ).click()
+        wait.until(
+            EC.element_to_be_clickable(
+                (By.XPATH, "//*[@role='menuitem' and normalize-space()='Add Stock']")
+            )
+        ).click()
+    
+        quantity_input = wait.until(
+            EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="number-field-quantity"]')
+            )
+        )
+>       assert quantity_input.get_attribute("value") == "0"
+E       AssertionError: assert '1' == '0'
+E         
+E         - 0
+E         + 1
+
+ui_tests/test_stock_adjustments.py:101: AssertionError
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED ui_tests/test_stock_adjustments.py::test_ui_req_s02_zero_quantity_add_is_a_noop
+1 failed, 1 warning in 6.31s

@@ -1,0 +1,103 @@
+...F...........                                                          [100%]
+=================================== FAILURES ===================================
+_____________ test_req_s05_out_of_stock_transfer_requires_setting ______________
+
+stock_context = namespace(part=<Part: Requirement part 07ff378a85 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x117a24b80>, make_api_client=<function stock_context.<locals>.make_api_client at 0x117a24c20>)
+
+    @pytest.mark.req_s05
+    def test_req_s05_out_of_stock_transfer_requires_setting(stock_context):
+        """The setting and in-stock state independently affect transfer permission."""
+        customer = Company.objects.create(name="REQ-S05 Customer", is_customer=True)
+        assigned_item = stock_context.make_item(customer=customer)
+        InvenTreeSetting.set_setting(
+            "STOCK_ALLOW_OUT_OF_STOCK_TRANSFER", False, stock_context.user
+        )
+    
+        post_adjustment(
+            stock_context.api_client,
+            stock_context,
+            "api-stock-transfer",
+            assigned_item,
+            10,
+            expected_status=400,
+        )
+        assigned_item.refresh_from_db()
+        assert assigned_item.location == stock_context.source
+        assert assigned_item.quantity == 10
+    
+        available_item = stock_context.make_item()
+        post_adjustment(
+            stock_context.api_client,
+            stock_context,
+            "api-stock-transfer",
+            available_item,
+            10,
+        )
+        available_item.refresh_from_db()
+        assert available_item.location == stock_context.destination
+    
+        InvenTreeSetting.set_setting(
+            "STOCK_ALLOW_OUT_OF_STOCK_TRANSFER", True, stock_context.user
+        )
+>       post_adjustment(
+            stock_context.api_client,
+            stock_context,
+            "api-stock-transfer",
+            assigned_item,
+            10,
+        )
+
+tests/test_stock_api_requirements.py:152: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+client = <rest_framework.test.APIClient object at 0x1179d88a0>
+context = namespace(part=<Part: Requirement part 07ff378a85 - Part created for pytest stock requirement tests>, source=<StockLoc...t.<locals>.make_item at 0x117a24b80>, make_api_client=<function stock_context.<locals>.make_api_client at 0x117a24c20>)
+endpoint = 'api-stock-transfer'
+item = <StockItem: 10 x Requirement part 07ff378a85 @ Requirement source 07ff378a85>
+quantity = 10, expected_status = 201, line = None, payload_fields = {}
+
+    def post_adjustment(
+        client,
+        context,
+        endpoint,
+        item,
+        quantity,
+        *,
+        expected_status=201,
+        line=None,
+        **payload_fields,
+    ):
+        """Post one stock adjustment and assert its HTTP status."""
+        adjustment = {"pk": item.pk, "quantity": quantity}
+        adjustment.update(line or {})
+        payload = {"items": [adjustment], **payload_fields}
+    
+        if endpoint == "api-stock-transfer":
+            payload.setdefault("location", context.destination.pk)
+    
+        response = client.post(reverse(endpoint), payload, format="json")
+>       assert response.status_code == expected_status, response.data
+E       AssertionError: {'non_field_errors': [ErrorDetail(string='StockItem cannot be moved as it is not in stock', code='invalid')]}
+E       assert 400 == 201
+E        +  where 400 = <Response status_code=400, "application/json">.status_code
+
+tests/test_stock_api_requirements.py:36: AssertionError
+----------------------------- Captured stderr call -----------------------------
+00:53:27 [Q] INFO Enqueued [InvenTree] 1
+------------------------------ Captured log call -------------------------------
+INFO     django-q:tasks.py:76 Enqueued [InvenTree] 1
+WARNING  django_structlog.middlewares.request:request.py:162 {'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'request_id': 'c3b89ba2-2095-4bcc-8adf-d13ad4f1e013', 'ip': '127.0.0.1', 'user_id': 1, 'timestamp': '2026-12-03T00:53:27.658352Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+WARNING  django.request:log.py:293 Bad Request: /api/stock/transfer/
+WARNING  django_structlog.middlewares.request:request.py:162 {'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'request_id': '25713b49-fa2e-4b1e-bcd5-0899ee6e265d', 'ip': '127.0.0.1', 'user_id': 1, 'timestamp': '2026-12-03T00:53:27.868123Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+WARNING  django.request:log.py:293 Bad Request: /api/stock/transfer/
+=============================== warnings summary ===============================
+venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_stock_api_requirements.py::test_req_s05_out_of_stock_transfer_requires_setting
+1 failed, 14 passed, 1 warning in 39.11s

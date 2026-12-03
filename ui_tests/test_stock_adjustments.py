@@ -61,7 +61,8 @@ def test_ui_req_s02_zero_quantity_add_is_a_noop(browser_stock):
     before = get_stock_item(session, config, item["pk"])
     wait = WebDriverWait(driver, 25)
 
-    driver.get(f"{config.base_url}/stock/item/{item['pk']}/")
+    driver.get(f"{config.api_base_url}/web/")
+    driver.get(f"{config.base_url}/web/stock/item/{item['pk']}/")
 
     username_input = WebDriverWait(driver, 25).until(
         EC.visibility_of_element_located(
@@ -79,7 +80,7 @@ def test_ui_req_s02_zero_quantity_add_is_a_noop(browser_stock):
             (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
         )
     )
-    driver.get(f"{config.base_url}/stock/item/{item['pk']}/")
+    driver.get(f"{config.base_url}/web/stock/item/{item['pk']}/")
 
     wait.until(
         EC.element_to_be_clickable(

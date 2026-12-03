@@ -23,6 +23,7 @@ SYSTEM_VARIABLES = (
 @dataclass(frozen=True)
 class SystemConfig:
     base_url: str
+    api_base_url: str
     username: str
     password: str = field(repr=False)
     part_id: int
@@ -38,9 +39,16 @@ def system_config():
         pytest.skip("Missing system-test settings: " + ", ".join(missing))
 
     base_url = os.environ["INVENTREE_SYSTEM_BASE_URL"].rstrip("/")
-    parsed_url = urlsplit(base_url)
-    if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:
-        pytest.fail("INVENTREE_SYSTEM_BASE_URL must be an HTTP(S) URL", pytrace=False)
+    api_base_url = os.environ.get("INVENTREE_SYSTEM_API_BASE_URL", base_url).rstrip(
+        "/"
+    )
+    for name, value in (
+        ("INVENTREE_SYSTEM_BASE_URL", base_url),
+        ("INVENTREE_SYSTEM_API_BASE_URL", api_base_url),
+    ):
+        parsed_url = urlsplit(value)
+        if parsed_url.scheme not in {"http", "https"} or not parsed_url.netloc:
+            pytest.fail(f"{name} must be an HTTP(S) URL", pytrace=False)
 
     try:
         identifiers = {
@@ -60,6 +68,7 @@ def system_config():
 
     return SystemConfig(
         base_url=base_url,
+        api_base_url=api_base_url,
         username=os.environ["INVENTREE_SYSTEM_USERNAME"],
         password=os.environ["INVENTREE_SYSTEM_PASSWORD"],
         **identifiers,
@@ -68,7 +77,7 @@ def system_config():
 
 def api_endpoint(config, path):
     """Build an API URL beneath the configured application base URL."""
-    return f"{config.base_url}/api/{path.lstrip('/')}"
+    return f"{config.api_base_url}/api/{path.lstrip('/')}"
 
 
 def open_api_session(config):
@@ -106,9 +115,9 @@ def find_source_stock_item(session, config):
 
         next_page = payload.get("next") if isinstance(payload, dict) else None
         if next_page:
-            next_url = urljoin(config.base_url + "/", next_page)
+            next_url = urljoin(config.api_base_url + "/", next_page)
             page_origin = urlsplit(next_url)
-            configured_origin = urlsplit(config.base_url)
+            configured_origin = urlsplit(config.api_base_url)
             if (
                 page_origin.scheme != configured_origin.scheme
                 or page_origin.netloc != configured_origin.netloc

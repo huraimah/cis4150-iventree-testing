@@ -1,0 +1,5 @@
+repeat=1 status=0 elapsed_seconds=52
+repeat=2 status=0 elapsed_seconds=45
+repeat=3 status=0 elapsed_seconds=51
+repeat=4 status=0 elapsed_seconds=42
+repeat=5 status=0 elapsed_seconds=45

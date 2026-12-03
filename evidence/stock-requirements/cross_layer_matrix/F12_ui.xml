@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="6.315" timestamp="2026-12-03T01:01:54.716727+00:00" hostname="ba:9e:7f:8d:3d:6c"><testcase classname="ui_tests.test_stock_adjustments" name="test_ui_req_s02_zero_quantity_add_is_a_noop" time="6.114"><failure message="AssertionError: assert '1' == '0'&#10;  &#10;  - 0&#10;  + 1">browser_stock = (SystemConfig(base_url='http://localhost:5173', api_base_url='http://localhost:8000', username='admin', part_id=28, so....0, 'serial': None, ...}, &lt;selenium.webdriver.chrome.webdriver.WebDriver (session="afea038d2c92244f0ed30a09322f818b")&gt;)
+
+    @pytest.mark.req_s02
+    def test_ui_req_s02_zero_quantity_add_is_a_noop(browser_stock):
+        """The Add Stock UI defaults to zero and submitting it leaves stock unchanged."""
+        config, session, item, driver = browser_stock
+        before = get_stock_item(session, config, item["pk"])
+        wait = WebDriverWait(driver, 25)
+    
+        driver.get(f"{config.api_base_url}/web/")
+        driver.get(f"{config.base_url}/web/stock/item/{item['pk']}/")
+    
+        username_input = WebDriverWait(driver, 25).until(
+            EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
+            )
+        )
+        username_input.send_keys(config.username)
+        driver.find_element(
+            By.CSS_SELECTOR, 'input[aria-label="login-password"]'
+        ).send_keys(config.password)
+        driver.find_element(By.CSS_SELECTOR, 'button[type="submit"]').click()
+    
+        wait.until(
+            EC.invisibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="login-username"]')
+            )
+        )
+        driver.get(f"{config.base_url}/web/stock/item/{item['pk']}/")
+    
+        wait.until(
+            EC.element_to_be_clickable(
+                (By.CSS_SELECTOR, 'button[aria-label="action-menu-stock-operations"]')
+            )
+        ).click()
+        wait.until(
+            EC.element_to_be_clickable(
+                (By.XPATH, "//*[@role='menuitem' and normalize-space()='Add Stock']")
+            )
+        ).click()
+    
+        quantity_input = wait.until(
+            EC.visibility_of_element_located(
+                (By.CSS_SELECTOR, 'input[aria-label="number-field-quantity"]')
+            )
+        )
+&gt;       assert quantity_input.get_attribute("value") == "0"
+E       AssertionError: assert '1' == '0'
+E         
+E         - 0
+E         + 1
+
+ui_tests/test_stock_adjustments.py:101: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="0.152" timestamp="2026-12-03T00:23:46.683771+00:00" hostname="ba:9e:7f:8d:3d:6c"><testcase classname="" name="inventree.src.performance.tests" time="0.000"><error message="collection failure">ImportError while importing test module '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/performance/tests.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+inventree/src/performance/tests.py:7: in &lt;module&gt;
+    from inventree.api import InvenTreeAPI
+E   ModuleNotFoundError: No module named 'inventree.api'</error></testcase></testsuite></testsuites>
