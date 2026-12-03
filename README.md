@@ -1,50 +1,59 @@
 # CIS*4150 InvenTree stock testing
 
-This is our term project for testing InvenTree's stock quantity-adjustment behavior. I organized the requirements and seeded faults first; the tests and runners still need to be added back to this project. This root README is the only project guide; there is no separate testing guide.
+This project tests InvenTree's stock quantity-adjustment behavior against REQ-S01 through REQ-S15. It includes unit/API tests, tests against a running instance, UI tests, and seeded faults for checking which tests catch specific mistakes.
 
-## Where things are right now
+## Project files
 
-- I put the three analysis tables in `analysis/stock-requirements/`.
-- The fault catalog is at `patches/stock-requirements/fault_catalog.csv`, and the 12 patch files are in `patches/stock-requirements/patches/`.
-- `tests/` does not have the stock requirement tests yet. Hamza will add the unit and API tests there.
-- `system_tests/` is for tests that exercise the application through its running HTTP service.
-- `ui_tests/` is for tests that exercise the user interface. The UI tests have not been added here yet.
-- `runners/` is currently empty, and the pytest configuration is not in place. These need to be restored or added before we can run the new test suite and fault matrix.
-- `evidence/` has results from earlier baseline and coverage work. It does not currently have evidence for this stock-requirements fault matrix.
-- The root `faults/` folder is just an empty placeholder. The seeded faults are in `patches/`.
+- `analysis/stock-requirements/` contains the requirements, input partitions, and predicate coverage tables.
+- `tests/` contains the unit and API tests.
+- `system_tests/` contains tests that call a separately running InvenTree instance over HTTP.
+- `ui_tests/` contains browser-based tests.
+- `patches/stock-requirements/` contains the fault catalog and the 12 seeded fault patches. These are test inputs, not production changes.
+- `runners/` contains the test, fault-matrix, and mutation runners.
+- `evidence/stock-requirements/` contains test reports and fault-detection results.
 
+## Running the tests
 
-## What the analysis tables are for
+From the project root, activate the Python environment and run the unit and API tests:
 
-- `requirements_matrix.csv` connects REQ-S01 through REQ-S15 to the relevant source code, proposed test cases, and notes.
-- `input_partitions.csv` lists the input groups and boundary cases we plan to test.
-- `predicate_coverage.csv` records selected compound conditions and cases that show how each condition affects the result.
+```sh
+source ./env.sh
+source ./venv/bin/activate
+./runners/run_tests.sh
+```
 
-The test references in these tables are provisional, not tests that already exist or have passed. Test locations, filenames, and names have not been decided. Before Hamza finalizes REQ-S10, we need to agree on what should happen when someone requests more stock than is available: should the operation be capped at the available amount, or rejected without changing stock? The table currently assumes capping.
+The runner saves a log and JUnit report under `evidence/stock-requirements/logs/`.
 
-## About the seeded faults
+The system and UI tests need a separate test instance. Set the required `INVENTREE_SYSTEM_*` environment variables before running them. Use only a dedicated test instance, not production.
 
-The files in `patches/stock-requirements/patches/` are deliberately faulty changes for testing. They are not production fixes. We should commit the patch files as test inputs, not apply them permanently or commit a modified InvenTree source tree.
+To run the seeded-fault matrix:
 
-F12 is a UI fault with its oracle in `ui_tests/`. It needs a separately configured InvenTree test instance and browser. The system-test settings are supplied through `INVENTREE_SYSTEM_*` environment variables; credentials should never be committed.
+```sh
+./runners/run_fault_matrix.sh
+```
 
-## Remaining work
+The runner checks that the InvenTree checkout is at the expected commit, verifies the patches, and restores each patch after its test. F12 needs the system-test settings and a working browser; without them, it is reported as blocked.
 
-### Duaa - UI and system tests
+To run the mutation sample:
 
-- Please write UI tests in `ui_tests/`.
-- Please write assigned system tests in `system_tests/`.
+```sh
+bash runners/run_mutation.sh
+```
 
-### Hamza - unit/API tests
+It samples 50 mutants from selected `StockItem` methods in `stock/models.py` and tests them with the unit and API suites. The run is timeboxed to 90 minutes.
 
-- Please write the unit and API tests in `tests/`, using the analysis tables as a guide.
-- Please add or confirm the project-root pytest configuration and shared test setup needed for those tests.
-- Please confirm the REQ-S10 behavior with the team before making that test's expected result final.
+## Current results
 
-### My remaining tasks
+- The unit and API suite passed 26 tests.
+- The system and UI suite passed 4 tests.
+- F01–F11 were killed by their assigned tests.
+- F12 was killed: its UI test failed on the seeded fault, then passed against the restored code. The details are in `evidence/stock-requirements/duaa/` and the detection matrix.
+- The mutation sample completed: 6 of 50 mutants were killed and 44 survived (12% raw score). This sample contained mutants only in `StockItem.can_merge` and `StockItem.clean`; it does not measure the other adjustment methods or all of InvenTree.
 
-- Confirm the REQ-S10 decision and update the analysis tables if the team chooses something other than capping.
-- Check that F01-F12 apply to the pinned InvenTree checkout with `git apply --check`. I should not leave any seeded fault applied to the source tree.
-- Restore or add the runner scripts under `runners/`. The fault-matrix runner should check the clean baseline, apply each patch one at a time, run its oracle, reverse the patch, and save the results.
-- After Duaa's and Hamza's tests and the runners are in place, run the clean suite and fault matrix from the project root. Review the results before making claims about which faults were detected. F12 will remain blocked until its system-test environment is configured.
-- mutation testing
+## REQ-S10 decision
+
+The team approved this interpretation of REQ-S10: removing more than the available quantity removes only what is in stock, and transferring more than the available quantity moves the existing item without creating extra stock. The unit and API tests verify this behavior.
+
+## Next step
+
+Review the 44 surviving mutants and decide which represent real test gaps and which may be equivalent. Add tests for genuine gaps and rerun the sample if the tests change.

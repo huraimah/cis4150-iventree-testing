@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Run the installed Hamza pytest-django suites from the project root.
 
 set -o pipefail
 

@@ -1,0 +1,134 @@
+     also copying tests
+     also copying test
+     also copying setup.cfg
+     also copying pyproject.toml
+     also copying uv.lock
+     also copying poetry.lock
+     also copying Pipfile.lock
+     also copying pdm.lock
+mutmut version: 3.9.0
+sampling seed: 4150
+covered StockItem mutants available: 99
+mutants selected: 50
+timebox minutes: 90
+mutmut elapsed seconds: 404.8
+mutmut timed out: False
+mutmut exit status: 0
+M4 result: completed; inspect per-mutant outcomes.
+recorded outcomes: killed=6, survived=44
+mutmut log: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut.log
+results list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut_results.txt
+sample list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/sampled_mutants.csv
+outcomes CSV: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutant_outcomes.csv
+r" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add]" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove]" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count]" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s13_each_successful_adjustment_records_one_event" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer]" "--reuse-db"
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from env)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-5p8q_b78
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 26 items
+
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s02_zero_add_and_remove_are_noops PASSED [  3%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s04_full_quantity_split_is_refused PASSED [  7%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s11_model_rejects_structural_destination PASSED [ 11%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s10_update_quantity_never_persists_negative_stock PASSED [ 15%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s10_over_removal_clamps_to_available_quantity PASSED [ 19%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s07_full_move_preserves_item_identity PASSED [ 23%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s06_serialized_item_cannot_be_added_removed_or_split PASSED [ 26%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s03_partial_split_preserves_source_and_child_quantities PASSED [ 30%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s01_negative_stock_adjustments_leave_quantity_unchanged PASSED [ 34%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s09_in_production_split_requires_explicit_opt_in PASSED [ 38%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s11_structural_destination_is_rejected PASSED [ 42%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s06_serialized_item_transfer_keeps_identity_and_quantity PASSED [ 46%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s03_partial_transfer_splits_source_and_destination_quantities PASSED [ 50%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s02_zero_add_remove_are_noops_and_transfer_is_rejected PASSED [ 53%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s05_out_of_stock_transfer_requires_setting PASSED [ 57%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s08_nonnumeric_quantity_is_rejected_without_state_change PASSED [ 61%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item PASSED [ 65%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s14_overlong_batch_and_packaging_are_rejected PASSED [ 69%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s12_incompatible_items_cannot_merge PASSED [ 73%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s01_negative_quantity_is_rejected_without_state_change PASSED [ 76%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s07_full_transfer_moves_same_item_without_creating_another PASSED [ 80%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add] PASSED [ 84%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove] PASSED [ 88%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count] PASSED [ 92%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s13_each_successful_adjustment_records_one_event PASSED [ 96%]
+stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer] PASSED [100%]    worker exit code 0
+python -m pytest  "-vv" "--rootdir=." "--tb=native" "-x" "-q" "-p" "no:randomly" "-p" "no:random-order" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s02_zero_add_and_remove_are_noops" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s04_full_quantity_split_is_refused" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s11_model_rejects_structural_destination" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s10_update_quantity_never_persists_negative_stock" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s10_over_removal_clamps_to_available_quantity" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s07_full_move_preserves_item_identity" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s06_serialized_item_cannot_be_added_removed_or_split" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s03_partial_split_preserves_source_and_child_quantities" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s01_negative_stock_adjustments_leave_quantity_unchanged" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s09_in_production_split_requires_explicit_opt_in" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s11_structural_destination_is_rejected" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s06_serialized_item_transfer_keeps_identity_and_quantity" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s03_partial_transfer_splits_source_and_destination_quantities" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s02_zero_add_remove_are_noops_and_transfer_is_rejected" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s05_out_of_stock_transfer_requires_setting" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s08_nonnumeric_quantity_is_rejected_without_state_change" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s14_overlong_batch_and_packaging_are_rejected" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s12_incompatible_items_cannot_merge" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s01_negative_quantity_is_rejected_without_state_change" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s07_full_transfer_moves_same_item_without_creating_another" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add]" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove]" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count]" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s13_each_successful_adjustment_records_one_event" "stock_requirement_tests/test_stock_api_requirements.py::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer]" "--reuse-db"
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from env)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-5p8q_b78
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 26 items
+
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s02_zero_add_and_remove_are_noops PASSED [  3%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s04_full_quantity_split_is_refused PASSED [  7%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s11_model_rejects_structural_destination PASSED [ 11%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s10_update_quantity_never_persists_negative_stock PASSED [ 15%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s10_over_removal_clamps_to_available_quantity PASSED [ 19%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s07_full_move_preserves_item_identity PASSED [ 23%]
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s06_serialized_item_cannot_be_added_removed_or_split FAILED [ 26%]    worker exit code 0
+    worker exit code 1
+
+⠸ 50/1306  🎉 6 🫥 0  ⏰ 0  🤔 0  🙁 44  🔇 0  🧙 0
+0.15 mutations/second
+
+Mutant results
+--------------
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_11
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_13
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_16
+🎉 stock.models.xǁStockItemǁcan_merge__mutmut_17
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_18
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_19
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_2
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_20
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_21
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_26
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_27
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_28
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_3
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_30
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_33
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_34
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_38
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_4
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_40
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_44
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_45
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_46
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_5
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_50
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_51
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_52
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_55
+🎉 stock.models.xǁStockItemǁcan_merge__mutmut_56
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_6
+🙁 stock.models.xǁStockItemǁclean__mutmut_10
+🎉 stock.models.xǁStockItemǁclean__mutmut_11
+🎉 stock.models.xǁStockItemǁclean__mutmut_12
+🙁 stock.models.xǁStockItemǁclean__mutmut_19
+🎉 stock.models.xǁStockItemǁclean__mutmut_2
+🙁 stock.models.xǁStockItemǁclean__mutmut_21
+🙁 stock.models.xǁStockItemǁclean__mutmut_25
+🙁 stock.models.xǁStockItemǁclean__mutmut_27
+🙁 stock.models.xǁStockItemǁclean__mutmut_28
+🙁 stock.models.xǁStockItemǁclean__mutmut_30
+🙁 stock.models.xǁStockItemǁclean__mutmut_31
+🙁 stock.models.xǁStockItemǁclean__mutmut_32
+🙁 stock.models.xǁStockItemǁclean__mutmut_34
+🙁 stock.models.xǁStockItemǁclean__mutmut_36
+🙁 stock.models.xǁStockItemǁclean__mutmut_37
+🙁 stock.models.xǁStockItemǁclean__mutmut_38
+🙁 stock.models.xǁStockItemǁclean__mutmut_39
+🙁 stock.models.xǁStockItemǁclean__mutmut_4
+🎉 stock.models.xǁStockItemǁclean__mutmut_41
+🙁 stock.models.xǁStockItemǁclean__mutmut_6
+🙁 stock.models.xǁStockItemǁclean__mutmut_7
+
+

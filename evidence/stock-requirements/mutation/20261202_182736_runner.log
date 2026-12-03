@@ -1,0 +1,172 @@
+     also copying tests
+     also copying test
+     also copying setup.cfg
+     also copying pyproject.toml
+     also copying uv.lock
+     also copying poetry.lock
+     also copying Pipfile.lock
+     also copying pdm.lock
+mutmut version: 3.9.0
+sampling seed: 4150
+covered StockItem mutants available: 99
+mutants selected: 1
+timebox minutes: 5
+mutmut elapsed seconds: 70.3
+mutmut timed out: False
+mutmut exit status: 0
+M4 result: completed; inspect per-mutant outcomes.
+recorded outcomes: survived=1
+mutmut log: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut.log
+results list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut_results.txt
+sample list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/sampled_mutants.csv
+outcomes CSV: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutant_outcomes.csv
+, settings: InvenTree.settings (from env)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-7n__i8sz
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 1 item
+
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s12_incompatible_items_cannot_merge PASSED [100%]
+
+=============================== warnings summary ===============================
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s12_incompatible_items_cannot_merge
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/models/fields/__init__.py:1612: RuntimeWarning: DateTimeField NotificationEntry.updated received a naive datetime (2026-12-01 00:00:00) while time zone support is active.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+========================= 1 passed, 1 warning in 0.83s =========================
+    exit code 0
+
+    done
+
+⠸ Running forced fail test
+python -m pytest  "-vv" "--rootdir=." "--tb=native" "-x" "-q" "-p" "no:randomly" "-p" "no:random-order" "-c" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/pytest.ini" "--reuse-db" "stock_requirement_tests/test_stock_unit_requirements.py" "stock_requirement_tests/test_stock_api_requirements.py" "--reuse-db"
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from env)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-7n__i8sz
+configfile: ../../../../../../../Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/pytest.ini
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 26 items
+
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s01_negative_stock_adjustments_leave_quantity_unchanged FAILED [  3%]
+
+=================================== FAILURES ===================================
+_______ test_req_s01_negative_stock_adjustments_leave_quantity_unchanged _______
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/runner.py", line 361, in from_call
+    result: TResult | None = func()
+                             ~~~~^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/runner.py", line 250, in <lambda>
+    lambda: runtest_hook(item=item, **kwds),
+            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_caller.py", line 197, in __call__
+    return self._hookexec(
+           ~~~~~~~~~~~~~~^
+        self.name, self._hookimpls.copy(), call_kwargs, firstresult
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_manager.py", line 183, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 195, in _multicall
+    raise exception
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/logging.py", line 878, in pytest_runtest_call
+    yield
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/capture.py", line 906, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 167, in _multicall
+    teardown.throw(exception)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/skipping.py", line 268, in pytest_runtest_call
+    return (yield)
+            ^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 147, in _multicall
+    res = hook_impl.function(*args)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/runner.py", line 184, in pytest_runtest_call
+    item.runtest()
+    ~~~~~~~~~~~~^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/python.py", line 1798, in runtest
+    self.ihook.pytest_pyfunc_call(pyfuncitem=self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_caller.py", line 197, in __call__
+    return self._hookexec(
+           ~~~~~~~~~~~~~~^
+        self.name, self._hookimpls.copy(), call_kwargs, firstresult
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_manager.py", line 183, in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 195, in _multicall
+    raise exception
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/pluggy/_execution.py", line 147, in _multicall
+    res = hook_impl.function(*args)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/_pytest/python.py", line 187, in pytest_pyfunc_call
+    result = testfunction(**testargs)
+  File "/private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-7n__i8sz/stock_requirement_tests/test_stock_unit_requirements.py", line 19, in test_req_s01_negative_stock_adjustments_leave_quantity_unchanged
+    item = stock_context.make_item()
+  File "/private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-7n__i8sz/stock_requirement_tests/conftest.py", line 49, in make_item
+    return StockItem.objects.create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~^
+        part=kwargs.pop("part", part),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/models/query.py", line 665, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/mutation/trampoline.py", line 172, in _trampoline_wrapper
+    return trampoline(*args, **kwargs)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/mutation/trampoline.py", line 88, in trampoline
+    raise MutmutProgrammaticFailException(
+        "Verifying setup. At least one test should fail if mutations cause errors."
+    )
+mutmut.core.MutmutProgrammaticFailException: Verifying setup. At least one test should fail if mutations cause errors.
+---------------------------- Captured stderr setup -----------------------------
+Using existing test database for alias 'default'...
+=========================== short test summary info ============================
+FAILED stock_requirement_tests/test_stock_unit_requirements.py::test_req_s01_negative_stock_adjustments_leave_quantity_unchanged
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+============================== 1 failed in 0.67s ===============================
+    exit code 1
+
+    done
+Running mutation testing
+
+⠼ 0/1306  🎉 0 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0python -m pytest  "-vv" "--rootdir=." "--tb=native" "-x" "-q" "-p" "no:randomly" "-p" "no:random-order" "stock_requirement_tests/test_stock_unit_requirements.py::test_req_s12_incompatible_items_cannot_merge" "--reuse-db"
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from env)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-7n__i8sz
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 1 item
+
+stock_requirement_tests/test_stock_unit_requirements.py::test_req_s12_incompatible_items_cannot_merge PASSED [100%]    worker exit code 0
+
+⠴ 1/1306  🎉 0 🫥 0  ⏰ 0  🤔 0  🙁 1  🔇 0  🧙 0
+0.88 mutations/second
+
+Mutant results
+--------------
+🙁 stock.models.xǁStockItemǁcan_merge__mutmut_11
+
+

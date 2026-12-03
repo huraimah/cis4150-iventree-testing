@@ -1,0 +1,179 @@
+     also copying tests
+     also copying test
+     also copying setup.cfg
+     also copying pyproject.toml
+     also copying uv.lock
+     also copying poetry.lock
+     also copying Pipfile.lock
+     also copying pdm.lock
+mutmut version: 3.9.0
+sampling seed: 4150
+covered StockItem mutants available: 99
+mutants selected: 1
+timebox minutes: 5
+mutmut elapsed seconds: 58.3
+mutmut timed out: False
+mutmut exit status: 1
+M4 result: BLOCKED; the mutmut test process did not complete successfully. No score is valid.
+recorded outcomes: not checked=1
+mutmut log: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut.log
+results list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut_results.txt
+sample list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/sampled_mutants.csv
+outcomes CSV: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutant_outcomes.csv
+.py
+stock/migrations/0123_remove_stockitem_review_needed.py
+stock/migrations/0118_auto_20260205_1218.py
+stock/migrations/0051_auto_20200928_0928.py
+stock/migrations/0041_stockitemtestresult_notes.py
+stock/migrations/0126_serial_number_concurrency_guard.py
+stock/migrations/0059_auto_20210404_2016_squashed_0116_alter_stockitem_link.py
+stock/migrations/0039_auto_20200513_0016.py
+stock/migrations/0057_stock_location_item_owner.py
+stock/migrations/0036_stockitemattachment.py
+stock/migrations/0119_alter_stockitemtestresult_date.py
+stock/migrations/0121_auto_20260526_0849.py
+stock/migrations/0037_stockitemattachment_user.py
+stock/migrations/0045_stockitem_customer.py
+stock/migrations/0031_auto_20200422_0209.py
+stock/migrations/0043_auto_20200525_0420.py
+stock/migrations/0122_alter_stockitem_creation_date.py
+stock/migrations/0048_auto_20200807_2344.py
+stock/migrations/0128_remove_stockitem_notes.py
+stock/migrations/__init__.py
+stock/migrations/0002_auto_20190525_2226_squashed_0030_auto_20200422_0015.py
+stock/migrations/0127_alter_stockitemtestresult_options.py
+stock/migrations/0125_remove_mptt_fields.py
+stock/migrations/0044_auto_20200528_1036.py
+stock/migrations/0047_auto_20200605_0932.py
+stock/migrations/0038_stockitemattachment_upload_date.py
+stock/migrations/0034_auto_20200426_0602.py
+stock/migrations/0032_stockitem_build_order.py
+stock/migrations/0049_auto_20200820_0454.py
+stock/migrations/0058_stockitem_packaging.py
+stock/migrations/0129_migrate_stock_tracking_to_audit_log.py
+stock/migrations/0131_stocklocation_exclude_from_stock.py
+stock/migrations/0053_auto_20201110_0513.py
+stock/migrations/0124_alter_mptt_fields.py
+stock/migrations/0120_stockitem_creation_date.py
+stock/migrations/0001_initial.py
+stock/migrations/0052_stockitem_is_building.py
+stock/migrations/0130_delete_stockitemtracking.py
+stock/migrations/0033_auto_20200426_0539.py
+stock/migrations/0117_stockitemtracking_part_alter_stockitemtracking_item.py
+stock/migrations/0042_auto_20200523_0121.py
+stock/migrations/0046_auto_20200605_0931.py
+stock/migrations/0035_auto_20200502_2308.py
+stock/migrations/0056_stockitem_expiry_date.py
+stock/migrations/0040_stockitemtestresult.py
+stock/migrations/0050_auto_20200821_1403.py
+stock/migrations/0054_remove_stockitem_build_order.py
+
+    done in 3123ms (1 files mutated, 61 ignored, 0 unmodified)
+
+⠙ Running stats
+     python -m pytest  "-vv" "--rootdir=." "--tb=native" "-x" "-q" "-p" "no:randomly" "-p" "no:random-order" "-c" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/pytest.ini" "--reuse-db" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/tests/test_stock_unit_requirements.py" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/tests/test_stock_api_requirements.py" "--reuse-db"
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from ini)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-hj25dc8u
+configfile: ../../../../../../../Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/pytest.ini
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... collected 26 items
+
+::test_req_s01_negative_stock_adjustments_leave_quantity_unchanged PASSED [  3%]
+::test_req_s02_zero_add_and_remove_are_noops PASSED                      [  7%]
+::test_req_s03_partial_split_preserves_source_and_child_quantities PASSED [ 11%]
+::test_req_s07_full_move_preserves_item_identity PASSED                  [ 15%]
+::test_req_s10_over_removal_clamps_to_available_quantity PASSED          [ 19%]
+::test_req_s10_update_quantity_never_persists_negative_stock PASSED      [ 23%]
+::test_req_s11_model_rejects_structural_destination PASSED               [ 26%]
+::test_req_s04_full_quantity_split_is_refused PASSED                     [ 30%]
+::test_req_s06_serialized_item_cannot_be_added_removed_or_split PASSED   [ 34%]
+::test_req_s09_in_production_split_requires_explicit_opt_in PASSED       [ 38%]
+::test_req_s12_incompatible_items_cannot_merge PASSED                    [ 42%]
+::test_req_s01_negative_quantity_is_rejected_without_state_change PASSED [ 46%]
+::test_req_s02_zero_add_remove_are_noops_and_transfer_is_rejected PASSED [ 50%]
+::test_req_s03_partial_transfer_splits_source_and_destination_quantities PASSED [ 53%]
+::test_req_s05_out_of_stock_transfer_requires_setting PASSED             [ 57%]
+::test_req_s06_serialized_item_transfer_keeps_identity_and_quantity PASSED [ 61%]
+::test_req_s07_full_transfer_moves_same_item_without_creating_another PASSED [ 65%]
+::test_req_s08_nonnumeric_quantity_is_rejected_without_state_change PASSED [ 69%]
+::test_req_s10_over_remove_clamps_and_over_transfer_moves_existing_item PASSED [ 73%]
+::test_req_s11_structural_destination_is_rejected PASSED                 [ 76%]
+::test_req_s13_each_successful_adjustment_records_one_event PASSED       [ 80%]
+::test_req_s14_overlong_batch_and_packaging_are_rejected PASSED          [ 84%]
+::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-count] PASSED [ 88%]
+::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-add] PASSED [ 92%]
+::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-remove] PASSED [ 96%]
+::test_req_s15_user_without_stock_add_cannot_adjust_stock[api-stock-transfer] PASSED [100%]
+
+=============================== warnings summary ===============================
+../../../../../../../Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/stdimage/models.py:22: DeprecationWarning: The django-stdimage is deprecated in favor of django-pictures.
+  Migration instructions are available in the README:
+  https://github.com/codingjoe/django-stdimage#migration-instructions
+    warnings.warn(
+
+::test_req_s09_in_production_split_requires_explicit_opt_in
+::test_req_s12_incompatible_items_cannot_merge
+  /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/models/fields/__init__.py:1612: RuntimeWarning: DateTimeField NotificationEntry.updated received a naive datetime (2026-12-01 00:00:00) while time zone support is active.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 26 passed, 3 warnings in 50.66s ========================
+    exit code 0
+
+    done
+
+⠹ Running clean tests
+python -m pytest  "-vv" "--rootdir=." "--tb=native" "-x" "-q" "-p" "no:randomly" "-p" "no:random-order" "::test_req_s12_incompatible_items_cannot_merge" "--reuse-db"
+============================= test session starts ==============================
+platform darwin -- Python 3.13.1, pytest-9.2.0, pluggy-1.7.0 -- /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/bin/python
+codspeed: 5.0.3 (disabled, mode: walltime, callgraph: not supported, timer_resolution: 41.7ns)
+cachedir: .pytest_cache
+django: version: 5.2.19, settings: InvenTree.settings (from env)
+rootdir: /private/var/folders/66/b1bmvv012bxckxdj3lfyb_j00000gn/T/stock-mutmut-hj25dc8u
+plugins: platformdirs-4.14.5, django-test-migrations-1.7.0, codspeed-5.0.3, django-4.14.0, requests-mock-1.12.1
+collecting ... ERROR: directory argument cannot contain :: selection parts: ::test_req_s12_incompatible_items_cannot_merge
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/__main__.py", line 1389, in <module>
+    cli()
+    ~~~^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/click/core.py", line 1631, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/click/core.py", line 1552, in main
+    rv = self.invoke(ctx)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/click/core.py", line 2032, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/click/core.py", line 1415, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/click/core.py", line 910, in invoke
+    return callback(*args, **kwargs)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/__main__.py", line 1164, in run
+    _run(mutant_names, max_children)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/__main__.py", line 1241, in _run
+    clean_test_exit_code = runner.run_clean_tests(tests=tests)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/workers/isolation.py", line 936, in run_clean_tests
+    return self.test_runner.run_tests(mutant_name=None, tests=tests)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/runners/harness.py", line 182, in run_tests
+    return int(self.execute_pytest(self._pytest_args_regular_run(tests)))
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/mutmut/runners/harness.py", line 134, in execute_pytest
+    raise BadTestExecutionCommandsException(params)
+mutmut.runners.harness.BadTestExecutionCommandsException: Failed to run pytest with args: ['-vv', '--rootdir=.', '--tb=native', '-x', '-q', '-p', 'no:randomly', '-p', 'no:random-order', '::test_req_s12_incompatible_items_cannot_merge', '--reuse-db']. If your config sets debug=true, the original pytest error should be above.
+collected 0 items
+
+============================ no tests ran in 0.00s =============================
+    exit code 4
+
+

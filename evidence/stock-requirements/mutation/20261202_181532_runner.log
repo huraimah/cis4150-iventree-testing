@@ -1,0 +1,122 @@
+     also copying tests
+     also copying test
+     also copying setup.cfg
+     also copying pyproject.toml
+     also copying uv.lock
+     also copying poetry.lock
+     also copying Pipfile.lock
+     also copying pdm.lock
+mutmut version: 3.9.0
+sampling seed: 4150
+covered StockItem mutants available: 99
+mutants selected: 50
+timebox minutes: 90
+mutmut elapsed seconds: 5.0
+mutmut timed out: False
+mutmut exit status: 1
+M4 result: BLOCKED; mutmut could not initialize WeasyPrint because libgobject-2.0-0 is unavailable. No score is valid.
+recorded outcomes: not checked=50
+mutmut log: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut.log
+results list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut_results.txt
+sample list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/sampled_mutants.csv
+outcomes CSV: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutant_outcomes.csv
+
+⠋ Generating mutants
+     also copying tests
+     also copying test
+     also copying setup.cfg
+     also copying pyproject.toml
+     also copying uv.lock
+     also copying poetry.lock
+     also copying Pipfile.lock
+     also copying pdm.lock
+stock/models.py
+stock/events.py
+stock/serializers.py
+stock/__init__.py
+stock/status_codes.py
+stock/test_migrations.py
+stock/apps.py
+stock/test_views.py
+stock/generators.py
+stock/api.py
+stock/admin.py
+stock/test_audit.py
+stock/test_api.py
+stock/tests.py
+stock/filters.py
+stock/migrations/0055_auto_20201117_1453.py
+stock/migrations/0123_remove_stockitem_review_needed.py
+stock/migrations/0118_auto_20260205_1218.py
+stock/migrations/0051_auto_20200928_0928.py
+stock/migrations/0041_stockitemtestresult_notes.py
+stock/migrations/0126_serial_number_concurrency_guard.py
+stock/migrations/0059_auto_20210404_2016_squashed_0116_alter_stockitem_link.py
+stock/migrations/0039_auto_20200513_0016.py
+stock/migrations/0057_stock_location_item_owner.py
+stock/migrations/0036_stockitemattachment.py
+stock/migrations/0119_alter_stockitemtestresult_date.py
+stock/migrations/0121_auto_20260526_0849.py
+stock/migrations/0037_stockitemattachment_user.py
+stock/migrations/0045_stockitem_customer.py
+stock/migrations/0031_auto_20200422_0209.py
+stock/migrations/0043_auto_20200525_0420.py
+stock/migrations/0122_alter_stockitem_creation_date.py
+stock/migrations/0048_auto_20200807_2344.py
+stock/migrations/0128_remove_stockitem_notes.py
+stock/migrations/__init__.py
+stock/migrations/0002_auto_20190525_2226_squashed_0030_auto_20200422_0015.py
+stock/migrations/0127_alter_stockitemtestresult_options.py
+stock/migrations/0125_remove_mptt_fields.py
+stock/migrations/0044_auto_20200528_1036.py
+stock/migrations/0047_auto_20200605_0932.py
+stock/migrations/0038_stockitemattachment_upload_date.py
+stock/migrations/0034_auto_20200426_0602.py
+stock/migrations/0032_stockitem_build_order.py
+stock/migrations/0049_auto_20200820_0454.py
+stock/migrations/0058_stockitem_packaging.py
+stock/migrations/0129_migrate_stock_tracking_to_audit_log.py
+stock/migrations/0131_stocklocation_exclude_from_stock.py
+stock/migrations/0053_auto_20201110_0513.py
+stock/migrations/0124_alter_mptt_fields.py
+stock/migrations/0120_stockitem_creation_date.py
+stock/migrations/0001_initial.py
+stock/migrations/0052_stockitem_is_building.py
+stock/migrations/0130_delete_stockitemtracking.py
+stock/migrations/0033_auto_20200426_0539.py
+stock/migrations/0117_stockitemtracking_part_alter_stockitemtracking_item.py
+stock/migrations/0042_auto_20200523_0121.py
+stock/migrations/0046_auto_20200605_0931.py
+stock/migrations/0035_auto_20200502_2308.py
+stock/migrations/0056_stockitem_expiry_date.py
+stock/migrations/0040_stockitemtestresult.py
+stock/migrations/0050_auto_20200821_1403.py
+stock/migrations/0054_remove_stockitem_build_order.py
+
+    done in 3070ms (1 files mutated, 61 ignored, 0 unmodified)
+
+⠙ Running stats
+     INVE-W3: Could not detect git information.
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/private/var/folders/66/config'.
+2026-12-02 17:16:46,679 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/private/var/folders/66/config'.
+2026-12-02 17:16:46,680 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/private/var/folders/66/config'.
+2026-12-02 17:16:46,681 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/private/var/folders/66/config'.
+2026-12-02 17:16:46,682 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-02T23:16:46.681980Z', 'logger': 'inventree', 'level': 'warning'}
+2026-12-02 17:16:46,699 WARNING INVE-W10 - Config for 'INVENTREE_OIDC_PRIVATE_KEY_FILE' not in recommended directory '/private/var/folders/66/config'.
+{'event': 'isGeneratingSchema called outside of expected contexts - this may be a sign of a problem with the ready() function', 'timestamp': '2026-12-02T23:16:47.250405Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': "sys.argv: ['/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/venv/bin/mutmut', 'run', '--max-children', '1', 'stock.models.xǁStockItemǁcan_merge__mutmut_11', 'stock.models.xǁStockItemǁcan_merge__mutmut_13', 'stock.models.xǁStockItemǁcan_merge__mutmut_16', 'stock.models.xǁStockItemǁcan_merge__mutmut_17', 'stock.models.xǁStockItemǁcan_merge__mutmut_18', 'stock.models.xǁStockItemǁcan_merge__mutmut_19', 'stock.models.xǁStockItemǁcan_merge__mutmut_2', 'stock.models.xǁStockItemǁcan_merge__mutmut_20', 'stock.models.xǁStockItemǁcan_merge__mutmut_21', 'stock.models.xǁStockItemǁcan_merge__mutmut_26', 'stock.models.xǁStockItemǁcan_merge__mutmut_27', 'stock.models.xǁStockItemǁcan_merge__mutmut_28', 'stock.models.xǁStockItemǁcan_merge__mutmut_3', 'stock.models.xǁStockItemǁcan_merge__mutmut_30', 'stock.models.xǁStockItemǁcan_merge__mutmut_33', 'stock.models.xǁStockItemǁcan_merge__mutmut_34', 'stock.models.xǁStockItemǁcan_merge__mutmut_38', 'stock.models.xǁStockItemǁcan_merge__mutmut_4', 'stock.models.xǁStockItemǁcan_merge__mutmut_40', 'stock.models.xǁStockItemǁcan_merge__mutmut_44', 'stock.models.xǁStockItemǁcan_merge__mutmut_45', 'stock.models.xǁStockItemǁcan_merge__mutmut_46', 'stock.models.xǁStockItemǁcan_merge__mutmut_5', 'stock.models.xǁStockItemǁcan_merge__mutmut_50', 'stock.models.xǁStockItemǁcan_merge__mutmut_51', 'stock.models.xǁStockItemǁcan_merge__mutmut_52', 'stock.models.xǁStockItemǁcan_merge__mutmut_55', 'stock.models.xǁStockItemǁcan_merge__mutmut_56', 'stock.models.xǁStockItemǁcan_merge__mutmut_6', 'stock.models.xǁStockItemǁclean__mutmut_10', 'stock.models.xǁStockItemǁclean__mutmut_11', 'stock.models.xǁStockItemǁclean__mutmut_12', 'stock.models.xǁStockItemǁclean__mutmut_19', 'stock.models.xǁStockItemǁclean__mutmut_2', 'stock.models.xǁStockItemǁclean__mutmut_21', 'stock.models.xǁStockItemǁclean__mutmut_25', 'stock.models.xǁStockItemǁclean__mutmut_27', 'stock.models.xǁStockItemǁclean__mutmut_28', 'stock.models.xǁStockItemǁclean__mutmut_30', 'stock.models.xǁStockItemǁclean__mutmut_31', 'stock.models.xǁStockItemǁclean__mutmut_32', 'stock.models.xǁStockItemǁclean__mutmut_34', 'stock.models.xǁStockItemǁclean__mutmut_36', 'stock.models.xǁStockItemǁclean__mutmut_37', 'stock.models.xǁStockItemǁclean__mutmut_38', 'stock.models.xǁStockItemǁclean__mutmut_39', 'stock.models.xǁStockItemǁclean__mutmut_4', 'stock.models.xǁStockItemǁclean__mutmut_41', 'stock.models.xǁStockItemǁclean__mutmut_6', 'stock.models.xǁStockItemǁclean__mutmut_7']", 'timestamp': '2026-12-02T23:16:47.250552Z', 'logger': 'inventree', 'level': 'warning'}
+python -m pytest  "-vv" "--rootdir=." "--tb=native" "-x" "-q" "-p" "no:randomly" "-p" "no:random-order" "-c" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/pytest.ini" "--reuse-db" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/tests/test_stock_unit_requirements.py" "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/tests/test_stock_api_requirements.py" "--reuse-db"
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+OSError: cannot load library 'libgobject-2.0-0': dlopen(libgobject-2.0-0, 0x0002): tried: 'libgobject-2.0-0' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibgobject-2.0-0' (no such file), '/usr/lib/libgobject-2.0-0' (no such file, not in dyld cache), 'libgobject-2.0-0' (no such file).  Additionally, ctypes.util.find_library() did not manage to locate a library called 'libgobject-2.0-0'
+Unable to import 'weasyprint' module.
+You may require some further system packages to be installed.
+
+

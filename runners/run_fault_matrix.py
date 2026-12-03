@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply one seeded fault at a time, run its oracle, and always restore source."""
+"""Applies one seeded fault at a time, run its oracle, and always restore source."""
 
 import csv
 import os
