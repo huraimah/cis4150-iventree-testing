@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Activate the project environment before running the fault-matrix driver.
 
 set -e
 

@@ -1,16 +1,4 @@
 #!/usr/bin/env bash
-# Run the InvenTree stock tests and log a simplified result.
-#
-# Usage (from the repo root, next to env.sh, venv/ and json_runner.py):
-#   ./run_tests.sh                      # label "baseline", default stock modules
-#   ./run_tests.sh baseline_run1        # custom label (use a new one per run)
-#   ./run_tests.sh fault_SF-A stock.tests.StockTest   # label + specific test modules
-#
-# Output:
-#   evidence/logs/<timestamp>_<label>.log    full raw output
-#   evidence/logs/<timestamp>_<label>.json   outcome of every single test
-#   evidence/results.csv                     one line per run (opens in Excel/Sheets)
-#   evidence/summary.txt                     readable summary per run (also printed)
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 LABEL="${1:-baseline}"
@@ -42,7 +30,6 @@ python - "$ROOT" "$LABEL" "$COMMIT" "$RAW" "$JSON" "$WALL" "$MODULES" <<'PY'
 import sys, os, re, json, csv, datetime, collections
 root, label, commit, raw, js, wall, modules = sys.argv[1:8]
 
-# Which layer each test module belongs to. Edit/extend as we add our own suites.
 LAYERS = [
     ("stock.test_api", "integration (API, in-process test client)"),
     ("stock.tests",    "unit (models/helpers, no HTTP)"),
@@ -53,7 +40,7 @@ def layer_of(tid):
     for prefix, name in LAYERS:
         if tid.startswith(prefix + ".") or tid.startswith(prefix + " "):
             return name
-    m = re.search(r"\(([\w.]+)\)", tid)          # "setUpClass (stock.tests.Foo)"
+    m = re.search(r"\(([\w.]+)\)", tid)
     if m:
         return layer_of(m.group(1))
     return "other: " + ".".join(tid.split(".")[:2])

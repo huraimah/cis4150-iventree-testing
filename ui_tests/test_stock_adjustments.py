@@ -1,4 +1,4 @@
-"""Duaa's browser-level stock check against a dedicated InvenTree instance."""
+"""Browser-level stock check against a dedicated InvenTree instance."""
 
 import os
 

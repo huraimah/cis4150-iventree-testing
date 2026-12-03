@@ -9,11 +9,10 @@ import sys
 src_json, out_csv = sys.argv[1:3]
 data = json.load(open(src_json))
 
-# in-scope functions (see Section 3 of the report)
 SCOPE = {
     "stock/models.py": ["splitStock", "move", "add_stock", "take_stock", "can_merge",
                         "merge_stock_items", "is_in_stock", "updateQuantity", "stocktake"],
-    "stock/serializers.py": None,   # whole file: adjustment serializers live here
+    "stock/serializers.py": None,
     "stock/api.py": None,
 }
 

@@ -30,7 +30,6 @@ class RecordingResult(unittest.TextTestResult):
         super().addFailure(test, err)
 
     def addError(self, test, err):
-        # setUpClass errors arrive here with a description, not a test id
         RECORDS.append((_id(test), 'error'))
         super().addError(test, err)
 

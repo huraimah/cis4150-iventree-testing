@@ -1,4 +1,4 @@
-"""Duaa's system-level stock checks using the live InvenTree REST API."""
+"""system-level stock checks using the live InvenTree REST API."""
 
 import pytest
 

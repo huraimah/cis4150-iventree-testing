@@ -1,4 +1,4 @@
-"""Shared helpers for Duaa's black-box tests against a running InvenTree."""
+"""Shared helpers for InvenTree system tests."""
 
 from dataclasses import dataclass, field
 from decimal import Decimal

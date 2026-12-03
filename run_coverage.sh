@@ -1,9 +1,4 @@
 #!/usr/bin/env bash
-# Run the stock tests under coverage (statement + branch, with per-test contexts),
-# then print coverage for the in-scope stock quantity-adjustment functions.
-#
-# Usage (repo root):   ./run_coverage.sh [label]        e.g.  ./run_coverage.sh baseline
-# Output: evidence/coverage/<label>.data, <label>_scope.csv, <label>_scope.txt, <label>.log
 
 set -e
 
