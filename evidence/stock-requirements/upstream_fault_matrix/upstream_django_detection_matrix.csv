@@ -1,0 +1,13 @@
+id,requirement,origin_layer,category,status,baseline_tests,mutated_tests,baseline_errors,new_failures_or_errors,changed_test_count,new_failure_test_ids,changed_test_ids,missing_test_ids,unexpected_test_ids,elapsed_seconds,return_code,log,baseline_reference,notes
+F01,REQ-S02,model,backend logic,SURVIVED,190,190,2,0,0,,,,,63.86,1,F01.log,evidence/logs/20261128_182756_baseline_run3.json,
+F02,REQ-S02,model,backend logic,KILLED,190,190,2,1,1,stock.tests.StockTest.test_over_adjustment_quantities,stock.tests.StockTest.test_over_adjustment_quantities,,,63.08,1,F02.log,evidence/logs/20261128_182756_baseline_run3.json,
+F03,REQ-S06,model,backend logic,SURVIVED,190,190,2,0,0,,,,,63.10,1,F03.log,evidence/logs/20261128_182756_baseline_run3.json,
+F04,REQ-S06,model,backend logic,SURVIVED,190,190,2,0,0,,,,,59.89,1,F04.log,evidence/logs/20261128_182756_baseline_run3.json,
+F05,REQ-S04,model,backend logic,KILLED,190,190,2,1,1,stock.tests.StockTest.test_over_adjustment_quantities,stock.tests.StockTest.test_over_adjustment_quantities,,,60.50,1,F05.log,evidence/logs/20261128_182756_baseline_run3.json,
+F06,REQ-S09,model,backend logic,SURVIVED,190,190,2,0,0,,,,,64.21,1,F06.log,evidence/logs/20261128_182756_baseline_run3.json,
+F07,REQ-S05,model,backend logic,KILLED,190,190,2,1,1,stock.test_api.StocktakeTest.test_transfer,stock.test_api.StocktakeTest.test_transfer,,,66.27,1,F07.log,evidence/logs/20261128_182756_baseline_run3.json,
+F08,REQ-S10,model,backend logic,KILLED,190,190,2,3,3,stock.tests.StockTest.test_deplete_stock;stock.tests.StockTest.test_implicit_delete_reparents_children;stock.tests.StockTest.test_over_adjustment_quantities,stock.tests.StockTest.test_deplete_stock;stock.tests.StockTest.test_implicit_delete_reparents_children;stock.tests.StockTest.test_over_adjustment_quantities,,,68.04,1,F08.log,evidence/logs/20261128_182756_baseline_run3.json,
+F09,REQ-S01,serializer,validation,KILLED,190,190,2,1,1,stock.test_api.StocktakeTest.test_action,stock.test_api.StocktakeTest.test_action,,,71.17,1,F09.log,evidence/logs/20261128_182756_baseline_run3.json,
+F10,REQ-S11,model,backend logic,KILLED,190,190,2,1,1,stock.test_api.StockLocationTest.test_stock_location_structural,stock.test_api.StockLocationTest.test_stock_location_structural,,,71.40,1,F10.log,evidence/logs/20261128_182756_baseline_run3.json,
+F11,REQ-S15,api permission,permissions,SURVIVED,190,190,2,0,0,,,,,62.47,1,F11.log,evidence/logs/20261128_182756_baseline_run3.json,
+F12,REQ-S02,frontend,ui behavior,SURVIVED,190,190,2,0,0,,,,,64.76,1,F12.log,evidence/logs/20261128_182756_baseline_run3.json,

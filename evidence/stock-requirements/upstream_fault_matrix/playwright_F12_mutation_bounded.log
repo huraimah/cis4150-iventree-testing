@@ -1,0 +1,438 @@
+yarn run v1.22.22
+$ '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/frontend/node_modules/.bin/playwright' test tests/pages/pui_stock.spec.ts --project=chromium --grep 'Stock - Stock Actions' --retries=0 --timeout=45000
+Running Playwright Tests:
+- Base URL: http://localhost:5173
+- Max Workers: 1
+- Max Retries: 2
+[WebServer] [WebServer] $ vite --host --port 5173
+[WebServer] 
+[WebServer]   VITE v7.3.7  ready in 591 ms
+[WebServer] 
+[WebServer]   ➜  Local:   http://localhost:5173/
+[WebServer]   ➜  Network: http://192.168.2.82:5173/
+[WebServer] Mock OIDC server listening at http://localhost:9950
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:10,295 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:10,296 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:10,296 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:10,296 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T03:01:10.296860Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Unknown environment, not checking used invoke command
+[WebServer] # task | wait | start
+[WebServer] # task | wait | done | elapsed: 2.84s
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:12,703 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:12,704 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:12,705 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:12,706 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T03:01:12.706525Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:13,613 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:13,614 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:13,615 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:13,616 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T03:01:13.616601Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Watching for file changes with StatReloader
+[WebServer] Performing system checks...
+[WebServer] 
+[WebServer] System check identified no issues (0 silenced).
+[WebServer] December 03, 2026 - 03:01:15
+[WebServer] Django version 5.2.19, using settings 'InvenTree.settings'
+[WebServer] Starting development server at http://0.0.0.0:8000/
+[WebServer] Quit the server with CONTROL-C.
+[WebServer] 
+[WebServer] WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+[WebServer] For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[WebServer] [03/Dec/2026 03:01:16] "GET /api/ HTTP/1.1" 200 1861
+Removed cached authentication states
+[WebServer] [03/Dec/2026 03:01:16] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] INVE-W1: Current branch could not be detected.
+No cache found - logging in for admin
+- Logging in with username: admin
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:17,133 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:17,134 INFO {'event': "Mandatory plugins: ['samplelocate']", 'timestamp': '2026-12-03T03:01:17.134036Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,134 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:17,135 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 21:01:17,135 INFO {'event': 'Adding plugin sample static content', 'timestamp': '2026-12-03T03:01:17.135473Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,135 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T03:01:17.135852Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] 2026-12-02 21:01:17,136 INFO {'event': 'DB_ENGINE: django.db.backends.sqlite3', 'timestamp': '2026-12-03T03:01:17.136216Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,136 INFO {'event': 'DB_NAME: /private/tmp/iventree-f12-mutation.RQkx5e/db.sqlite3', 'timestamp': '2026-12-03T03:01:17.136284Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,136 INFO {'event': 'DB_HOST: ', 'timestamp': '2026-12-03T03:01:17.136314Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,136 INFO {'event': 'Using Site URL: http://localhost:8000', 'timestamp': '2026-12-03T03:01:17.136748Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,154 INFO {'event': 'CORS: All origins allowed', 'timestamp': '2026-12-03T03:01:17.154550Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,154 INFO {'event': "INVE-I1: Global settings overrides: {'INVENTREE_BASE_URL': 'http://localhost:8000'}", 'timestamp': '2026-12-03T03:01:17.154669Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,154 INFO {'event': 'InvenTree running with DEBUG enabled', 'timestamp': '2026-12-03T03:01:17.154715Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,154 INFO {'event': "MEDIA_ROOT: '/private/tmp/iventree-final-project-check/media'", 'timestamp': '2026-12-03T03:01:17.154768Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 21:01:17,154 INFO {'event': "STATIC_ROOT: '/private/tmp/iventree-f12-mutation.RQkx5e/static'", 'timestamp': '2026-12-03T03:01:17.154789Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] [03/Dec/2026 03:01:17] "GET /api/user/me/ HTTP/1.1" 200 497
+[WebServer] [03/Dec/2026 03:01:18] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:18] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 03:01:18] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] [03/Dec/2026 03:01:19] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:19] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:19] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:19] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': '05217d98-bff6-4342-8cbc-467cbb814010', 'timestamp': '2026-12-03T03:01:19.159266Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] [03/Dec/2026 03:01:19] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:19] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': '22dc808b-6c21-4c14-a3ee-3e9cb9a4ffb3', 'timestamp': '2026-12-03T03:01:19.171417Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:19] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:19] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': 'cc8b4611-9628-4052-b73f-520a1b1d5576', 'timestamp': '2026-12-03T03:01:21.256907Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/auth/v1/auth/login HTTP/1.1" 200 0
+[WebServer] 03:01:21 [Q] INFO Enqueued [InvenTree] 359
+[WebServer] [03/Dec/2026 03:01:21] "POST /api/auth/v1/auth/login HTTP/1.1" 200 271
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/user/me/?roles=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/user/me/?roles=true HTTP/1.1" 200 6680
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/settings/user/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/settings/global/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/generic/status/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/icons/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/icons/ HTTP/1.1" 200 642654
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/settings/user/ HTTP/1.1" 200 22339
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[WebServer] [03/Dec/2026 03:01:21] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 200 840176
+[WebServer] [03/Dec/2026 03:01:21] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/plugins/ui/features/navigation/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "OPTIONS /api/notifications/?read=false&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:21] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 561
+[WebServer] [03/Dec/2026 03:01:21] "GET /static/img/inventree.png HTTP/1.1" 200 202656
+[WebServer] [03/Dec/2026 03:01:22] "OPTIONS /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:22] "GET /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:22] "OPTIONS /api/news/?read=false HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:22] "GET /api/news/?read=false HTTP/1.1" 200 7513
+No cache found - logging in for allaccess
+- Logging in with username: allaccess
+[WebServer] [03/Dec/2026 03:01:22] "GET /api/user/me/ HTTP/1.1" 200 523
+[WebServer] [03/Dec/2026 03:01:23] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:23] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 03:01:23] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] [03/Dec/2026 03:01:23] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:23] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:23] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:23] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': 'b842cff4-8d45-42cb-bab7-b9d89e157f64', 'timestamp': '2026-12-03T03:01:23.130286Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:23] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:23] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:23] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': '82327731-fb75-4ee7-97f0-8a6bacb0879b', 'timestamp': '2026-12-03T03:01:23.140064Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:23] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:23] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': '207357a7-f457-4794-bd67-12b319446777', 'timestamp': '2026-12-03T03:01:23.894916Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:23] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:23] "OPTIONS /api/auth/v1/auth/login HTTP/1.1" 200 0
+[WebServer] 03:01:24 [Q] INFO Enqueued [InvenTree] 360
+[WebServer] [03/Dec/2026 03:01:24] "POST /api/auth/v1/auth/login HTTP/1.1" 200 281
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/user/me/?roles=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/user/me/?roles=true HTTP/1.1" 200 3977
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/generic/status/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/settings/global/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/icons/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/settings/user/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/icons/ HTTP/1.1" 200 642654
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/settings/user/ HTTP/1.1" 200 22127
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[WebServer] [03/Dec/2026 03:01:24] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 200 840176
+[WebServer] [03/Dec/2026 03:01:24] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/plugins/ui/features/navigation/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/notifications/?read=false&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 52
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:24] "GET /static/img/inventree.png HTTP/1.1" 200 202656
+[WebServer] [03/Dec/2026 03:01:24] "OPTIONS /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:24] "GET /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 2
+No cache found - logging in for reader
+- Logging in with username: reader
+[WebServer] [03/Dec/2026 03:01:25] "GET /api/user/me/ HTTP/1.1" 200 521
+[WebServer] [03/Dec/2026 03:01:25] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:25] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 03:01:25] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] [03/Dec/2026 03:01:25] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:25] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:25] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:25] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:25] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': '63d60563-6ce7-4dad-bdc8-dcd54e34fcd3', 'timestamp': '2026-12-03T03:01:25.686598Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:25] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:25] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': 'af1a145e-5b8c-4f40-a5f8-2bf98b3360d1', 'timestamp': '2026-12-03T03:01:25.701333Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:25] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:25] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': 'f43145b6-82c9-4f51-9fa1-0ab4e6a1032f', 'timestamp': '2026-12-03T03:01:26.461449Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/auth/v1/auth/login HTTP/1.1" 200 0
+[WebServer] 03:01:26 [Q] INFO Enqueued [InvenTree] 361
+[WebServer] [03/Dec/2026 03:01:26] "POST /api/auth/v1/auth/login HTTP/1.1" 200 273
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/user/me/?roles=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/user/me/?roles=true HTTP/1.1" 200 1854
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/icons/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/generic/status/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/settings/global/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/settings/user/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/icons/ HTTP/1.1" 200 642654
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/settings/user/ HTTP/1.1" 200 19899
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[WebServer] [03/Dec/2026 03:01:26] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 200 840176
+[WebServer] [03/Dec/2026 03:01:26] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/plugins/ui/features/navigation/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/notifications/?read=false&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "OPTIONS /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 52
+[WebServer] [03/Dec/2026 03:01:26] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:27] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:27] "GET /static/img/inventree.png HTTP/1.1" 200 202656
+[WebServer] [03/Dec/2026 03:01:27] "OPTIONS /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:27] "GET /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 2
+No cache found - logging in for steven
+- Logging in with username: steven
+[WebServer] [03/Dec/2026 03:01:27] "GET /api/user/me/ HTTP/1.1" 200 631
+[WebServer] [03/Dec/2026 03:01:28] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:28] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 03:01:28] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] [03/Dec/2026 03:01:28] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:28] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:28] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:28] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:28] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': 'be4e5dfb-66c3-4d5e-8ffb-3b22aa353f61', 'timestamp': '2026-12-03T03:01:28.430557Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:28] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': 'd627108a-4044-49e1-84a6-6e487c943d73', 'timestamp': '2026-12-03T03:01:28.439434Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:28] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:28] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'user_id': None, 'ip': '127.0.0.1', 'request_id': '83c5f9b5-2ed2-47cd-8a1f-8812666c968d', 'timestamp': '2026-12-03T03:01:29.207811Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/auth/v1/auth/login HTTP/1.1" 200 0
+[WebServer] 03:01:29 [Q] INFO Enqueued [InvenTree] 362
+[WebServer] [03/Dec/2026 03:01:29] "POST /api/auth/v1/auth/login HTTP/1.1" 200 273
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/user/me/?roles=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/user/me/?roles=true HTTP/1.1" 200 4085
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/settings/user/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/generic/status/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/settings/global/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/icons/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/icons/ HTTP/1.1" 200 642654
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/settings/user/ HTTP/1.1" 200 21158
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[WebServer] [03/Dec/2026 03:01:29] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 200 840176
+[WebServer] [03/Dec/2026 03:01:29] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/plugins/ui/features/navigation/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/notifications/?read=false&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 604
+[WebServer] [03/Dec/2026 03:01:29] "GET /static/img/inventree.png HTTP/1.1" 200 202656
+[WebServer] [03/Dec/2026 03:01:29] "OPTIONS /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:29] "GET /api/plugins/ui/features/dashboard/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:30] "OPTIONS /api/part/?active=true&assembly=true&bom_valid=false&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:30] "GET /api/part/?active=true&assembly=true&bom_valid=false&limit=1 HTTP/1.1" 200 1289
+
+Running 1 test using 1 worker
+
+Running Playwright Tests:
+- Base URL: http://localhost:5173
+- Max Workers: 1
+- Max Retries: 2
+Using cached login state for allaccess
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/auth/v1/auth/session HTTP/1.1" 200 281
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/user/me/?roles=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/auth/v1/auth/session HTTP/1.1" 200 281
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/user/me/?roles=true HTTP/1.1" 200 3977
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/generic/status/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/settings/global/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/settings/user/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/icons/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/user/me/?roles=true HTTP/1.1" 200 3977
+[WebServer] [03/Dec/2026 03:01:31] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/icons/ HTTP/1.1" 200 642654
+[WebServer] [03/Dec/2026 03:01:31] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[WebServer] [03/Dec/2026 03:01:31] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/settings/user/ HTTP/1.1" 200 22127
+[WebServer] [03/Dec/2026 03:01:31] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 200 840176
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/notifications/?read=false&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/plugins/ui/features/navigation/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "OPTIONS /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 52
+[WebServer] [03/Dec/2026 03:01:31] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:31] "GET /static/img/inventree.png HTTP/1.1" 200 202656
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/stock/1225/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/stock/1225/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1533
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/part/83/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/instance-info/?model_type=stockitem&model_id=1225 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/instance-info/?model_type=stockitem&model_id=1225 HTTP/1.1" 200 57
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/part/83/ HTTP/1.1" 200 1129
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F1225%2Fdetails&target_model=stockitem&target_id=1225 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/plugins/?active=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/stock/location/11/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/plugins/ui/features/panel/?target_model=stockitem&target_id=1225 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "OPTIONS /api/stock/1225/serial-numbers/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=1225 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/plugins/?active=true HTTP/1.1" 200 8009
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F1225%2Fdetails&target_model=stockitem&target_id=1225 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/stock/location/11/ HTTP/1.1" 200 423
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/stock/1225/serial-numbers/ HTTP/1.1" 200 29
+[WebServer] [03/Dec/2026 03:01:32] "GET /api/part/83/ HTTP/1.1" 200 1129
+[WebServer] [03/Dec/2026 03:01:32] "GET /media/part_images/1551agy.thumbnail.jpg HTTP/1.1" 200 2336
+[WebServer] [03/Dec/2026 03:01:32] "GET /media/part_images/1551agy.jpg HTTP/1.1" 200 466653
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/generate/batch-code/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/generate/serial-number/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:33] "POST /api/generate/serial-number/ HTTP/1.1" 201 22
+[WebServer] [03/Dec/2026 03:01:33] "POST /api/generate/batch-code/ HTTP/1.1" 201 26
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/stock/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/stock/ HTTP/1.1" 200 162353
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/tag/?search=&limit=20 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:33] "GET /api/tag/?search=&limit=20 HTTP/1.1" 200 263
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/part/83/?virtual=false&active=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:33] "OPTIONS /api/stock/location/tree/?structural=false&ordering=level&max_level=0&expand_to=11 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:33] "GET /api/stock/location/tree/?structural=false&ordering=level&max_level=0&expand_to=11 HTTP/1.1" 200 1481
+[WebServer] [03/Dec/2026 03:01:33] "GET /api/part/83/?virtual=false&active=true HTTP/1.1" 200 1129
+[WebServer] 03:01:34 [Q] INFO Enqueued [InvenTree] 363
+[WebServer] 03:01:34 [Q] INFO Enqueued [InvenTree] 364
+[WebServer] 03:01:34 [Q] INFO Enqueued [InvenTree] 365
+[WebServer] 03:01:34 [Q] INFO Enqueued [InvenTree] 366
+[WebServer] [03/Dec/2026 03:01:34] "POST /api/generate/serial-number/ HTTP/1.1" 201 21
+[WebServer] [03/Dec/2026 03:01:34] "POST /api/generate/batch-code/ HTTP/1.1" 201 26
+[WebServer] [03/Dec/2026 03:01:34] "POST /api/stock/ HTTP/1.1" 201 1580
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F28670%2F&target_model=stockitem&target_id=1225 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F28670%2Fdetails&target_model=stockitem&target_id=1225 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F28670%2F&target_model=stockitem&target_id=1225 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=1225 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/stock/1225/serial-numbers/ HTTP/1.1" 200 29
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1534
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F28670%2Fdetails&target_model=stockitem&target_id=1225 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F28670%2Fdetails&target_model=stockitem&target_id=28670 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/stock/28670/serial-numbers/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/instance-info/?model_type=stockitem&model_id=28670 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/plugins/ui/features/panel/?target_model=stockitem&target_id=28670 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F28670%2Fdetails&target_model=stockitem&target_id=28670 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/stock/28670/serial-numbers/ HTTP/1.1" 200 29
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=28670 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/instance-info/?model_type=stockitem&model_id=28670 HTTP/1.1" 200 57
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/barcode/ HTTP/1.1" 200 0
+[WebServer] 03:01:34 [Q] INFO Enqueued [InvenTree] 367
+[WebServer] [03/Dec/2026 03:01:34] "POST /api/barcode/ HTTP/1.1" 200 559
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/stock/transfer/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "POST /api/stock/transfer/ HTTP/1.1" 201 89
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1471
+[WebServer] [03/Dec/2026 03:01:34] "OPTIONS /api/stock/location/12/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=28670 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:34] "GET /api/stock/location/12/ HTTP/1.1" 200 317
+[WebServer] [03/Dec/2026 03:01:35] "OPTIONS /api/stock/add/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:35] "OPTIONS /api/stock/add/ HTTP/1.1" 200 2157
+[WebServer] [03/Dec/2026 03:01:35] "POST /api/stock/add/ HTTP/1.1" 201 91
+[WebServer] [03/Dec/2026 03:01:35] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1471
+[WebServer] [03/Dec/2026 03:01:35] "OPTIONS /api/stock/add/ HTTP/1.1" 200 2157
+[WebServer] [03/Dec/2026 03:01:35] "OPTIONS /api/stock/add/ HTTP/1.1" 200 2157
+[WebServer] [03/Dec/2026 03:01:36] "POST /api/stock/add/ HTTP/1.1" 201 92
+[WebServer] [03/Dec/2026 03:01:36] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1450
+[WebServer] [03/Dec/2026 03:01:36] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=28670 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:36] "OPTIONS /api/stock/remove/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:36] "OPTIONS /api/stock/remove/ HTTP/1.1" 200 2164
+[WebServer] [03/Dec/2026 03:01:37] "POST /api/stock/remove/ HTTP/1.1" 201 91
+[WebServer] [03/Dec/2026 03:01:37] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1450
+[WebServer] [03/Dec/2026 03:01:37] "OPTIONS /api/stock/remove/ HTTP/1.1" 200 2164
+[WebServer] [03/Dec/2026 03:01:37] "OPTIONS /api/stock/remove/ HTTP/1.1" 200 2164
+[WebServer] [03/Dec/2026 03:01:37] "POST /api/stock/remove/ HTTP/1.1" 201 92
+[WebServer] [03/Dec/2026 03:01:37] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1451
+[WebServer] [03/Dec/2026 03:01:38] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=28670 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:38] "OPTIONS /api/stock/count/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:38] "OPTIONS /api/stock/count/ HTTP/1.1" 200 2390
+[WebServer] [03/Dec/2026 03:01:38] "OPTIONS /api/stock/location/tree/?structural=false&ordering=level&max_level=0&expand_to=12 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:38] "GET /api/stock/location/tree/?structural=false&ordering=level&max_level=0&expand_to=12 HTTP/1.1" 200 894
+[WebServer] [03/Dec/2026 03:01:38] "POST /api/stock/count/ HTTP/1.1" 201 108
+[WebServer] [03/Dec/2026 03:01:38] "GET /api/stock/28670/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1479
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/plugins/ui/features/panel/?target_model=stockitem&target_id=28670 HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/auth/v1/auth/session HTTP/1.1" 200 281
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/auth/v1/auth/session HTTP/1.1" 200 281
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/user/me/?roles=true HTTP/1.1" 200 3977
+[WebServer] [03/Dec/2026 03:01:39] "GET /static/img/inventree_splash.jpg HTTP/1.1" 304 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /static/tabler-icons/tabler-icons.woff2 HTTP/1.1" 304 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/user/me/?roles=true HTTP/1.1" 200 3977
+[WebServer] [03/Dec/2026 03:01:39] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/generic/status/ HTTP/1.1" 200 8893
+[WebServer] [03/Dec/2026 03:01:39] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/settings/user/ HTTP/1.1" 200 22127
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/ HTTP/1.1" 200 1861
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/settings/global/ HTTP/1.1" 200 63183
+[WebServer] [03/Dec/2026 03:01:39] "GET /auth/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 03:01:39] "GET /static/img/inventree.png HTTP/1.1" 304 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/notifications/?read=false&limit=1 HTTP/1.1" 200 52
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/plugins/ui/features/navigation/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/plugins/ui/features/spotlight_action/ HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/stock/1014/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "GET /api/stock/1014/?part_detail=true&location_detail=true&path_detail=true&tags=true HTTP/1.1" 200 1459
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/bom/?part=81&sub_part_trackable=true&limit=1 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/part/81/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/instance-info/?model_type=stockitem&model_id=1014 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/stock/?belongs_to=1014&part_detail=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/bom/?part=81&sub_part_detail=true&substitutes=true HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/order/so/6/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/stock/1014/serial-numbers/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/plugins/ui/features/panel/?target_model=stockitem&target_id=1014 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/company/32/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:39] "OPTIONS /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F1014%2Fdetails&target_model=stockitem&target_id=1014 HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/plugins/?active=true HTTP/1.1" 200 8009
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/stock/?belongs_to=1014&part_detail=true HTTP/1.1" 200 2
+[WebServer] [03/Dec/2026 03:01:40] "OPTIONS /api/stock/return/ HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/instance-info/?model_type=stockitem&model_id=1014 HTTP/1.1" 200 57
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/part/81/ HTTP/1.1" 200 1226
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/bom/?part=81&sub_part_trackable=true&limit=1 HTTP/1.1" 200 558
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/order/so/6/ HTTP/1.1" 200 820
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/plugins/ui/features/primary_action/?location=%2Fstock%2Fitem%2F1014%2Fdetails&target_model=stockitem&target_id=1014 HTTP/1.1" 200 2
+  ✓  1 [chromium] › tests/pages/pui_stock.spec.ts:334:1 › Stock - Stock Actions (9.5s)
+[WebServer] [03/Dec/2026 03:01:40] "GET /api/company/32/ HTTP/1.1" 200 356
+[WebServer] [03/Dec/2026 03:01:40,310] - Broken pipe from ('127.0.0.1', 54535)
+[WebServer] [03/Dec/2026 03:01:40,311] - Broken pipe from ('127.0.0.1', 54533)
+[WebServer] [03/Dec/2026 03:01:40,312] - Broken pipe from ('127.0.0.1', 54527)
+
+  1 passed (33.8s)
+Done in 34.69s.

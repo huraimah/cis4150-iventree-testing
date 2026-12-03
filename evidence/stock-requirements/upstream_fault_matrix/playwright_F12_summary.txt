@@ -1,0 +1,6 @@
+Test: Stock - Stock Actions
+Clean baseline: 20 passed in Chromium (one recorded run).
+Mutation status: SURVIVED; the selected test passed with F12 applied (1 passed, 33.8 seconds).
+The focused run used an isolated copy of the clean baseline fixture database. The test did not detect F12 in this run.
+Earlier bootstrap/test-discovery attempts were blocked and are not mutation results.
+Log: evidence/stock-requirements/upstream_fault_matrix/playwright_F12_mutation_bounded.log

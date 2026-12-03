@@ -1,0 +1,112 @@
+yarn run v1.22.22
+$ '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/frontend/node_modules/.bin/playwright' test tests/pages/pui_stock.spec.ts --project=chromium --grep 'Stock - Stock Actions'
+Running Playwright Tests:
+- Base URL: http://localhost:5173
+- Max Workers: 1
+- Max Retries: 2
+[WebServer] [WebServer] $ vite --host --port 5173
+[WebServer] 
+[WebServer]   VITE v7.3.7  ready in 635 ms
+[WebServer] 
+[WebServer]   ➜  Local:   http://localhost:5173/
+[WebServer]   ➜  Network: http://192.168.2.82:5173/
+[WebServer] Mock OIDC server listening at http://localhost:9950
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:15,189 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:15,190 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:15,190 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:15,191 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:50:15.191047Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Unknown environment, not checking used invoke command
+[WebServer] # task | wait | start
+[WebServer] # task | wait | done | elapsed: 2.68s
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:17,475 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:17,477 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:17,480 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:17,482 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:50:17.482312Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:18,408 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:18,409 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:18,411 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:18,412 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:50:18.412009Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Watching for file changes with StatReloader
+[WebServer] Performing system checks...
+[WebServer] 
+[WebServer] System check identified no issues (0 silenced).
+[WebServer] December 03, 2026 - 02:50:19
+[WebServer] Django version 5.2.19, using settings 'InvenTree.settings'
+[WebServer] Starting development server at http://0.0.0.0:8000/
+[WebServer] Quit the server with CONTROL-C.
+[WebServer] 
+[WebServer] WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+[WebServer] For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[WebServer] [03/Dec/2026 02:50:20] "GET /api/ HTTP/1.1" 200 1847
+Removed cached authentication states
+[WebServer] [03/Dec/2026 02:50:20] "GET /api/ HTTP/1.1" 200 1847
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:20,774 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:20,774 INFO {'event': "Mandatory plugins: ['samplelocate']", 'timestamp': '2026-12-03T02:50:20.774483Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,775 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:20,775 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:50:20,775 INFO {'event': 'Adding plugin sample static content', 'timestamp': '2026-12-03T02:50:20.775345Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,775 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:50:20.775612Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] 2026-12-02 20:50:20,775 INFO {'event': 'DB_ENGINE: django.db.backends.sqlite3', 'timestamp': '2026-12-03T02:50:20.775803Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,775 INFO {'event': 'DB_NAME: /Users/huraima/it_run/db.sqlite3', 'timestamp': '2026-12-03T02:50:20.775890Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,776 INFO {'event': 'DB_HOST: ', 'timestamp': '2026-12-03T02:50:20.776010Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,776 INFO {'event': 'Using Site URL: http://localhost:8000', 'timestamp': '2026-12-03T02:50:20.776665Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,800 INFO {'event': 'CORS: All origins allowed', 'timestamp': '2026-12-03T02:50:20.800966Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,801 INFO {'event': "INVE-I1: Global settings overrides: {'INVENTREE_BASE_URL': 'http://localhost:8000'}", 'timestamp': '2026-12-03T02:50:20.801103Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,801 INFO {'event': 'InvenTree running with DEBUG enabled', 'timestamp': '2026-12-03T02:50:20.801152Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,801 INFO {'event': "MEDIA_ROOT: '/Users/huraima/it_run/media'", 'timestamp': '2026-12-03T02:50:20.801220Z', 'logger': 'inventree', 'level': 'info'}
+[WebServer] 2026-12-02 20:50:20,801 INFO {'event': "STATIC_ROOT: '/Users/huraima/it_run/static'", 'timestamp': '2026-12-03T02:50:20.801241Z', 'logger': 'inventree', 'level': 'info'}
+No cache found - logging in for admin
+- Logging in with username: admin
+[WebServer] {'code': 401, 'request': 'GET /api/user/me/', 'event': 'request_finished', 'ip': '127.0.0.1', 'user_id': None, 'request_id': '4785e04a-f6ba-4db8-932c-b580d0e9c63d', 'timestamp': '2026-12-03T02:50:21.616909Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/user/me/
+[WebServer] [03/Dec/2026 02:50:21] "GET /api/user/me/ HTTP/1.1" 401 39
+[WebServer] [03/Dec/2026 02:50:22] "OPTIONS /api/auth/v1/config HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 02:50:22] "GET /api/auth/v1/config HTTP/1.1" 200 639
+[WebServer] [03/Dec/2026 02:50:22] "GET /api/ HTTP/1.1" 200 1847
+[WebServer] [03/Dec/2026 02:50:23] "OPTIONS /api/system-internal/observability/end HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 02:50:23] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 02:50:23] "OPTIONS /api/auth/v1/auth/session HTTP/1.1" 200 0
+[WebServer] [03/Dec/2026 02:50:23] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'ip': '127.0.0.1', 'user_id': None, 'request_id': 'd7e0376d-b925-4be6-98e0-929bc1ccb5eb', 'timestamp': '2026-12-03T02:50:23.242235Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 02:50:23] "POST /api/system-internal/observability/end HTTP/1.1" 200 15
+[WebServer] [03/Dec/2026 02:50:23] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'ip': '127.0.0.1', 'user_id': None, 'request_id': '8114518d-aa8e-484d-a35c-561d7f29e152', 'timestamp': '2026-12-03T02:50:23.263897Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 02:50:23] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 02:50:23] "GET /static/img/inventree_splash.jpg HTTP/1.1" 200 471840
+[WebServer] {'code': 401, 'request': 'GET /api/auth/v1/auth/session', 'event': 'request_finished', 'ip': '127.0.0.1', 'user_id': None, 'request_id': 'bdb1b070-7dae-44c6-b90b-dfc5e3d972d7', 'timestamp': '2026-12-03T02:50:25.330882Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Unauthorized: /api/auth/v1/auth/session
+[WebServer] [03/Dec/2026 02:50:25] "GET /api/auth/v1/auth/session HTTP/1.1" 401 221
+[WebServer] [03/Dec/2026 02:50:25] "OPTIONS /api/auth/v1/auth/login HTTP/1.1" 200 0
+[WebServer] {'code': 400, 'request': 'POST /api/auth/v1/auth/login', 'event': 'request_finished', 'ip': '127.0.0.1', 'user_id': None, 'request_id': 'bc5cb7f1-9003-4017-81e2-a072a728dbda', 'timestamp': '2026-12-03T02:50:25.835008Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+[WebServer] Bad Request: /api/auth/v1/auth/login
+[WebServer] [03/Dec/2026 02:50:25] "POST /api/auth/v1/auth/login HTTP/1.1" 400 162
+TimeoutError: locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('tab', { name: 'Dashboard' }) to be visible
+
+
+   at login.ts:50
+
+  48 |   await page.waitForLoadState('networkidle');
+  49 |
+> 50 |   await page.getByRole('tab', { name: 'Dashboard' }).waitFor();
+     |                                                      ^
+  51 |   await page.getByRole('button', { name: 'navigation-menu' }).waitFor();
+  52 |   await page.waitForURL(/\/web(\/home)?/);
+  53 |   await page.waitForLoadState('networkidle');
+    at doLogin (/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/frontend/tests/login.ts:50:54)
+    at doCachedLogin (/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/frontend/tests/login.ts:113:3)
+    at globalSetup (/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/frontend/playwright/global-setup.ts:53:3)
+
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

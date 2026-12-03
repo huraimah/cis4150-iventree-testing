@@ -1,0 +1,55 @@
+Running Playwright Tests:
+- Base URL: http://localhost:5173
+- Max Workers: 1
+- Max Retries: 2
+[WebServer] (node:6646) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] [WebServer] yarn run v1.22.22
+[WebServer] [WebServer] $ vite --host --port 5173
+[WebServer] (node:6652) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] 
+[WebServer]   VITE v7.3.7  ready in 544 ms
+[WebServer] 
+[WebServer]   ➜  Local:   http://localhost:5173/
+[WebServer]   ➜  Network: http://192.168.2.82:5173/
+[WebServer] (node:6661) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Mock OIDC server listening at http://localhost:9950
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:42,944 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:42,945 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:42,945 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:42,945 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:40:42.945665Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Unknown environment, not checking used invoke command
+[WebServer] # task | wait | start
+[WebServer] # task | wait | done | elapsed: 3.09s
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:45,563 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:45,564 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:45,565 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:45,566 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:40:45.566182Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:46,568 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:46,570 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:46,571 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:40:46,572 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:40:46.572390Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Watching for file changes with StatReloader
+[WebServer] Performing system checks...
+[WebServer] 
+[WebServer] System check identified no issues (0 silenced).
+[WebServer] December 03, 2026 - 02:40:48
+[WebServer] Django version 5.2.19, using settings 'InvenTree.settings'
+[WebServer] Starting development server at http://0.0.0.0:8000/
+[WebServer] Quit the server with CONTROL-C.
+[WebServer] 
+[WebServer] WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+[WebServer] For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[WebServer] [03/Dec/2026 02:40:48] "GET /api/ HTTP/1.1" 200 1847
+Error: No tests found.
+Make sure that arguments are regular expressions matching test files.
+You may need to escape symbols like "$" or "*" and quote the arguments.
+

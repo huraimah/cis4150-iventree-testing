@@ -1,0 +1,40 @@
+yarn run v1.22.22
+$ '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/frontend/node_modules/.bin/playwright' test tests/pages/pui_stock.spec.ts --project=chromium --grep 'Stock - Stock Actions'
+Running Playwright Tests:
+- Base URL: http://localhost:5173
+- Max Workers: 1
+- Max Retries: 2
+[WebServer] [WebServer] $ vite --host --port 5173
+[WebServer] 
+[WebServer]   VITE v7.3.7  ready in 642 ms
+[WebServer] 
+[WebServer]   ➜  Local:   http://localhost:5173/
+[WebServer]   ➜  Network: http://192.168.2.82:5173/
+[WebServer] Mock OIDC server listening at http://localhost:9950
+[WebServer] INVE-W1: Current branch could not be detected.
+[WebServer] INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:48:57,314 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:48:57,314 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:48:57,314 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+[WebServer] 2026-12-02 20:48:57,315 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:48:57.315141Z', 'logger': 'inventree', 'level': 'warning'}
+[WebServer] Unknown environment, not checking used invoke command
+[WebServer] # task | wait | start
+[WebServer] 
+[WebServer] -----
+[WebServer] 
+[WebServer] WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+[WebServer] https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+[WebServer] https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+[WebServer] 
+[WebServer] -----
+[WebServer] 
+[WebServer] OSError: cannot load library 'libgobject-2.0-0': dlopen(libgobject-2.0-0, 0x0002): tried: 'libgobject-2.0-0' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibgobject-2.0-0' (no such file), '/usr/lib/libgobject-2.0-0' (no such file, not in dyld cache), 'libgobject-2.0-0' (no such file).  Additionally, ctypes.util.find_library() did not manage to locate a library called 'libgobject-2.0-0'
+[WebServer] Unable to import 'weasyprint' module.
+[WebServer] You may require some further system packages to be installed.
+[WebServer] ERROR: InvenTree command failed: 'python3 manage.py wait_for_db -v 0'
+[WebServer] - Refer to the error messages in the log above for more information
+[WebServer] Task 'wait' failed with an error.
+Error: Process from config.webServer was not able to start. Exit code: 1
+
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

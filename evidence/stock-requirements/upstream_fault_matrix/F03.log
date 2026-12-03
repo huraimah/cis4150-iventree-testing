@@ -1,0 +1,1165 @@
+INVE-W1: Current branch could not be detected.
+INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 20:21:51,833 WARNING INVE-W10 - Config for 'INVENTREE_SECRET_KEY_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 20:21:51,834 WARNING INVE-W10 - Config for 'INVENTREE_CONFIG_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 20:21:51,835 WARNING INVE-W10 - Config for 'INVENTREE_PLUGIN_FILE' not in recommended directory '/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/config'.
+2026-12-02 20:21:51,836 WARNING {'event': 'INVE-W18: Basic (username:password) authentication is enabled for the API - this is not recommended', 'timestamp': '2026-12-03T02:21:51.836627Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.114830Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-12-03T02:21:53.114911Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.195175Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-12-03T02:21:53.195258Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.196111Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.199688Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-12-03T02:21:53.199736Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.199854Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-12-03T02:21:53.199882Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.199990Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.201469Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-12-03T02:21:53.201509Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.201608Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.with_mixin: Database not ready', 'timestamp': '2026-12-03T02:21:53.201633Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Database is not ready - cannot load machines', 'timestamp': '2026-12-03T02:21:53.201748Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.201824Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Database is not ready - cannot load machines', 'timestamp': '2026-12-03T02:21:53.203828Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.203920Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.205841Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'plugin.registry.get_plugin_configs: Database not ready', 'timestamp': '2026-12-03T02:21:53.207783Z', 'logger': 'inventree', 'level': 'warning'}
+Excluding test tag(s): migration_test, performance_test.
+Found 190 test(s).
+Using existing test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Operations to perform:
+  Synchronize unmigrated apps: admindocs, allauth, anymail, auditlog, corsheaders, dbbackup, django_cleanup, django_filters, django_ical, django_otp, django_structlog, djmoney, drf_spectacular, generic, headless, humanize, maintenance_mode, markdownify, messages, mptt, openid_connect, rest_framework, runserver_nostatic, saml, sslserver, staticfiles, storages, web
+  Apply all migrations: InvenTree, account, admin, audit, auth, build, common, company, contenttypes, django_mailbox, django_q, error_report, exchange, flags, importer, machine, mfa, oauth2_provider, order, otp_static, otp_totp, part, plugin, pricing, report, scim, sessions, socialaccount, stock, taggit, users, usersessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying InvenTree.0001_initial... OK
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying account.0001_initial... OK
+  Applying account.0002_email_max_length... OK
+  Applying account.0003_alter_emailaddress_create_unique_verified_email... OK
+  Applying account.0004_alter_emailaddress_drop_unique_email... OK
+  Applying account.0005_emailaddress_idx_upper_email... OK
+  Applying account.0006_emailaddress_lower... OK
+  Applying account.0007_emailaddress_idx_email... OK
+  Applying account.0008_emailaddress_unique_primary_email_fixup... OK
+  Applying account.0009_emailaddress_unique_primary_email... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying audit.0001_initial... OK
+  Applying audit.0002_actor_username... OK
+  Applying audit.0003_event_type... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying users.0001_squashed_0015_alter_userprofile_type... OK
+  Applying taggit.0001_initial... OK
+  Applying taggit.0002_auto_20150616_2121... OK
+  Applying taggit.0003_taggeditem_add_unique_index... OK
+  Applying taggit.0004_alter_taggeditem_content_type_alter_taggeditem_tag... OK
+  Applying taggit.0005_auto_20220424_2025... OK
+  Applying part.0001_initial... OK
+  Applying company.0001_initial... OK
+  Applying stock.0001_initial... OK
+  Applying company.0002_auto_20190520_2204... OK
+  Applying part.0002_auto_20190520_2204... OK
+  Applying common.0001_squashed_0007_colortheme... OK
+  Applying part.0003_auto_20190525_2226_squashed_0060_merge_20201112_1722... OK
+  Applying company.0003_remove_supplierpart_minimum_squashed_0047_supplierpart_pack_size... OK
+  Applying order.0001_squashed_0023_auto_20200420_2309... OK
+  Applying build.0001_initial... OK
+  Applying build.0002_auto_20190520_2204... OK
+  Applying build.0003_auto_20190525_2355... OK
+  Applying build.0004_auto_20190525_2356... OK
+  Applying build.0005_auto_20190604_2217... OK
+  Applying stock.0002_auto_20190525_2226_squashed_0030_auto_20200422_0015... OK
+  Applying order.0024_salesorderallocation... OK
+  Applying stock.0031_auto_20200422_0209... OK
+  Applying order.0025_auto_20200422_0222... OK
+  Applying order.0026_auto_20200422_0224... OK
+  Applying order.0027_auto_20200422_0236... OK
+  Applying order.0028_auto_20200423_0956... OK
+  Applying order.0029_auto_20200423_1042... OK
+  Applying build.0006_auto_20190913_1407_squashed_0015_auto_20200425_1350... OK
+  Applying stock.0032_stockitem_build_order... OK
+  Applying stock.0033_auto_20200426_0539... OK
+  Applying order.0030_auto_20200426_0551... OK
+  Applying build.0016_auto_20200426_0551... OK
+  Applying stock.0034_auto_20200426_0602... OK
+  Applying stock.0035_auto_20200502_2308... OK
+  Applying stock.0036_stockitemattachment... OK
+  Applying stock.0037_stockitemattachment_user... OK
+  Applying stock.0038_stockitemattachment_upload_date... OK
+  Applying stock.0039_auto_20200513_0016... OK
+  Applying stock.0040_stockitemtestresult... OK
+  Applying stock.0041_stockitemtestresult_notes... OK
+  Applying stock.0042_auto_20200523_0121... OK
+  Applying stock.0043_auto_20200525_0420... OK
+  Applying stock.0044_auto_20200528_1036... OK
+  Applying stock.0045_stockitem_customer... OK
+  Applying stock.0046_auto_20200605_0931... OK
+  Applying stock.0047_auto_20200605_0932... OK
+  Applying stock.0048_auto_20200807_2344... OK
+  Applying stock.0049_auto_20200820_0454... OK
+  Applying stock.0050_auto_20200821_1403... OK
+  Applying stock.0051_auto_20200928_0928... OK
+  Applying stock.0052_stockitem_is_building... OK
+  Applying stock.0053_auto_20201110_0513... OK
+  Applying stock.0054_remove_stockitem_build_order... OK
+  Applying stock.0055_auto_20201117_1453... OK
+  Applying stock.0056_stockitem_expiry_date... OK
+  Applying stock.0057_stock_location_item_owner... OK
+  Applying stock.0058_stockitem_packaging... OK
+  Applying plugin.0001_initial... OK
+  Applying plugin.0002_alter_pluginconfig_options... OK
+  Applying plugin.0003_pluginsetting... OK
+  Applying plugin.0004_alter_pluginsetting_key... OK
+  Applying plugin.0005_notificationusersetting... OK
+  Applying plugin.0006_pluginconfig_metadata... OK
+  Applying plugin.0007_auto_20230805_1748... OK
+  Applying plugin.0008_pluginconfig_package_name... OK
+  Applying plugin.0009_alter_pluginconfig_key... OK
+  Applying common.0008_remove_inventreesetting_description_squashed_0039_emailthread_emailmessage... OK
+  Applying part.0061_auto_20210103_2313_squashed_0142_remove_part_last_stocktake_remove_partstocktake_note_and_more... OK
+  Applying django_q.0001_initial... OK
+  Applying django_q.0002_auto_20150630_1624... OK
+  Applying django_q.0003_auto_20150708_1326... OK
+  Applying django_q.0004_auto_20150710_1043... OK
+  Applying django_q.0005_auto_20150718_1506... OK
+  Applying django_q.0006_auto_20150805_1817... OK
+  Applying django_q.0007_ormq... OK
+  Applying stock.0059_auto_20210404_2016_squashed_0116_alter_stockitem_link... OK
+  Applying part.0143_alter_part_image... OK
+  Applying part.0144_auto_20251203_1045... OK
+  Applying common.0040_parametertemplate_parameter... OK
+  Applying part.0145_auto_20251203_1238... OK
+  Applying part.0146_auto_20251203_1241... OK
+  Applying stock.0117_stockitemtracking_part_alter_stockitemtracking_item... OK
+  Applying stock.0118_auto_20260205_1218... OK
+  Applying stock.0119_alter_stockitemtestresult_date... OK
+  Applying stock.0120_stockitem_creation_date... OK
+  Applying stock.0121_auto_20260526_0849... OK
+  Applying stock.0122_alter_stockitem_creation_date... OK
+  Applying stock.0123_remove_stockitem_review_needed... OK
+  Applying stock.0124_alter_mptt_fields... OK
+  Applying stock.0125_remove_mptt_fields... OK
+  Applying company.0048_auto_20220913_0312_squashed_0075_company_tax_id... OK
+  Applying company.0076_alter_company_image... OK
+  Applying common.0041_auto_20251203_1244... OK
+  Applying company.0077_delete_manufacturerpartparameter... OK
+  Applying company.0078_supplierpart_primary... OK
+  Applying company.0079_auto_20260212_1054... OK
+  Applying part.0147_remove_part_default_supplier... OK
+  Applying part.0148_auto_20260427_2233... OK
+  Applying part.0149_bomitem_raw_amount... OK
+  Applying part.0150_part_maximum_stock... OK
+  Applying part.0151_part_consumable... OK
+  Applying part.0152_alter_partpricing_currency... OK
+  Applying taggit.0006_rename_taggeditem_content_type_object_id_taggit_tagg_content_8fc721_idx... OK
+  Applying build.0017_auto_20200426_0612_squashed_0058_buildline_consumed... OK
+  Applying order.0031_auto_20200426_0612_squashed_0112_alter_salesorderlineitem_part... OK
+  Applying order.0113_salesordershipment_shipment_address... OK
+  Applying order.0114_purchaseorderextraline_project_code_and_more... OK
+  Applying order.0115_purchaseorder_updated_at_returnorder_updated_at_and_more... OK
+  Applying order.0116_purchaseorderextraline_line_and_more... OK
+  Applying order.0117_purchaseorderextraline_line_int_and_more... OK
+  Applying order.0118_transferorder... OK
+  Applying order.0119_transferorderlineitem_line_int... OK
+  Applying order.0120_purchaseorder_tags_returnorder_tags_salesorder_tags_and_more... OK
+  Applying order.0121_add_line_item_discount... OK
+  Applying company.0080_company_tags... OK
+  Applying common.0042_attachment_is_image_attachment_thumbnail... OK
+  Applying common.0043_auto_20260518_1206... OK
+  Applying common.0044_notificationmessage_charfield_pk... OK
+  Applying common.0045_projectcode_active... OK
+  Applying common.0046_alter_emailmessage_global_id_and_more... OK
+  Applying common.0047_parametertemplate_unique... OK
+  Applying common.0048_notificationmessage_link... OK
+  Applying common.0049_notificationentry_charfield_uid... OK
+  Applying common.0050_note... OK
+  Applying build.0059_build_tags... OK
+  Applying common.0051_auto_20260525_0956... OK
+  Applying common.0052_remove_notesimage_model_id_and_more... OK
+  Applying build.0060_remove_build_notes... OK
+  Applying common.0053_inventreesetting_touched_inventreesetting_updated_and_more... OK
+  Applying company.0081_remove_company_notes_remove_manufacturerpart_notes_and_more... OK
+  Applying company.0082_address_phone_email... OK
+  Applying company.0083_company_is_internal... OK
+  Applying django_mailbox.0001_initial... OK
+  Applying django_mailbox.0002_add_eml_to_message... OK
+  Applying django_mailbox.0003_auto_20150409_0316... OK
+  Applying django_mailbox.0004_bytestring_to_unicode... OK
+  Applying django_mailbox.0005_auto_20160523_2240... OK
+  Applying django_mailbox.0006_mailbox_last_polling... OK
+  Applying django_mailbox.0007_auto_20180421_0026... OK
+  Applying django_mailbox.0008_auto_20190219_1553... OK
+  Applying django_mailbox.0009_alter_message_eml... OK
+  Applying django_q.0008_auto_20160224_1026... OK
+  Applying django_q.0009_auto_20171009_0915... OK
+  Applying django_q.0010_auto_20200610_0856... OK
+  Applying django_q.0011_auto_20200628_1055... OK
+  Applying django_q.0012_auto_20200702_1608... OK
+  Applying django_q.0013_task_attempt_count... OK
+  Applying django_q.0014_schedule_cluster... OK
+  Applying django_q.0015_alter_schedule_schedule_type... OK
+  Applying django_q.0016_schedule_intended_date_kwarg... OK
+  Applying django_q.0017_task_cluster_alter... OK
+  Applying django_q.0018_task_success_index... OK
+  Applying django_q.0019_alter_task_options_alter_ormq_key_alter_ormq_lock_and_more... OK
+  Applying error_report.0001_initial... OK
+  Applying exchange.0001_initial... OK
+  Applying flags.0012_replace_migrations_for_wagtail_independence... OK
+  Applying flags.0013_add_required_field... OK
+  Applying flags.0014_flagstate_unique_constraint... OK
+  Applying importer.0001_initial... OK
+  Applying importer.0002_dataimportsession_field_overrides... OK
+  Applying importer.0003_dataimportsession_field_filters... OK
+  Applying importer.0004_alter_dataimportsession_model_type... OK
+  Applying importer.0005_dataimportsession_update_records... OK
+  Applying importer.0006_dataimportcolumnmap_lookup_field... OK
+  Applying importer.0007_dataimportsession_completed_row_count_history_and_more... OK
+  Applying importer.0008_alter_dataimportrow_data_alter_dataimportrow_errors_and_more... OK
+  Applying machine.0001_initial... OK
+  Applying machine.0002_alter_machineconfig_id... OK
+  Applying machine.0003_machinesetting_touched_machinesetting_updated_and_more... OK
+  Applying mfa.0001_initial... OK
+  Applying mfa.0002_authenticator_timestamps... OK
+  Applying mfa.0003_authenticator_type_uniq... OK
+  Applying oauth2_provider.0001_initial... OK
+  Applying oauth2_provider.0002_auto_20190406_1805... OK
+  Applying oauth2_provider.0003_auto_20201211_1314... OK
+  Applying oauth2_provider.0004_auto_20200902_2022... OK
+  Applying oauth2_provider.0005_auto_20211222_2352... OK
+  Applying oauth2_provider.0006_alter_application_client_secret... OK
+  Applying oauth2_provider.0007_application_post_logout_redirect_uris... OK
+  Applying oauth2_provider.0008_alter_accesstoken_token... OK
+  Applying oauth2_provider.0009_add_hash_client_secret... OK
+  Applying oauth2_provider.0010_application_allowed_origins... OK
+  Applying oauth2_provider.0011_refreshtoken_token_family... OK
+  Applying oauth2_provider.0012_add_token_checksum... OK
+  Applying oauth2_provider.0013_alter_application_authorization_grant_type_device... OK
+  Applying oauth2_provider.0014_alter_help_text... OK
+  Applying oauth2_provider.0015_refreshtoken_token_checksum... OK
+  Applying oauth2_provider.0016_alter_devicegrant_scope... OK
+  Applying oauth2_provider.0017_application_dcr_created... OK
+  Applying oauth2_provider.0018_resource_indicators... OK
+  Applying oauth2_provider.0019_application_registration_source... OK
+  Applying oauth2_provider.0020_cimd_application_fields... OK
+  Applying oauth2_provider.0021_translatable_field_labels... OK
+  Applying oauth2_provider.0022_refreshtoken_token_family_index... OK
+  Applying order.0122_remove_purchaseorder_notes_remove_returnorder_notes_and_more... OK
+  Applying order.0123_salesordershipment_contact... OK
+  Applying order.0124_purchaseorder_delivery_address... OK
+  Applying otp_static.0001_initial... OK
+  Applying otp_static.0002_throttling... OK
+  Applying otp_totp.0001_initial... OK
+  Applying otp_totp.0002_auto_20190420_0723... OK
+  Applying part.0153_bomitem_piece_count_bomitem_piece_size... OK
+  Applying part.0154_remove_part_notes... OK
+  Applying part.0155_move_pricing_models... OK
+  Applying plugin.0010_pluginusersetting... OK
+  Applying plugin.0011_delete_notificationusersetting... OK
+  Applying plugin.0012_pluginsetting_touched_pluginsetting_updated_and_more... OK
+  Applying pricing.0001_initial... OK
+  Applying pricing.0002_migrate_queued_tasks... OK
+  Applying report.0001_initial... OK
+  Applying report.0002_delete_reporttemplate... OK
+  Applying report.0003_testreport_enabled... OK
+  Applying report.0004_auto_20200823_1104... OK
+  Applying report.0005_auto_20210119_0815... OK
+  Applying report.0006_reportsnippet... OK
+  Applying report.0007_auto_20210204_1617... OK
+  Applying report.0008_auto_20210204_2100... OK
+  Applying report.0009_testreport_revision... OK
+  Applying report.0010_auto_20210205_1201... OK
+  Applying report.0011_auto_20210212_2024... OK
+  Applying report.0012_buildreport... OK
+  Applying report.0013_testreport_include_installed... OK
+  Applying report.0014_purchaseorderreport_salesorderreport... OK
+  Applying report.0015_auto_20210403_1837... OK
+  Applying report.0016_auto_20210513_1303... OK
+  Applying report.0017_auto_20230317_0816... OK
+  Applying report.0018_returnorderreport... OK
+  Applying report.0019_returnorderreport_metadata... OK
+  Applying report.0020_stocklocationreport... OK
+  Applying report.0021_auto_20231009_0144... OK
+  Applying report.0022_reporttemplate... OK
+  Applying report.0023_auto_20240421_0455... OK
+  Applying report.0024_delete_billofmaterialsreport_delete_buildreport_and_more... OK
+  Applying report.0025_labeltemplate... OK
+  Applying report.0026_auto_20240422_1301... OK
+  Applying report.0027_alter_labeltemplate_model_type_and_more... OK
+  Applying report.0028_labeltemplate_attach_to_model_and_more... OK
+  Applying report.0029_remove_reportoutput_template_and_more... OK
+  Applying report.0030_alter_labeltemplate_model_type_and_more... OK
+  Applying report.0031_reporttemplate_merge... OK
+  Applying report.0032_labeltemplate_updated_labeltemplate_updated_by_and_more... OK
+  Applying scim.0001_initial... OK
+  Applying sessions.0001_initial... OK
+  Applying socialaccount.0001_initial... OK
+  Applying socialaccount.0002_token_max_lengths... OK
+  Applying socialaccount.0003_extra_data_default_dict... OK
+  Applying socialaccount.0004_app_provider_id_settings... OK
+  Applying socialaccount.0005_socialtoken_nullable_app... OK
+  Applying socialaccount.0006_alter_socialaccount_extra_data... OK
+  Applying stock.0126_serial_number_concurrency_guard... OK
+  Applying stock.0127_alter_stockitemtestresult_options... OK
+  Applying stock.0128_remove_stockitem_notes... OK
+  Applying stock.0129_migrate_stock_tracking_to_audit_log... OK
+  Applying stock.0130_delete_stockitemtracking... OK
+  Applying stock.0131_stocklocation_exclude_from_stock... OK
+  Applying users.0016_remove_legacy_user_sessions_table... OK
+  Applying users.0017_apitoken_hmac_digest_apitoken_issued_by_and_more... OK
+  Applying users.0018_tippresult... OK
+  Applying users.0019_pricing_role... OK
+  Applying usersessions.0001_initial... OK
+System check identified no issues (0 silenced).
+test_admin (stock.tests.AdminTest.test_admin)
+Test the admin URL. ... ok
+02:22:26 [Q] INFO Enqueued [InvenTree] 1
+02:22:26 [Q] INFO Enqueued [InvenTree] 2
+02:22:26 [Q] INFO Enqueued [InvenTree] 3
+02:22:26 [Q] INFO Enqueued [InvenTree] 4
+02:22:26 [Q] INFO Enqueued [InvenTree] 5
+02:22:26 [Q] INFO Enqueued [InvenTree] 6
+02:22:26 [Q] INFO Enqueued [InvenTree] 7
+02:22:26 [Q] INFO Enqueued [InvenTree] 8
+test_location_barcode_basics (stock.tests.StockBarcodeTest.test_location_barcode_basics)
+Simple tests for the StockLocation barcode integration. ... {'event': "Plugin registry has no record of plugin 'inventreebarcode'", 'timestamp': '2026-12-03T02:22:26.260375Z', 'logger': 'inventree', 'level': 'warning'}
+ERROR
+test_stock_item_barcode_basics (stock.tests.StockBarcodeTest.test_stock_item_barcode_basics)
+Simple tests for the StockItem barcode integration. ... {'event': "Plugin registry has no record of plugin 'inventreebarcode'", 'timestamp': '2026-12-03T02:22:26.265279Z', 'logger': 'inventree', 'level': 'warning'}
+ERROR
+test_exclude_from_stock (stock.tests.StockLocationTest.test_exclude_from_stock)
+Test that stock items in locations with exclude_from_stock=True are excluded from available stock. ... 02:22:26 [Q] INFO Enqueued [InvenTree] 1
+ok
+test_icon (stock.tests.StockLocationTest.test_icon)
+Test stock location icon. ... ok
+02:22:26 [Q] INFO Enqueued [InvenTree] 1
+02:22:26 [Q] INFO Enqueued [InvenTree] 2
+02:22:26 [Q] INFO Enqueued [InvenTree] 3
+02:22:26 [Q] INFO Enqueued [InvenTree] 4
+02:22:26 [Q] INFO Enqueued [InvenTree] 5
+02:22:26 [Q] INFO Enqueued [InvenTree] 6
+02:22:26 [Q] INFO Enqueued [InvenTree] 7
+02:22:26 [Q] INFO Enqueued [InvenTree] 8
+test_location_tree (stock.tests.StockLocationTreeTest.test_location_tree)
+Unit tests for stock location tree structure (MPTT). ... ok
+test_pathstring (stock.tests.StockLocationTreeTest.test_pathstring)
+Check that pathstring updates occur as expected. ... ok
+02:22:26 [Q] INFO Enqueued [InvenTree] 1
+02:22:26 [Q] INFO Enqueued [InvenTree] 2
+02:22:26 [Q] INFO Enqueued [InvenTree] 3
+02:22:26 [Q] INFO Enqueued [InvenTree] 4
+02:22:26 [Q] INFO Enqueued [InvenTree] 5
+02:22:26 [Q] INFO Enqueued [InvenTree] 6
+02:22:26 [Q] INFO Enqueued [InvenTree] 7
+02:22:26 [Q] INFO Enqueued [InvenTree] 8
+test_add_stock (stock.tests.StockTest.test_add_stock)
+Test adding stock. ... ok
+test_adjustment_stale_quantity (stock.tests.StockTest.test_adjustment_stale_quantity)
+Stock adjustments operate on database quantities, not stale in-memory copies. ... ok
+test_allocate_to_customer (stock.tests.StockTest.test_allocate_to_customer)
+Test allocating stock to a customer. ... ok
+test_big_serials (stock.tests.StockTest.test_big_serials)
+Unit tests for "large" serial numbers which exceed integer encoding. ... 02:22:26 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_child_items (stock.tests.StockTest.test_child_items)
+Test the 'children' reverse relation and 'child_count' property. ... 02:22:26 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_children (stock.tests.StockTest.test_children)
+Test has_children. ... ok
+test_delete_location (stock.tests.StockTest.test_delete_location)
+Test deleting stock. ... ok
+test_delete_reparents_children (stock.tests.StockTest.test_delete_reparents_children)
+Test that deleting an intermediate item re-links children to the grandparent. ... ok
+test_deplete_stock (stock.tests.StockTest.test_deplete_stock)
+Test depleted stock deletion. ... ok
+test_expiry (stock.tests.StockTest.test_expiry)
+Test expiry date functionality for StockItem model. ... ok
+test_exteneded_schema (stock.tests.StockTest.test_exteneded_schema)
+Test that extended URL schemes are allowed. ... ok
+test_implicit_delete_reparents_children (stock.tests.StockTest.test_implicit_delete_reparents_children)
+Test child re-linking when items are deleted by depletion or merging. ... ok
+test_is_building (stock.tests.StockTest.test_is_building)
+Test that the is_building flag does not count towards stock. ... ok
+test_items (stock.tests.StockTest.test_items)
+Test has_items. ... ok
+test_link (stock.tests.StockTest.test_link)
+Test the link URL field validation. ... ok
+test_loc_count (stock.tests.StockTest.test_loc_count)
+Test count function. ... ok
+test_merge (stock.tests.StockTest.test_merge)
+Test merging of multiple stock items. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_merge_protected_items (stock.tests.StockTest.test_merge_protected_items)
+Stock items in a protected state cannot be absorbed by a merge. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+02:22:27 [Q] INFO Enqueued [InvenTree] 10
+{'event': 'Stock item <1236> could not be merged into <1235>', 'timestamp': '2026-12-03T02:22:27.278087Z', 'logger': 'inventree', 'level': 'warning'}
+{'event': 'Stock item <1237> could not be merged into <1235>', 'timestamp': '2026-12-03T02:22:27.283839Z', 'logger': 'inventree', 'level': 'warning'}
+ok
+test_merge_stale_quantity (stock.tests.StockTest.test_merge_stale_quantity)
+Merging stock items uses database quantities, not stale in-memory values. ... ok
+test_metadata (stock.tests.StockTest.test_metadata)
+Unit tests for the metadata field. ... ok
+test_move (stock.tests.StockTest.test_move)
+Test stock movement functions. ... ok
+test_notify_low_stock (stock.tests.StockTest.test_notify_low_stock)
+Test that the 'notify_low_stock' task is triggered correctly. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+02:22:27 [Q] INFO Enqueued [InvenTree] 10
+ok
+test_over_adjustment_quantities (stock.tests.StockTest.test_over_adjustment_quantities)
+Stock adjustments are clamped to the available stock quantity. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+02:22:27 [Q] INFO Enqueued [InvenTree] 10
+ok
+test_parent_locations (stock.tests.StockTest.test_parent_locations)
+Test parent. ... ok
+test_partial_move (stock.tests.StockTest.test_partial_move)
+Test partial stock moving. ... ok
+test_purchase_price (stock.tests.StockTest.test_purchase_price)
+Test purchase price field. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_return_from_customer (stock.tests.StockTest.test_return_from_customer)
+Test removing previous allocated stock from customer. ... ok
+test_self_move (stock.tests.StockTest.test_self_move)
+Test moving stock to its current location. ... ok
+test_serial_numbers (stock.tests.StockTest.test_serial_numbers)
+Test serial number uniqueness. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+02:22:27 [Q] INFO Enqueued [InvenTree] 10
+ok
+test_serialize_stock_invalid (stock.tests.StockTest.test_serialize_stock_invalid)
+Test manual serialization of parts. ... ok
+test_serialize_stock_valid (stock.tests.StockTest.test_serialize_stock_valid)
+Perform valid stock serializations. ... ok
+test_serials (stock.tests.StockTest.test_serials)
+Tests for stock serialization. ... 02:22:27 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_split_stock (stock.tests.StockTest.test_split_stock)
+Test stock splitting. ... ok
+test_split_stock_tracking_deltas (stock.tests.StockTest.test_split_stock_tracking_deltas)
+The parent's SPLIT_CHILD_ITEM tracking entry must reference the new child item. ... ok
+test_stock_count (stock.tests.StockTest.test_stock_count)
+Test stock count. ... ok
+test_stocktake (stock.tests.StockTest.test_stocktake)
+Test stocktake function. ... ok
+test_stocktake_batch_events (stock.tests.StockTest.test_stocktake_batch_events)
+Test that batch_events() collapses per-item stocktake() events into one bulk write. ... /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/venv/lib/python3.13/site-packages/django/db/backends/utils.py:98: RuntimeWarning: Accessing the database during app initialization is discouraged. To fix this warning, avoid executing queries in AppConfig.ready() or when your app modules are imported.
+  warnings.warn(self.APPS_NOT_READY_WARNING_MSG, category=RuntimeWarning)
+02:22:27 [Q] INFO Enqueued [InvenTree] 9
+02:22:27 [Q] INFO Enqueued [InvenTree] 10
+ok
+test_stocktake_events_outside_batch (stock.tests.StockTest.test_stocktake_events_outside_batch)
+Test that stocktake() still fires events immediately when called outside batch_events(). ... 02:22:28 [Q] INFO Enqueued [InvenTree] 9
+02:22:28 [Q] INFO Enqueued [InvenTree] 10
+02:22:28 [Q] INFO Enqueued [InvenTree] 11
+ok
+test_strings (stock.tests.StockTest.test_strings)
+Test str function. ... ok
+test_take_stock (stock.tests.StockTest.test_take_stock)
+Test stock removal. ... ok
+test_uninstall_into_structural_location (stock.tests.StockTest.test_uninstall_into_structural_location)
+Test that an item cannot be uninstalled into a structural location. ... ok
+test_url (stock.tests.StockTest.test_url)
+Test get_absolute_url function. ... ok
+02:22:28 [Q] INFO Enqueued [InvenTree] 1
+02:22:28 [Q] INFO Enqueued [InvenTree] 2
+02:22:28 [Q] INFO Enqueued [InvenTree] 3
+02:22:28 [Q] INFO Enqueued [InvenTree] 4
+02:22:28 [Q] INFO Enqueued [InvenTree] 5
+02:22:28 [Q] INFO Enqueued [InvenTree] 6
+02:22:28 [Q] INFO Enqueued [InvenTree] 7
+02:22:28 [Q] INFO Enqueued [InvenTree] 8
+test_duplicate_item_tests (stock.tests.TestResultTest.test_duplicate_item_tests)
+Test duplicate item behaviour. ... /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/plugin/registry.py:342: UserWarning: A plugin registry reload was triggered for plugin validator
+  cfg.save()
+Validating model instance: <class 'stock.models.StockItem'> <None>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'stock.models.StockItem'> <None>
+Validating model instance: <class 'stock.models.StockItem'> <1235>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+Validating model instance: <class 'stock.models.StockItem'> <1236>
+Validating model instance: <class 'part.models.PartTestTemplate'> <None>
+Validating model instance: <class 'stock.models.StockItemTestResult'> <None>
+ok
+test_installed_tests (stock.tests.TestResultTest.test_installed_tests)
+Test test results for stock in stock. ... ok
+test_test_count (stock.tests.TestResultTest.test_test_count)
+Test test count. ... ok
+test_test_results (stock.tests.TestResultTest.test_test_results)
+Test test results. ... ok
+02:22:28 [Q] INFO Enqueued [InvenTree] 1
+02:22:28 [Q] INFO Enqueued [InvenTree] 2
+02:22:28 [Q] INFO Enqueued [InvenTree] 3
+02:22:28 [Q] INFO Enqueued [InvenTree] 4
+02:22:28 [Q] INFO Enqueued [InvenTree] 5
+02:22:28 [Q] INFO Enqueued [InvenTree] 6
+02:22:28 [Q] INFO Enqueued [InvenTree] 7
+02:22:28 [Q] INFO Enqueued [InvenTree] 8
+test_events_discarded_on_rollback (stock.tests.TrackingEventBatchTests.test_events_discarded_on_rollback)
+Tracking events are discarded if the transaction rolls back. ... ok
+test_events_outside_batch_written_immediately (stock.tests.TrackingEventBatchTests.test_events_outside_batch_written_immediately)
+Tracking events recorded outside any batch are written immediately. ... ok
+test_events_written_on_exit (stock.tests.TrackingEventBatchTests.test_events_written_on_exit)
+Tracking events recorded inside write_batched() are written when the context exits. ... ok
+test_stocktake_batch (stock.tests.TrackingEventBatchTests.test_stocktake_batch)
+Integration test: batching stocktake() events via the StockCountSerializer path. ... 02:22:28 [Q] INFO Enqueued [InvenTree] 9
+ok
+02:22:29 [Q] INFO Enqueued [InvenTree] 1
+02:22:29 [Q] INFO Enqueued [InvenTree] 2
+02:22:29 [Q] INFO Enqueued [InvenTree] 3
+02:22:29 [Q] INFO Enqueued [InvenTree] 4
+02:22:29 [Q] INFO Enqueued [InvenTree] 5
+02:22:29 [Q] INFO Enqueued [InvenTree] 6
+02:22:29 [Q] INFO Enqueued [InvenTree] 7
+02:22:29 [Q] INFO Enqueued [InvenTree] 8
+test_serial_numbers (stock.tests.VariantTest.test_serial_numbers)
+Test serial number functionality for variant / template parts. ... 02:22:29 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_variant_stock (stock.tests.VariantTest.test_variant_stock)
+Test variant functions. ... ok
+02:22:29 [Q] INFO Enqueued [InvenTree] 1
+02:22:29 [Q] INFO Enqueued [InvenTree] 2
+02:22:29 [Q] INFO Enqueued [InvenTree] 3
+02:22:29 [Q] INFO Enqueued [InvenTree] 4
+02:22:29 [Q] INFO Enqueued [InvenTree] 5
+02:22:29 [Q] INFO Enqueued [InvenTree] 6
+02:22:29 [Q] INFO Enqueued [InvenTree] 7
+02:22:29 [Q] INFO Enqueued [InvenTree] 8
+test_custom_status (stock.test_api.CustomStockItemStatusTest.test_custom_status)
+Tests interaction with states. ... Invalid status value xyz for class <class 'stock.models.StockItem'>
+02:22:29 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'PATCH /api/stock/1238/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'a7d27d58-fc24-4a60-9d9f-b993a7278d53', 'timestamp': '2026-12-03T02:22:29.607885Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_custom_status_query_count (stock.test_api.CustomStockItemStatusTest.test_custom_status_query_count)
+Test that listing StockItems with custom statuses does not cause N+1 queries. ... ok
+test_options (stock.test_api.CustomStockItemStatusTest.test_options)
+Test the StockItem OPTIONS endpoint to contain custom StockStatuses. ... ok
+02:22:30 [Q] INFO Enqueued [InvenTree] 1
+02:22:30 [Q] INFO Enqueued [InvenTree] 2
+02:22:30 [Q] INFO Enqueued [InvenTree] 3
+02:22:30 [Q] INFO Enqueued [InvenTree] 4
+02:22:30 [Q] INFO Enqueued [InvenTree] 5
+02:22:30 [Q] INFO Enqueued [InvenTree] 6
+02:22:30 [Q] INFO Enqueued [InvenTree] 7
+02:22:30 [Q] INFO Enqueued [InvenTree] 8
+test_adjust_with_custom_status (stock.test_api.StockAdjustmentCustomStatusTest.test_adjust_with_custom_status)
+Each stock adjustment endpoint must accept a custom status. ... ok
+test_invalid_status_rejected (stock.test_api.StockAdjustmentCustomStatusTest.test_invalid_status_rejected)
+Unknown status values must still be rejected. ... {'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ee14eb8c-9c83-4d64-ae24-095c9a7fc5b1', 'timestamp': '2026-12-03T02:22:30.356439Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_no_status_change (stock.test_api.StockAdjustmentCustomStatusTest.test_no_status_change)
+Omitting the status (or passing a blank value) leaves the status unchanged. ... ok
+test_partial_transfer_with_custom_status (stock.test_api.StockAdjustmentCustomStatusTest.test_partial_transfer_with_custom_status)
+A partial transfer applies the custom status to the split item only. ... ok
+test_serializer_choices (stock.test_api.StockAdjustmentCustomStatusTest.test_serializer_choices)
+The adjustment item serializer must offer the runtime custom state. ... ok
+02:22:30 [Q] INFO Enqueued [InvenTree] 1
+02:22:30 [Q] INFO Enqueued [InvenTree] 2
+02:22:30 [Q] INFO Enqueued [InvenTree] 3
+02:22:30 [Q] INFO Enqueued [InvenTree] 4
+02:22:30 [Q] INFO Enqueued [InvenTree] 5
+02:22:30 [Q] INFO Enqueued [InvenTree] 6
+02:22:30 [Q] INFO Enqueued [InvenTree] 7
+02:22:30 [Q] INFO Enqueued [InvenTree] 8
+test_invalid (stock.test_api.StockAssignTest.test_invalid)
+Test invalid assign. ... {'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '3c113e89-8697-4a1c-87ea-59036f7bed96', 'timestamp': '2026-12-03T02:22:30.563998Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '9dc71554-c883-4e91-99f6-1259447f489a', 'timestamp': '2026-12-03T02:22:30.566796Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '8e96aa97-974b-4096-8f83-6b8765d574ac', 'timestamp': '2026-12-03T02:22:30.569571Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '83cbd8f8-6bb8-49ee-9594-cb36624c582f', 'timestamp': '2026-12-03T02:22:30.572256Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/assign/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '783be7e3-34ba-4526-a086-aac48a31e129', 'timestamp': '2026-12-03T02:22:30.578403Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_valid (stock.test_api.StockAssignTest.test_valid)
+Test valid assign. ... ok
+02:22:30 [Q] INFO Enqueued [InvenTree] 1
+02:22:30 [Q] INFO Enqueued [InvenTree] 2
+02:22:30 [Q] INFO Enqueued [InvenTree] 3
+02:22:30 [Q] INFO Enqueued [InvenTree] 4
+02:22:30 [Q] INFO Enqueued [InvenTree] 5
+02:22:30 [Q] INFO Enqueued [InvenTree] 6
+02:22:30 [Q] INFO Enqueued [InvenTree] 7
+02:22:30 [Q] INFO Enqueued [InvenTree] 8
+test_delete (stock.test_api.StockItemDeletionTest.test_delete)
+Test stock item deletion. ... ok
+test_delete_serialized (stock.test_api.StockItemDeletionTest.test_delete_serialized)
+Test deletion of serialized stock items. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'DELETE /api/stock/1235/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '74095a9c-d052-41a4-a902-32238df7bbce', 'timestamp': '2026-12-03T02:22:31.416622Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 404, 'request': 'GET /api/stock/1235/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '0fac1871-4686-4965-897b-2861f14bdf6e', 'timestamp': '2026-12-03T02:22:31.456517Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+02:22:31 [Q] INFO Enqueued [InvenTree] 1
+02:22:31 [Q] INFO Enqueued [InvenTree] 2
+02:22:31 [Q] INFO Enqueued [InvenTree] 3
+02:22:31 [Q] INFO Enqueued [InvenTree] 4
+02:22:31 [Q] INFO Enqueued [InvenTree] 5
+02:22:31 [Q] INFO Enqueued [InvenTree] 6
+02:22:31 [Q] INFO Enqueued [InvenTree] 7
+02:22:31 [Q] INFO Enqueued [InvenTree] 8
+test_consumable_and_virtual_excluded (stock.test_api.StockItemDisassembleTest.test_consumable_and_virtual_excluded)
+Consumable BOM lines, and lines pointing to a virtual part, cannot be disassembled. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+02:22:31 [Q] INFO Enqueued [InvenTree] 10
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '331af3de-c57d-4220-86dd-409ada27443f', 'timestamp': '2026-12-03T02:22:31.635960Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '4dccf6ff-7deb-4adb-aa6a-0bfb98662817', 'timestamp': '2026-12-03T02:22:31.641544Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '50f095f1-029c-45ce-baad-7b7a5110e396', 'timestamp': '2026-12-03T02:22:31.647031Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_disassemble (stock.test_api.StockItemDisassembleTest.test_disassemble)
+Test a valid disassembly operation, using a subset of the BOM lines. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_explicit_pricing (stock.test_api.StockItemDisassembleTest.test_explicit_pricing)
+Test that automatic cost allocation is skipped if explicit pricing is provided. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_full_disassembly (stock.test_api.StockItemDisassembleTest.test_full_disassembly)
+Test that a fully disassembled item is retained at zero quantity. ... ok
+test_installed_items_full_coverage (stock.test_api.StockItemDisassembleTest.test_installed_items_full_coverage)
+No new stock item is created for a line fully covered by installed items. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_installed_items_leftover (stock.test_api.StockItemDisassembleTest.test_installed_items_leftover)
+Installed items which do not match a BOM line are still uninstalled. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_installed_items_partial (stock.test_api.StockItemDisassembleTest.test_installed_items_partial)
+Installed items are uninstalled, and only the remainder is created afresh. ... ok
+test_installed_items_require_full_disassembly (stock.test_api.StockItemDisassembleTest.test_installed_items_require_full_disassembly)
+Partial disassembly is rejected while items are installed. ... {'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '3c73bb72-1193-4f3e-88df-b40335651dc4', 'timestamp': '2026-12-03T02:22:31.913133Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_installed_items_status_and_location (stock.test_api.StockItemDisassembleTest.test_installed_items_status_and_location)
+Explicit per-line status and location values are applied to uninstalled items. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_installed_items_variants_and_substitutes (stock.test_api.StockItemDisassembleTest.test_installed_items_variants_and_substitutes)
+Installed variant and substitute parts are matched against BOM lines. ... 02:22:31 [Q] INFO Enqueued [InvenTree] 9
+02:22:32 [Q] INFO Enqueued [InvenTree] 10
+02:22:32 [Q] INFO Enqueued [InvenTree] 11
+ok
+test_serialized (stock.test_api.StockItemDisassembleTest.test_serialized)
+Test disassembly of a serialized stock item. ... ok
+test_traceability_inheritance (stock.test_api.StockItemDisassembleTest.test_traceability_inheritance)
+Test that traceability data is passed down to the generated components. ... ok
+test_validation (stock.test_api.StockItemDisassembleTest.test_validation)
+Test validation checks for the disassembly endpoint. ... {'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '294e21b7-49a0-4f4e-9588-37e863e30fef', 'timestamp': '2026-12-03T02:22:32.129953Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '36ac625f-3749-4028-bb68-1f2576784425', 'timestamp': '2026-12-03T02:22:32.133649Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '2c359082-9c68-41b7-9b83-eccc31912740', 'timestamp': '2026-12-03T02:22:32.138146Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '5c5834a6-e9f4-476b-8049-c9b3b0652a1d', 'timestamp': '2026-12-03T02:22:32.143281Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/disassemble/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '01924fb0-a805-4b7a-a4c0-5946eeb5d8fd', 'timestamp': '2026-12-03T02:22:32.149032Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+02:22:32 [Q] INFO Enqueued [InvenTree] 1
+02:22:32 [Q] INFO Enqueued [InvenTree] 2
+02:22:32 [Q] INFO Enqueued [InvenTree] 3
+02:22:32 [Q] INFO Enqueued [InvenTree] 4
+02:22:32 [Q] INFO Enqueued [InvenTree] 5
+02:22:32 [Q] INFO Enqueued [InvenTree] 6
+02:22:32 [Q] INFO Enqueued [InvenTree] 7
+02:22:32 [Q] INFO Enqueued [InvenTree] 8
+test_batch_generate_api (stock.test_api.StockItemListTest.test_batch_generate_api)
+Test helper API for batch management. ... {'code': 403, 'request': 'POST /api/generate/batch-code/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ab53cad7-5533-4e36-9529-d6943c9df357', 'timestamp': '2026-12-03T02:22:32.367606Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_child_items (stock.test_api.StockItemListTest.test_child_items)
+Test that the 'child_items' annotation works as expected. ... 02:22:32 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_creation_date_filter_and_ordering (stock.test_api.StockItemListTest.test_creation_date_filter_and_ordering)
+Test created_before / created_after filters and ordering by creation_date. ... 02:22:32 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_export (stock.test_api.StockItemListTest.test_export)
+Test exporting of Stock data via the API. ... ok
+test_filter_available (stock.test_api.StockItemListTest.test_filter_available)
+Filter StockItem by available. ... ok
+test_filter_by_allocated (stock.test_api.StockItemListTest.test_filter_by_allocated)
+Test that we can filter by "allocated" status. ... 02:22:33 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_filter_by_batch (stock.test_api.StockItemListTest.test_filter_by_batch)
+Filter StockItem by batch code. ... ok
+test_filter_by_company (stock.test_api.StockItemListTest.test_filter_by_company)
+Test that we can filter stock items by company. ... ok
+test_filter_by_depleted (stock.test_api.StockItemListTest.test_filter_by_depleted)
+Filter StockItem by depleted status. ... ok
+test_filter_by_expired (stock.test_api.StockItemListTest.test_filter_by_expired)
+Filter StockItem by expiry status. ... ok
+test_filter_by_has_batch (stock.test_api.StockItemListTest.test_filter_by_has_batch)
+Test the 'has_batch' filter, which tests if the stock item has been assigned a batch code. ... ok
+test_filter_by_in_stock (stock.test_api.StockItemListTest.test_filter_by_in_stock)
+Filter StockItem by 'in stock' status. ... ok
+test_filter_by_ipn (stock.test_api.StockItemListTest.test_filter_by_ipn)
+Filter StockItem by IPN reference. ... ok
+test_filter_by_location (stock.test_api.StockItemListTest.test_filter_by_location)
+Filter StockItem by StockLocation reference. ... ok
+test_filter_by_part (stock.test_api.StockItemListTest.test_filter_by_part)
+Filter StockItem by Part reference. ... ok
+test_filter_by_part_include_variants (stock.test_api.StockItemListTest.test_filter_by_part_include_variants)
+Filter StockItem list by part, with / without including variants. ... 02:22:35 [Q] INFO Enqueued [InvenTree] 9
+02:22:35 [Q] INFO Enqueued [InvenTree] 10
+ok
+test_filter_by_serialized (stock.test_api.StockItemListTest.test_filter_by_serialized)
+Filter StockItem by serialized status. ... ok
+test_filter_by_status (stock.test_api.StockItemListTest.test_filter_by_status)
+Filter StockItem by 'status' field. ... ok
+test_filter_by_tracked (stock.test_api.StockItemListTest.test_filter_by_tracked)
+Test the 'tracked' filter. ... ok
+test_filter_exclude_from_stock (stock.test_api.StockItemListTest.test_filter_exclude_from_stock)
+Filter StockItem by exclude_from_stock. ... ok
+test_filter_external (stock.test_api.StockItemListTest.test_filter_external)
+Filter StockItem by external. ... ok
+test_filter_has_child_items (stock.test_api.StockItemListTest.test_filter_has_child_items)
+Filter StockItem by has_child_items. ... ok
+test_filter_has_installed (stock.test_api.StockItemListTest.test_filter_has_installed)
+Filter StockItem by has_installed. ... ok
+test_filter_has_purchase_price (stock.test_api.StockItemListTest.test_filter_has_purchase_price)
+Filter StockItem by has_purchase_price. ... ok
+test_filter_installed (stock.test_api.StockItemListTest.test_filter_installed)
+Filter StockItem by installed. ... ok
+test_filter_manufacturer (stock.test_api.StockItemListTest.test_filter_manufacturer)
+Filter StockItem by manufacturer. ... ok
+test_filter_sent_to_customer (stock.test_api.StockItemListTest.test_filter_sent_to_customer)
+Filter StockItem by sent_to_customer. ... ok
+test_filter_stale (stock.test_api.StockItemListTest.test_filter_stale)
+Filter StockItem by stale. ... ok
+test_get_stock_list (stock.test_api.StockItemListTest.test_get_stock_list)
+List *all* StockItem objects. ... ok
+test_large_export (stock.test_api.StockItemListTest.test_large_export)
+Test export of very large dataset. ... ok
+test_ordering (stock.test_api.StockItemListTest.test_ordering)
+Run ordering tests against the StockItem list endpoint. ... ok
+test_paginate (stock.test_api.StockItemListTest.test_paginate)
+Test that we can paginate results correctly. ... ok
+test_pagination (stock.test_api.StockItemListTest.test_pagination)
+Test that pagination boundaries are observed correctly. ... ok
+test_query_count (stock.test_api.StockItemListTest.test_query_count)
+Test that the number of queries required to fetch stock items is reasonable. ... ok
+test_serial_generate_api (stock.test_api.StockItemListTest.test_serial_generate_api)
+Test helper API for serial management. ... {'code': 400, 'request': 'POST /api/generate/serial-number/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'a95e08e5-760e-4e6d-a141-d4338c231d24', 'timestamp': '2026-12-03T02:22:40.858381Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/generate/serial-number/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '063d3e23-fbfe-4e64-83ec-61ccef92d492', 'timestamp': '2026-12-03T02:22:40.861117Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 403, 'request': 'POST /api/generate/serial-number/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '51adf9ca-32e2-4ef5-9540-828f840bd32b', 'timestamp': '2026-12-03T02:22:40.917317Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_top_level_filtering (stock.test_api.StockItemListTest.test_top_level_filtering)
+Test filtering against "top level" stock location. ... ok
+02:22:41 [Q] INFO Enqueued [InvenTree] 1
+02:22:41 [Q] INFO Enqueued [InvenTree] 2
+02:22:41 [Q] INFO Enqueued [InvenTree] 3
+02:22:41 [Q] INFO Enqueued [InvenTree] 4
+02:22:41 [Q] INFO Enqueued [InvenTree] 5
+02:22:41 [Q] INFO Enqueued [InvenTree] 6
+02:22:41 [Q] INFO Enqueued [InvenTree] 7
+02:22:41 [Q] INFO Enqueued [InvenTree] 8
+test_bulk_batch_change (stock.test_api.StockItemTest.test_bulk_batch_change)
+Test that we can bulk-change batch code for a set of stock items. ... Warning: 201 queries executed at /api/stock/
+ok
+test_bulk_serialize_benchmark (stock.test_api.StockItemTest.test_bulk_serialize_benchmark)
+Benchmark: measure the number of DB queries required to serialize 100 stock items at once. ... 02:22:41 [Q] INFO Enqueued [InvenTree] 9
+Warning: 107 queries executed at /api/stock/1235/serialize/
+Benchmark @ '/api/stock/1235/serialize/': 107 queries (of 150) in 0.2286s (of 7.5s max)
+ok
+test_convert_to_variant (stock.test_api.StockItemTest.test_convert_to_variant)
+Test that we can convert a StockItem to a variant part via the API. ... 02:22:42 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'POST /api/stock/1235/convert/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '8f9b0c00-6ef9-4b85-a4eb-9b73b8c24759', 'timestamp': '2026-12-03T02:22:42.112504Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/convert/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ac9be3bf-152a-4c6d-a6a5-69a720f37919', 'timestamp': '2026-12-03T02:22:42.118233Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+02:22:42 [Q] INFO Enqueued [InvenTree] 10
+02:22:42 [Q] INFO Enqueued [InvenTree] 11
+02:22:42 [Q] INFO Enqueued [InvenTree] 12
+02:22:42 [Q] INFO Enqueued [InvenTree] 13
+02:22:42 [Q] INFO Enqueued [InvenTree] 14
+02:22:42 [Q] INFO Enqueued [InvenTree] 15
+ok
+test_create_default_location (stock.test_api.StockItemTest.test_create_default_location)
+Test the default location functionality, if a 'location' is not specified in the creation request. ... 02:22:42 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_creation_date_is_readonly (stock.test_api.StockItemTest.test_creation_date_is_readonly)
+creation_date must not be modifiable via the API. ... ok
+test_creation_date_set_on_serialize (stock.test_api.StockItemTest.test_creation_date_set_on_serialize)
+creation_date must be set on items produced by the serialize endpoint. ... ok
+test_creation_with_serials (stock.test_api.StockItemTest.test_creation_with_serials)
+Test that serialized stock items can be created via the API. ... {'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '5547e595-1c4a-486f-be42-a696c3f65851', 'timestamp': '2026-12-03T02:22:42.400887Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '9941d2cd-80a4-41c2-87c0-a3d73906ff27', 'timestamp': '2026-12-03T02:22:42.468346Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_default_expiry (stock.test_api.StockItemTest.test_default_expiry)
+Test that the "default_expiry" functionality works via the API. ... 02:22:42 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_duplicate_copies_notes (stock.test_api.StockItemTest.test_duplicate_copies_notes)
+Test that notes are copied when duplicating a StockItem via the API. ... 02:22:42 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_edit_serial (stock.test_api.StockItemTest.test_edit_serial)
+Test that we can edit serial numbers via the API. ... {'code': 400, 'request': 'PATCH /api/stock/1235/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'e958e40c-205e-4a8a-998b-442d4b6059fb', 'timestamp': '2026-12-03T02:22:42.737191Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_install (stock.test_api.StockItemTest.test_install)
+Test that stock item can be installed into another item, via the API. ... 02:22:42 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'POST /api/stock/1235/install/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '6972337b-a5d2-448d-b464-451f9ed1026f', 'timestamp': '2026-12-03T02:22:42.828516Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1235/install/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ec858097-f7b6-4277-a20d-2a039d30ebd2', 'timestamp': '2026-12-03T02:22:42.847823Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1236/uninstall/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '9c9e5e8c-03d7-4664-bc16-f8d50ad6e614', 'timestamp': '2026-12-03T02:22:42.853184Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_note_max_length (stock.test_api.StockItemTest.test_note_max_length)
+Test that overly long transaction notes are rejected with a validation error. ... {'code': 400, 'request': 'POST /api/stock/1/install/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'fc2d6cc5-35e1-40fc-a060-aa4fc3999d09', 'timestamp': '2026-12-03T02:22:42.884394Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/1/uninstall/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'de842090-962c-49e5-aceb-f8c46e33d39b', 'timestamp': '2026-12-03T02:22:42.888066Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/change_status/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '461ae756-e3bc-4932-8555-d1243acef56e', 'timestamp': '2026-12-03T02:22:42.891605Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_output_options (stock.test_api.StockItemTest.test_output_options)
+Test the output options for StockItemt detail. ... ok
+test_part_detail_permissions (stock.test_api.StockItemTest.test_part_detail_permissions)
+Test that the part_detail output option is only available to users with permission. ... {'code': 403, 'request': 'GET /api/stock/1/?part_detail=True', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '4647467f-b986-457d-bba5-258d585e6292', 'timestamp': '2026-12-03T02:22:43.368706Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_purchase_price (stock.test_api.StockItemTest.test_purchase_price)
+Test that we can correctly read and adjust purchase price information via the API. ... {'code': 400, 'request': 'PATCH /api/stock/1/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'e3f32351-4fdb-4a42-a489-907eaa36f317', 'timestamp': '2026-12-03T02:22:43.536289Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_return_from_customer (stock.test_api.StockItemTest.test_return_from_customer)
+Test that we can return a StockItem from a customer, via the API. ... {'code': 400, 'request': 'POST /api/stock/return/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '435861b1-e640-4ab1-ba6d-9c44f272b35a', 'timestamp': '2026-12-03T02:22:43.579124Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/return/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '15458592-9916-4cb9-94d0-eee04e601351', 'timestamp': '2026-12-03T02:22:43.583912Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_set_custom_status (stock.test_api.StockItemTest.test_set_custom_status)
+Test API endpoint for setting StockItem custom status. ... 02:22:43 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_set_status (stock.test_api.StockItemTest.test_set_status)
+Test API endpoint for setting StockItem status. ... 02:22:43 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_status_codes_endpoint (stock.test_api.StockItemTest.test_status_codes_endpoint)
+The 'stock/status/' endpoint must resolve to the status-codes view. ... ok
+test_stock_item_create (stock.test_api.StockItemTest.test_stock_item_create)
+Test creation of a StockItem via the API. ... {'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '1a765987-33a9-4cb9-a5d5-833a03a1c2fa', 'timestamp': '2026-12-03T02:22:43.871339Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '43fb04a1-fbe0-412a-8f39-558774a5ada8', 'timestamp': '2026-12-03T02:22:43.879901Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '26bd50e5-82e4-432b-b637-a121560927b2', 'timestamp': '2026-12-03T02:22:43.887900Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_stock_item_create_with_supplier_part (stock.test_api.StockItemTest.test_stock_item_create_with_supplier_part)
+Test creation of a StockItem via the API, including SupplierPart data. ... {'code': 400, 'request': 'POST /api/stock/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '94fa58fc-f6a3-48df-9652-7901ae096ec9', 'timestamp': '2026-12-03T02:22:43.937169Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+02:22:43 [Q] INFO Enqueued [InvenTree] 9
+ok
+02:22:44 [Q] INFO Enqueued [InvenTree] 1
+02:22:44 [Q] INFO Enqueued [InvenTree] 2
+02:22:44 [Q] INFO Enqueued [InvenTree] 3
+02:22:44 [Q] INFO Enqueued [InvenTree] 4
+02:22:44 [Q] INFO Enqueued [InvenTree] 5
+02:22:44 [Q] INFO Enqueued [InvenTree] 6
+02:22:44 [Q] INFO Enqueued [InvenTree] 7
+02:22:44 [Q] INFO Enqueued [InvenTree] 8
+test_add (stock.test_api.StockLocationTest.test_add)
+Test adding StockLocation. ... ok
+test_bulk_set_parent (stock.test_api.StockLocationTest.test_bulk_set_parent)
+Test that bulk re-parenting of locations correctly rebuilds the tree. ... Warning: 1020 queries executed at /api/stock/location/
+ok
+test_list (stock.test_api.StockLocationTest.test_list)
+Test the StockLocationList API endpoint. ... ok
+test_ordering (stock.test_api.StockLocationTest.test_ordering)
+Test ordering options for the StockLocation list endpoint. ... ok
+test_output_options (stock.test_api.StockLocationTest.test_output_options)
+Test output options. ... ok
+test_stock_location_delete (stock.test_api.StockLocationTest.test_stock_location_delete)
+Test stock location deletion with different parameters. ... 02:22:45 [Q] INFO Enqueued [InvenTree] 9
+Warning: 115 queries executed at /api/stock/location/25/
+ok
+test_stock_location_icon (stock.test_api.StockLocationTest.test_stock_location_icon)
+Test stock location icon inheritance from StockLocationType. ... ok
+test_stock_location_list_filter (stock.test_api.StockLocationTest.test_stock_location_list_filter)
+Test stock location list filters. ... ok
+test_stock_location_structural (stock.test_api.StockLocationTest.test_stock_location_structural)
+Test the effectiveness of structural stock locations. ... 02:22:45 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_stock_location_tree (stock.test_api.StockLocationTest.test_stock_location_tree)
+Test the StockLocationTree API endpoint. ... ok
+02:22:46 [Q] INFO Enqueued [InvenTree] 1
+02:22:46 [Q] INFO Enqueued [InvenTree] 2
+02:22:46 [Q] INFO Enqueued [InvenTree] 3
+02:22:46 [Q] INFO Enqueued [InvenTree] 4
+02:22:46 [Q] INFO Enqueued [InvenTree] 5
+02:22:46 [Q] INFO Enqueued [InvenTree] 6
+02:22:46 [Q] INFO Enqueued [InvenTree] 7
+02:22:46 [Q] INFO Enqueued [InvenTree] 8
+test_create (stock.test_api.StockLocationTypeTest.test_create)
+Test that we can create a location type via API. ... {'code': 400, 'request': 'POST /api/stock/location-type/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'beb657d4-4563-432a-b623-aa74b487fab3', 'timestamp': '2026-12-03T02:22:46.373541Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_delete (stock.test_api.StockLocationTypeTest.test_delete)
+Test that we can delete a location type via API. ... ok
+test_list (stock.test_api.StockLocationTypeTest.test_list)
+Test that the list endpoint works as expected. ... ok
+test_update (stock.test_api.StockLocationTypeTest.test_update)
+Test that we can update a location type via API. ... {'code': 400, 'request': 'PATCH /api/stock/location-type/1/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ff31d4b8-1556-4885-a1d4-31ba6c7e4d01', 'timestamp': '2026-12-03T02:22:46.403071Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+02:22:46 [Q] INFO Enqueued [InvenTree] 1
+02:22:46 [Q] INFO Enqueued [InvenTree] 2
+02:22:46 [Q] INFO Enqueued [InvenTree] 3
+02:22:46 [Q] INFO Enqueued [InvenTree] 4
+02:22:46 [Q] INFO Enqueued [InvenTree] 5
+02:22:46 [Q] INFO Enqueued [InvenTree] 6
+02:22:46 [Q] INFO Enqueued [InvenTree] 7
+02:22:46 [Q] INFO Enqueued [InvenTree] 8
+test_invalid_data (stock.test_api.StockMergeTest.test_invalid_data)
+Test responses which have invalid data. ... {'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '773cae70-11ef-46c9-ae37-d8ed556d9000', 'timestamp': '2026-12-03T02:22:46.575649Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'f2eca253-4a42-48df-8077-e85151da9ce2', 'timestamp': '2026-12-03T02:22:46.580433Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'bdadb9ec-4f8e-4bd0-a116-91d22ad0ddcf', 'timestamp': '2026-12-03T02:22:46.586207Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '82c5dd1d-7480-40f2-a1de-7a01432484fd', 'timestamp': '2026-12-03T02:22:46.592119Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_missing_data (stock.test_api.StockMergeTest.test_missing_data)
+Test responses which are missing required data. ... {'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '57b96575-f18d-425c-9997-7af4c865dbde', 'timestamp': '2026-12-03T02:22:46.598273Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/merge/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'a58004e5-abe0-43fa-a0e6-97c3f6edbc93', 'timestamp': '2026-12-03T02:22:46.601438Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_valid_merge (stock.test_api.StockMergeTest.test_valid_merge)
+Test valid merging of stock items. ... ok
+02:22:46 [Q] INFO Enqueued [InvenTree] 1
+02:22:46 [Q] INFO Enqueued [InvenTree] 2
+02:22:46 [Q] INFO Enqueued [InvenTree] 3
+02:22:46 [Q] INFO Enqueued [InvenTree] 4
+02:22:46 [Q] INFO Enqueued [InvenTree] 5
+02:22:46 [Q] INFO Enqueued [InvenTree] 6
+02:22:46 [Q] INFO Enqueued [InvenTree] 7
+02:22:46 [Q] INFO Enqueued [InvenTree] 8
+test_metadata (stock.test_api.StockMetadataAPITest.test_metadata)
+Test all endpoints. ... ok
+02:22:46 [Q] INFO Enqueued [InvenTree] 1
+02:22:46 [Q] INFO Enqueued [InvenTree] 2
+02:22:46 [Q] INFO Enqueued [InvenTree] 3
+02:22:46 [Q] INFO Enqueued [InvenTree] 4
+02:22:46 [Q] INFO Enqueued [InvenTree] 5
+02:22:46 [Q] INFO Enqueued [InvenTree] 6
+02:22:46 [Q] INFO Enqueued [InvenTree] 7
+02:22:46 [Q] INFO Enqueued [InvenTree] 8
+test_bulk_create (stock.test_api.StockTestResultTest.test_bulk_create)
+Test bulk creation of test results against the API. ... ok
+test_bulk_delete (stock.test_api.StockTestResultTest.test_bulk_delete)
+Test that the BulkDelete endpoint works for this model. ... 02:22:47 [Q] INFO Enqueued [InvenTree] 9
+02:22:47 [Q] INFO Enqueued [InvenTree] 10
+02:22:47 [Q] INFO Enqueued [InvenTree] 11
+02:22:47 [Q] INFO Enqueued [InvenTree] 12
+02:22:47 [Q] INFO Enqueued [InvenTree] 13
+02:22:47 [Q] INFO Enqueued [InvenTree] 14
+02:22:47 [Q] INFO Enqueued [InvenTree] 15
+02:22:47 [Q] INFO Enqueued [InvenTree] 16
+02:22:47 [Q] INFO Enqueued [InvenTree] 17
+02:22:47 [Q] INFO Enqueued [InvenTree] 18
+02:22:47 [Q] INFO Enqueued [InvenTree] 19
+02:22:47 [Q] INFO Enqueued [InvenTree] 20
+02:22:47 [Q] INFO Enqueued [InvenTree] 21
+02:22:47 [Q] INFO Enqueued [InvenTree] 22
+02:22:47 [Q] INFO Enqueued [InvenTree] 23
+02:22:47 [Q] INFO Enqueued [InvenTree] 24
+02:22:47 [Q] INFO Enqueued [InvenTree] 25
+02:22:47 [Q] INFO Enqueued [InvenTree] 26
+02:22:47 [Q] INFO Enqueued [InvenTree] 27
+02:22:47 [Q] INFO Enqueued [InvenTree] 28
+02:22:47 [Q] INFO Enqueued [InvenTree] 29
+02:22:47 [Q] INFO Enqueued [InvenTree] 30
+02:22:47 [Q] INFO Enqueued [InvenTree] 31
+02:22:47 [Q] INFO Enqueued [InvenTree] 32
+02:22:47 [Q] INFO Enqueued [InvenTree] 33
+02:22:47 [Q] INFO Enqueued [InvenTree] 34
+02:22:47 [Q] INFO Enqueued [InvenTree] 35
+02:22:47 [Q] INFO Enqueued [InvenTree] 36
+02:22:47 [Q] INFO Enqueued [InvenTree] 37
+02:22:47 [Q] INFO Enqueued [InvenTree] 38
+02:22:47 [Q] INFO Enqueued [InvenTree] 39
+02:22:47 [Q] INFO Enqueued [InvenTree] 40
+02:22:47 [Q] INFO Enqueued [InvenTree] 41
+02:22:47 [Q] INFO Enqueued [InvenTree] 42
+02:22:47 [Q] INFO Enqueued [InvenTree] 43
+02:22:47 [Q] INFO Enqueued [InvenTree] 44
+02:22:47 [Q] INFO Enqueued [InvenTree] 45
+02:22:47 [Q] INFO Enqueued [InvenTree] 46
+02:22:47 [Q] INFO Enqueued [InvenTree] 47
+02:22:47 [Q] INFO Enqueued [InvenTree] 48
+02:22:47 [Q] INFO Enqueued [InvenTree] 49
+02:22:47 [Q] INFO Enqueued [InvenTree] 50
+02:22:47 [Q] INFO Enqueued [InvenTree] 51
+02:22:47 [Q] INFO Enqueued [InvenTree] 52
+02:22:47 [Q] INFO Enqueued [InvenTree] 53
+02:22:47 [Q] INFO Enqueued [InvenTree] 54
+02:22:47 [Q] INFO Enqueued [InvenTree] 55
+02:22:47 [Q] INFO Enqueued [InvenTree] 56
+02:22:47 [Q] INFO Enqueued [InvenTree] 57
+02:22:47 [Q] INFO Enqueued [InvenTree] 58
+02:22:47 [Q] INFO Enqueued [InvenTree] 59
+02:22:47 [Q] INFO Enqueued [InvenTree] 60
+02:22:47 [Q] INFO Enqueued [InvenTree] 61
+02:22:47 [Q] INFO Enqueued [InvenTree] 62
+02:22:47 [Q] INFO Enqueued [InvenTree] 63
+02:22:47 [Q] INFO Enqueued [InvenTree] 64
+02:22:47 [Q] INFO Enqueued [InvenTree] 65
+{'code': 400, 'request': 'DELETE /api/stock/test/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '7f580afa-e98d-4684-903b-24707085e199', 'timestamp': '2026-12-03T02:22:47.984273Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+Benchmark @ '/api/stock/test/': 72 queries (of 100) in 0.0169s (of 0.5s max)
+02:22:48 [Q] INFO Enqueued [InvenTree] 116
+ok
+test_list (stock.test_api.StockTestResultTest.test_list)
+Test list endpoint. ... ok
+test_output_options (stock.test_api.StockTestResultTest.test_output_options)
+Test output options for single item retrieval. ... ok
+test_post (stock.test_api.StockTestResultTest.test_post)
+Test creation of a new test result. ... ok
+test_post_bitmap (stock.test_api.StockTestResultTest.test_post_bitmap)
+2021-08-25. ... ok
+test_post_fail (stock.test_api.StockTestResultTest.test_post_fail)
+Test failing posts. ... {'code': 400, 'request': 'POST /api/stock/test/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '54eb00b3-b386-4a22-a309-fc6cdf20656c', 'timestamp': '2026-12-03T02:22:48.396937Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/test/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '7beb4747-6725-449f-bf40-b2a56b47fe4e', 'timestamp': '2026-12-03T02:22:48.403301Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_stock_item_and_include_installed_filters (stock.test_api.StockTestResultTest.test_stock_item_and_include_installed_filters)
+Test stock_item filter with and without include_installed option. ... {'code': 400, 'request': 'GET /api/stock/test/?stock_item=999999', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ff5a1168-619d-41c1-a882-e07dd234577f', 'timestamp': '2026-12-03T02:22:48.424685Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'GET /api/stock/test/?stock_item=invalid', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '5ecadce8-fcc6-427f-ad04-52c5a79b5c30', 'timestamp': '2026-12-03T02:22:48.428362Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_value_choices (stock.test_api.StockTestResultTest.test_value_choices)
+Test that the 'value' field is correctly validated. ... 02:22:48 [Q] INFO Enqueued [InvenTree] 9
+{'code': 400, 'request': 'POST /api/stock/test/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '52f1f0b6-4823-4bdb-bc30-a586d9891f3d', 'timestamp': '2026-12-03T02:22:48.455041Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+02:22:48 [Q] INFO Enqueued [InvenTree] 1
+02:22:48 [Q] INFO Enqueued [InvenTree] 2
+02:22:48 [Q] INFO Enqueued [InvenTree] 3
+02:22:48 [Q] INFO Enqueued [InvenTree] 4
+02:22:48 [Q] INFO Enqueued [InvenTree] 5
+02:22:48 [Q] INFO Enqueued [InvenTree] 6
+02:22:48 [Q] INFO Enqueued [InvenTree] 7
+02:22:48 [Q] INFO Enqueued [InvenTree] 8
+test_transfer_merge_does_not_copy_source_tracking (stock.test_api.StockTransferMergeTest.test_transfer_merge_does_not_copy_source_tracking)
+Transfer merge keeps destination history and adds a single merge entry. ... ok
+test_transfer_merge_partial_reuses_split_transfer_deltas (stock.test_api.StockTransferMergeTest.test_transfer_merge_partial_reuses_split_transfer_deltas)
+Partial merge reuses split transfer deltas on the merge tracking entry. ... ok
+test_transfer_merge_skips_protected_source (stock.test_api.StockTransferMergeTest.test_transfer_merge_skips_protected_source)
+Merge-on-transfer must not absorb items in a protected state. ... 02:22:48 [Q] INFO Enqueued [InvenTree] 9
+ok
+test_transfer_merge_with_status_change (stock.test_api.StockTransferMergeTest.test_transfer_merge_with_status_change)
+Merge-on-transfer must match against the *requested* status. ... ok
+test_transfer_mixed_merge_per_item (stock.test_api.StockTransferMergeTest.test_transfer_mixed_merge_per_item)
+Each transfer line can merge or move independently. ... ok
+test_transfer_with_merge_combines_lots (stock.test_api.StockTransferMergeTest.test_transfer_with_merge_combines_lots)
+Transfer with merge combines into an existing compatible lot. ... ok
+test_transfer_without_merge_creates_separate_lot (stock.test_api.StockTransferMergeTest.test_transfer_without_merge_creates_separate_lot)
+Transfer without merge leaves multiple stock rows at destination. ... ok
+02:22:48 [Q] INFO Enqueued [InvenTree] 1
+02:22:48 [Q] INFO Enqueued [InvenTree] 2
+02:22:48 [Q] INFO Enqueued [InvenTree] 3
+02:22:48 [Q] INFO Enqueued [InvenTree] 4
+02:22:48 [Q] INFO Enqueued [InvenTree] 5
+02:22:48 [Q] INFO Enqueued [InvenTree] 6
+02:22:48 [Q] INFO Enqueued [InvenTree] 7
+02:22:48 [Q] INFO Enqueued [InvenTree] 8
+test_action (stock.test_api.StocktakeTest.test_action)
+Test each stocktake action endpoint, for validation. ... {'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '0fc579b4-6194-4fd1-8cb2-1d37e4830f8a', 'timestamp': '2026-12-03T02:22:49.061612Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'b5e8399d-e313-47c9-b31c-88bce6cff569', 'timestamp': '2026-12-03T02:22:49.065190Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '1a05678a-f32f-42b1-848c-5a4d446d5146', 'timestamp': '2026-12-03T02:22:49.069393Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'bf0ba6cb-3c3c-47db-ae44-c9ccffcb9c5e', 'timestamp': '2026-12-03T02:22:49.073355Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '55874569-dddd-4d6f-bcc7-b74051c8c169', 'timestamp': '2026-12-03T02:22:49.077471Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '81c43646-ffc1-4dc5-86ee-c175770d1379', 'timestamp': '2026-12-03T02:22:49.081661Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '208b6ab8-ec34-44f1-a956-8e2bbe65817c', 'timestamp': '2026-12-03T02:22:49.092080Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '9840d973-7cca-4861-8180-15d88c7164c3', 'timestamp': '2026-12-03T02:22:49.095354Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'd2e5cd03-3b63-41a2-9cbf-da4470c020df', 'timestamp': '2026-12-03T02:22:49.099170Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '46ef6536-510b-458c-9323-391ddb55a2fe', 'timestamp': '2026-12-03T02:22:49.102950Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '1aa8a1cc-9b8d-4634-89cb-adf8d6227ae5', 'timestamp': '2026-12-03T02:22:49.106710Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '2f761881-55fe-491a-be14-55d69ffdba26', 'timestamp': '2026-12-03T02:22:49.110451Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'ff2ffebb-b652-4959-868b-bd09e8d6a001', 'timestamp': '2026-12-03T02:22:49.120897Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'dc1977df-e385-4efe-8f50-eb48f33206e9', 'timestamp': '2026-12-03T02:22:49.123778Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'c70b32ac-02a0-47c9-95dc-7aba75211443', 'timestamp': '2026-12-03T02:22:49.127490Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'b6d53d35-51aa-4e5a-b7f4-5b669915a6ca', 'timestamp': '2026-12-03T02:22:49.131727Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '427f7cef-696b-4b09-a136-8ae242c13309', 'timestamp': '2026-12-03T02:22:49.135518Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '9506a21e-efa2-4a43-a350-412c6bd1c2b9', 'timestamp': '2026-12-03T02:22:49.139276Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_bulk_add_query_benchmark (stock.test_api.StocktakeTest.test_bulk_add_query_benchmark)
+Benchmark: measure the number of DB queries required to add stock to 100 items at once. ... 02:22:49 [Q] INFO Enqueued [InvenTree] 9
+Warning: 827 queries executed at /api/stock/add/
+Benchmark @ '/api/stock/add/': 827 queries (of 950) in 0.2719s (of 7.5s max)
+ok
+test_bulk_count_query_benchmark (stock.test_api.StocktakeTest.test_bulk_count_query_benchmark)
+Benchmark: measure the number of DB queries required to count 100 stock items at once. ... 02:22:50 [Q] INFO Enqueued [InvenTree] 9
+Warning: 829 queries executed at /api/stock/count/
+Benchmark @ '/api/stock/count/': 829 queries (of 950) in 0.2888s (of 7.5s max)
+ok
+test_bulk_move_query_benchmark (stock.test_api.StocktakeTest.test_bulk_move_query_benchmark)
+Benchmark: measure the number of DB queries required to move 100 stock items at once. ... 02:22:51 [Q] INFO Enqueued [InvenTree] 9
+Warning: 728 queries executed at /api/stock/transfer/
+Benchmark @ '/api/stock/transfer/': 728 queries (of 850) in 0.3932s (of 7.5s max)
+ok
+test_bulk_remove_query_benchmark (stock.test_api.StocktakeTest.test_bulk_remove_query_benchmark)
+Benchmark: measure the number of DB queries required to remove stock from 100 items at once. ... 02:22:52 [Q] INFO Enqueued [InvenTree] 9
+Warning: 827 queries executed at /api/stock/remove/
+Benchmark @ '/api/stock/remove/': 827 queries (of 950) in 0.2782s (of 7.5s max)
+ok
+test_count_serialized (stock.test_api.StocktakeTest.test_count_serialized)
+Test that counting a serialized stock item correctly updates stocktake_date. ... ok
+test_count_unchanged_quantity_saves_field_changes (stock.test_api.StocktakeTest.test_count_unchanged_quantity_saves_field_changes)
+Location / status changes are saved even if the counted quantity is unchanged. ... ok
+test_count_with_location (stock.test_api.StocktakeTest.test_count_with_location)
+Test that the stock count endpoint correctly handles the optional location field. ... {'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '65ecfe67-9d00-462e-9b48-1ae9ac27de9b', 'timestamp': '2026-12-03T02:22:53.608570Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_notes_max_length (stock.test_api.StocktakeTest.test_notes_max_length)
+Test that overly long notes are rejected with a validation error. ... {'code': 400, 'request': 'POST /api/stock/count/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '0f1beca2-a8b2-4a7a-a116-8bd737845a1d', 'timestamp': '2026-12-03T02:22:53.617495Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/add/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'c317a27d-0bf4-44c9-a0fd-fbbe8e48e6fd', 'timestamp': '2026-12-03T02:22:53.630515Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/remove/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '17ab90f7-e4d5-4abc-8328-e9901499b2b2', 'timestamp': '2026-12-03T02:22:53.642460Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'bdedf48d-7818-4ec4-88df-9de3da096567', 'timestamp': '2026-12-03T02:22:53.655865Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_transfer (stock.test_api.StocktakeTest.test_transfer)
+Test stock transfers. ... {'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': '35565344-a57e-497d-bebd-a66983e0ca23', 'timestamp': '2026-12-03T02:22:53.676351Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+{'code': 400, 'request': 'POST /api/stock/transfer/', 'event': 'request_finished', 'user_id': 1, 'ip': '127.0.0.1', 'request_id': 'fadd9fbc-b88f-4c16-b156-8649643a477f', 'timestamp': '2026-12-03T02:22:53.694678Z', 'logger': 'django_structlog.middlewares.request', 'level': 'warning'}
+ok
+test_concurrent_api_creation_does_not_duplicate_serial (stock.tests.StockItemSerialAPIConcurrencyTest.test_concurrent_api_creation_does_not_duplicate_serial)
+Five concurrent API requests for the same serial number must not all succeed. ... skipped "Database doesn't support feature(s): has_select_for_update"
+test_concurrent_overlapping_batches_do_not_duplicate_serials (stock.tests.StockItemSerialBatchConcurrencyTest.test_concurrent_overlapping_batches_do_not_duplicate_serials)
+Three concurrent, partially-overlapping batch creation requests must stay consistent. ... skipped "Database doesn't support feature(s): has_select_for_update"
+test_concurrent_creation_does_not_duplicate_serial (stock.tests.StockItemSerialConcurrencyTest.test_concurrent_creation_does_not_duplicate_serial)
+Two concurrent requests for the same serial number must not both succeed. ... skipped "Database doesn't support feature(s): has_select_for_update"
+test_concurrent_creation_across_parts_does_not_duplicate_serial (stock.tests.StockItemSerialGloballyUniqueConcurrencyTest.test_concurrent_creation_across_parts_does_not_duplicate_serial)
+Two concurrent requests for different parts must not both succeed. ... skipped "Database doesn't support feature(s): has_select_for_update"
+test_concurrent_take_stock_does_not_phantom_remove (stock.tests.StockItemTakeStockConcurrencyTest.test_concurrent_take_stock_does_not_phantom_remove)
+Two concurrent full-quantity removals must not both report success. ... skipped "Database doesn't support feature(s): has_select_for_update"
+
+======================================================================
+ERROR: test_location_barcode_basics (stock.tests.StockBarcodeTest.test_location_barcode_basics)
+Simple tests for the StockLocation barcode integration.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/stock/tests.py", line 1378, in test_location_barcode_basics
+    plugin.set_setting('INTERNAL_BARCODE_FORMAT', 'json')
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'set_setting'
+
+======================================================================
+ERROR: test_stock_item_barcode_basics (stock.tests.StockBarcodeTest.test_stock_item_barcode_basics)
+Simple tests for the StockItem barcode integration.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/stock/tests.py", line 1368, in test_stock_item_barcode_basics
+    barcode = item.barcode
+              ^^^^^^^^^^^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/InvenTree/models.py", line 1692, in barcode
+    return self.format_barcode()
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/InvenTree/models.py", line 1655, in format_barcode
+    return generate_barcode(self)
+  File "/Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/inventree/src/backend/InvenTree/plugin/base/barcodes/helper.py", line 43, in generate_barcode
+    return plugin.generate(model_instance)
+           ^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'generate'
+
+----------------------------------------------------------------------
+Ran 190 tests in 28.460s
+
+FAILED (errors=2, skipped=5)
+Preserving test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+
+25 slowest tests:
+2.6656s test_large_export (stock.test_api.StockItemListTest.test_large_export)
+1.2447s test_bulk_delete (stock.test_api.StockTestResultTest.test_bulk_delete)
+1.1928s test_pagination (stock.test_api.StockItemListTest.test_pagination)
+1.1581s test_bulk_add_query_benchmark (stock.test_api.StocktakeTest.test_bulk_add_query_benchmark)
+1.1502s test_bulk_move_query_benchmark (stock.test_api.StocktakeTest.test_bulk_move_query_benchmark)
+1.1149s test_export (stock.test_api.StockItemListTest.test_export)
+1.0395s test_bulk_count_query_benchmark (stock.test_api.StocktakeTest.test_bulk_count_query_benchmark)
+1.0357s test_bulk_remove_query_benchmark (stock.test_api.StocktakeTest.test_bulk_remove_query_benchmark)
+0.9047s test_admin (stock.tests.AdminTest.test_admin)
+0.8295s test_bulk_set_parent (stock.test_api.StockLocationTest.test_bulk_set_parent)
+0.7659s test_delete (stock.test_api.StockItemDeletionTest.test_delete)
+0.6847s test_ordering (stock.test_api.StockItemListTest.test_ordering)
+0.5724s test_duplicate_item_tests (stock.tests.TestResultTest.test_duplicate_item_tests)
+0.5407s test_bulk_serialize_benchmark (stock.test_api.StockItemTest.test_bulk_serialize_benchmark)
+0.5200s test_stock_location_tree (stock.test_api.StockLocationTest.test_stock_location_tree)
+0.4642s test_bulk_batch_change (stock.test_api.StockItemTest.test_bulk_batch_change)
+0.4607s test_custom_status_query_count (stock.test_api.CustomStockItemStatusTest.test_custom_status_query_count)
+0.4160s test_custom_status (stock.test_api.CustomStockItemStatusTest.test_custom_status)
+0.3599s test_filter_by_company (stock.test_api.StockItemListTest.test_filter_by_company)
+0.3487s test_stocktake_batch_events (stock.tests.StockTest.test_stocktake_batch_events)
+0.2933s test_stock_location_delete (stock.test_api.StockLocationTest.test_stock_location_delete)
+0.2844s test_stocktake_events_outside_batch (stock.tests.StockTest.test_stocktake_events_outside_batch)
+0.2801s test_query_count (stock.test_api.StockItemListTest.test_query_count)
+0.2492s test_part_detail_permissions (stock.test_api.StockItemTest.test_part_detail_permissions)
+0.2489s test_output_options (stock.test_api.StockItemTest.test_output_options)

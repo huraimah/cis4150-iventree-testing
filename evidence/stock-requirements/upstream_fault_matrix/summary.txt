@@ -1,0 +1,9 @@
+InvenTree commit: a8a867400dc8cba936c1435ff5814245b3b33f90
+Clean reference: baseline_run3 (evidence/logs/20261128_182756_baseline_run3.json)
+Clean outcomes: 190 tests; 183 passed, 2 errors, 5 skipped.
+A fault is KILLED only when a test that passed in the clean reference fails or errors under that fault.
+Detected 6 of 11 backend faults: F02, F05, F07, F08, F09, F10.
+F01, F03, F04, F06, and F11 survived. F12 is frontend-only and was expected to survive this Django suite.
+Matrix: evidence/stock-requirements/upstream_fault_matrix/upstream_django_detection_matrix.csv
+
+The targeted upstream Playwright F12 check was blocked before assertions ran; see playwright_F12_summary.txt.
