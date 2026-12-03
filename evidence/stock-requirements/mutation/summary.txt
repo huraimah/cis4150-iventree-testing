@@ -8,7 +8,7 @@ mutmut timed out: False
 mutmut exit status: 0
 M4 result: completed; inspect per-mutant outcomes.
 recorded outcomes: killed=6, survived=44
-mutmut log: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut.log
-results list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutmut_results.txt
-sample list: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/sampled_mutants.csv
-outcomes CSV: /Users/huraima/Documents/Study Folders Archive/third year 2026-2027/Fall 2026/Cis4150/final paper/cis4150-iventree-testing/evidence/stock-requirements/mutation/mutant_outcomes.csv
+mutmut log: evidence/stock-requirements/mutation/mutmut.log
+results list: evidence/stock-requirements/mutation/mutmut_results.txt
+sample list: evidence/stock-requirements/mutation/sampled_mutants.csv
+outcomes CSV: evidence/stock-requirements/mutation/mutant_outcomes.csv

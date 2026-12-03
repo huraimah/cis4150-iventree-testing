@@ -12,6 +12,77 @@ This project tests InvenTree's stock quantity-adjustment behavior against REQ-S0
 - `runners/` contains the test, fault-matrix, and mutation runners.
 - `evidence/stock-requirements/` contains test reports and fault-detection results.
 
+## Setup from a clean checkout
+
+### Prerequisites
+
+- Git
+- Python 3.13
+- Node.js 24 with Corepack (the pinned InvenTree frontend uses Yarn 1.22.22)
+- Chrome or Chromium and a matching ChromeDriver for Selenium UI tests. Selenium Manager can download a driver when network access is available.
+
+### Clone and install
+
+Run these commands from the directory where you want the project:
+
+```sh
+git clone https://github.com/huraimah/cis4150-iventree-testing.git
+cd cis4150-iventree-testing
+git clone https://github.com/inventree/InvenTree.git inventree
+git -C inventree checkout a8a867400dc8cba936c1435ff5814245b3b33f90
+
+python3.13 -m venv venv
+source ./venv/bin/activate
+python -m pip install --upgrade pip invoke
+corepack enable
+```
+
+Create a disposable database and data directories under `/tmp`. `invoke dev.setup-dev --tests` installs InvenTree's pinned development dependencies, applies database migrations, and loads the demo dataset. This setup command replaces data in the configured database; do not point it at a database you need to keep.
+
+```sh
+mkdir -p /tmp/iventree-stock-demo/{media,static,backup}
+source ./env.sh
+export INVENTREE_DB_ENGINE=sqlite3
+export INVENTREE_DB_NAME=/tmp/iventree-stock-demo/db.sqlite3
+export INVENTREE_MEDIA_ROOT=/tmp/iventree-stock-demo/media
+export INVENTREE_STATIC_ROOT=/tmp/iventree-stock-demo/static
+export INVENTREE_BACKUP_DIR=/tmp/iventree-stock-demo/backup
+export INVENTREE_CONFIG_FILE=/tmp/iventree-stock-demo/config.yaml
+export INVENTREE_SECRET_KEY_FILE=/tmp/iventree-stock-demo/secret.txt
+
+(cd inventree && invoke dev.setup-dev --tests)
+python -m pip install "mutmut==3.9.0" selenium
+(cd inventree/src/frontend && corepack yarn install --frozen-lockfile)
+(cd inventree/src/frontend && corepack yarn playwright install chromium)
+```
+
+The upstream `requirements-dev.txt` installed by the Invoke task provides pytest, pytest-django, and coverage. `mutmut` and Selenium are installed separately above. The demo dataset is fetched by InvenTree's setup task; its default branch can change over time, and the database and fixture IDs are not included in this repository. For an exact rerun, record the demo-dataset revision and use the same fixture IDs.
+
+### Configure the system and UI tests
+
+With the environment variables above still set, list candidate part/source-location pairs with positive, non-serialized stock and available locations:
+
+```sh
+cd inventree
+python src/backend/InvenTree/manage.py shell -c 'from django.db.models import Q; from InvenTree.stock.models import StockItem, StockLocation; print("part_id, source_location_id:", list(StockItem.objects.filter(quantity__gt=0).filter(Q(serial="") | Q(serial__isnull=True)).values_list("part_id", "location_id").distinct()[:20])); print("locations (id, name, structural):", list(StockLocation.objects.values_list("pk", "name", "structural")))'
+cd ..
+```
+
+Use one printed pair for `INVENTREE_SYSTEM_PART_ID` and `INVENTREE_SYSTEM_SOURCE_LOCATION_ID`. Set `INVENTREE_SYSTEM_DESTINATION_LOCATION_ID` to a different non-structural location and `INVENTREE_SYSTEM_STRUCTURAL_LOCATION_ID` to a location whose `structural` value is `True`. The demo dataset's local test account is `admin` / `inventree`.
+
+```sh
+export INVENTREE_SYSTEM_BASE_URL=http://localhost:5173
+export INVENTREE_SYSTEM_API_BASE_URL=http://localhost:8000
+export INVENTREE_SYSTEM_USERNAME=admin
+export INVENTREE_SYSTEM_PASSWORD=inventree
+export INVENTREE_SYSTEM_PART_ID=PART_ID
+export INVENTREE_SYSTEM_SOURCE_LOCATION_ID=SOURCE_LOCATION_ID
+export INVENTREE_SYSTEM_DESTINATION_LOCATION_ID=DESTINATION_LOCATION_ID
+export INVENTREE_SYSTEM_STRUCTURAL_LOCATION_ID=STRUCTURAL_LOCATION_ID
+```
+
+Replace the four ID values with integers from the preceding query. The cross-layer runner starts the backend and Vite frontend on ports 8000 and 5173; make sure those ports are free before running it. It also checks that the database is under `/tmp`.
+
 ## Running the tests
 
 From the project root, activate the Python environment and run the unit and API tests:
@@ -94,6 +165,6 @@ The team approved this interpretation of REQ-S10: removing more than the availab
 
 ## Interpretation and limitations
 
-Most seeded backend faults were detected by the unit/API suites; the live HTTP tests did not detect any of these 12 faults. This indicates gaps in the particular system-test oracles (for example, they do not assert audit-event creation), not that system testing is generally ineffective. The Selenium test uniquely caught the frontend default-value fault. Unit+API is the smallest measured combination reaching the provisional 90% target; retain a UI smoke test for the UI-only fault and strengthen system coverage for requirements not represented by this fault set.
+The project-authored unit and in-process API suites jointly detected all 11 seeded backend faults; the live HTTP suite detected none of the 12 seeded faults. This points to gaps in these particular system-test oracles (for example, they do not assert audit-event creation), not that system testing is generally ineffective. The Selenium test uniquely detected the frontend default-value fault. Unit plus API was the smallest tested combination reaching the provisional 90% target for this fault set. These results do not establish how the layers perform against faults beyond the ones seeded here.
 
 The five repeated clean runs support a limited repeatability claim for our focused unit/API suite. The upstream backend's two errors repeated in all three runs. Our local system and Selenium suites passed all three clean runs without outcome variation, but these small samples do not establish robust flakiness rates; the upstream Playwright clean baseline and focused F12 mutation test were each run once. Matrix timings are useful for rough cost comparison, but test populations and pass/fail paths differ. The upstream performance benchmark remains blocked, and the mutmut sample excludes the main transactional adjustment methods. The seeded faults are artificial and do not establish detection of real defects.

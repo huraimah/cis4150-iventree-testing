@@ -6,4 +6,4 @@ Detected 6 of 11 backend faults: F02, F05, F07, F08, F09, F10.
 F01, F03, F04, F06, and F11 survived. F12 is frontend-only and was expected to survive this Django suite.
 Matrix: evidence/stock-requirements/upstream_fault_matrix/upstream_django_detection_matrix.csv
 
-The targeted upstream Playwright F12 check was blocked before assertions ran; see playwright_F12_summary.txt.
+The targeted upstream Playwright `Stock - Stock Actions` test ran once with F12 applied and passed (1 test, 33.8 seconds wall time), so it did not detect F12 in that run. Earlier blocked attempts are not mutation results. See `playwright_F12_mutation_bounded.log` and `playwright_F12_summary.txt`.
